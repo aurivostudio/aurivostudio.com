@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "updated": "2026-11-29",
+  "providerToken": null,
+  "order": {
+    "default": [
+      "game"
+    ]
+  },
+  "apps": [
+    {
+      "id": "wordatelier",
+      "appStoreId": "6839996039",
+      "bundleId": "com.aurivostudio.wordatelier",
+      "playPackage": "com.aurivostudio.wordatelier",
+      "huaweiAppId": null,
+      "icon": "https://aurivostudio.com/assets/wordatelier.png",
+      "category": "game",
+      "live": false,
+      "name": {
+        "tr": "Kelime Atölyesi",
+        "en": "Word Couture"
+      },
+      "pitch": {
+        "tr": "Harfleri birleştir, çapraz bulmacayı tamamla.",
+        "en": "Swipe letters, fill the crossword."
+      }
+    },
+    {
+      "id": "nadir",
+      "appStoreId": "6840325309",
+      "bundleId": "com.aurivostudio.nadir",
+      "playPackage": null,
+      "huaweiAppId": null,
+      "icon": "https://aurivostudio.com/assets/nadir.png",
+      "category": "game",
+      "live": false,
+      "name": {
+        "tr": "Nadir",
+        "en": "Rare Find"
+      },
+      "pitch": {
+        "tr": "En az bilinen cevap en değerli taşı kazanır.",
+        "en": "The rarest answer wins the finest gem."
+      }
+    },
+    {
+      "id": "dugunsalonu",
+      "appStoreId": null,
+      "bundleId": "com.aurivostudio.dugunsalonu",
+      "playPackage": null,
+      "huaweiAppId": null,
+      "icon": "https://aurivostudio.com/assets/dugunsalonu.png",
+      "category": "game",
+      "live": false,
+      "name": {
+        "tr": "Düğün Salonum",
+        "en": "My Wedding Hall"
+      },
+      "pitch": {
+        "tr": "Düğün salonunu şehrin gözdesi yap.",
+        "en": "Make your wedding hall the talk of the town."
+      }
+    },
+    {
+      "id": "kelimeavi",
+      "appStoreId": null,
+      "bundleId": "com.aurivostudio.kelimeavi",
+      "playPackage": null,
+      "huaweiAppId": null,
+      "icon": "https://aurivostudio.com/assets/kelimeavi.png",
+      "category": "game",
+      "live": false,
+      "name": {
+        "tr": "Kelime Avı",
+        "en": "Word Hunt"
+      },
+      "pitch": {
+        "tr": "Harf ızgarasında gizli kelimeleri bul.",
+        "en": "Find the words hidden in the letter grid."
+      }
+    }
+  ]
+}
