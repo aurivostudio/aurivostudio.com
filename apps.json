@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "providerToken": null,
   "order": {
     "default": [
@@ -16,7 +16,7 @@
       "huaweiAppId": null,
       "icon": "https://aurivostudio.com/assets/wordatelier.png",
       "category": "game",
-      "live": false,
+      "live": true,
       "name": {
         "tr": "Kelime Atölyesi",
         "en": "Word Couture"

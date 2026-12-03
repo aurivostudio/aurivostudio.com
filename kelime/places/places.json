@@ -1,0 +1,2585 @@
+{
+ "version": 1,
+ "generated": "2026-12-03",
+ "countries": [
+  {
+   "id": "TR",
+   "tr": "Türkiye",
+   "en": "Türkiye",
+   "worldName": "Turkey",
+   "cities": [
+    {
+     "id": "tr-01",
+     "plate": 1,
+     "tr": "Adana",
+     "en": "Adana",
+     "lat": 37.0,
+     "lon": 35.33,
+     "region": {
+      "tr": "Akdeniz'in doğusunda, Çukurova'nın bereketli ovasında, Seyhan Nehri kıyısında.",
+      "en": "In the eastern Mediterranean region, on the fertile Çukurova plain beside the Seyhan River."
+     },
+     "population": 2283609,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Seyhan Nehri üzerindeki Taşköprü Roma döneminden kalma; dünyada hâlâ ayakta olan en eski köprülerden biri.",
+      "en": "The Taşköprü over the Seyhan River dates from Roman times and is one of the oldest bridges still standing."
+     },
+     "photo": {
+      "url": "photos/tr-01.jpg",
+      "credit": "Elif / Pexels",
+      "source": "https://www.pexels.com/photo/33357068/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-02",
+     "plate": 2,
+     "tr": "Adıyaman",
+     "en": "Adıyaman",
+     "lat": 37.76,
+     "lon": 38.28,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Fırat Nehri'nin batısında, Atatürk Baraj Gölü'nün kıyısında.",
+      "en": "In south-eastern Anatolia, west of the Euphrates, on the shore of the Atatürk Dam lake."
+     },
+     "population": 617821,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Nemrut Dağı'nın zirvesindeki dev taş başlar 2.000 yılı aşkın süredir gün doğumunu izliyor.",
+      "en": "The giant stone heads on the summit of Mount Nemrut have watched the sunrise for more than 2,000 years."
+     },
+     "photo": {
+      "url": "photos/tr-02.jpg",
+      "credit": "Yunus Tuğ / Pexels",
+      "source": "https://www.pexels.com/photo/36524981/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-03",
+     "plate": 3,
+     "tr": "Afyonkarahisar",
+     "en": "Afyonkarahisar",
+     "lat": 38.76,
+     "lon": 30.54,
+     "region": {
+      "tr": "Ege ile İç Anadolu'nun buluştuğu yerde, volkanik kayalıkların eteğinde.",
+      "en": "Where the Aegean region meets Central Anatolia, at the foot of volcanic crags."
+     },
+     "population": 751808,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kentin ortasında yükselen volkanik kayanın tepesinde bir kale var; şehir kaymağı ve sucuğuyla da ünlü.",
+      "en": "A castle crowns the volcanic rock rising in the middle of town, and the city is famous for its clotted cream and sucuk."
+     },
+     "photo": {
+      "url": "photos/tr-03.jpg",
+      "credit": "lefifin / Pexels",
+      "source": "https://www.pexels.com/photo/29970067/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-04",
+     "plate": 4,
+     "tr": "Ağrı",
+     "en": "Ağrı",
+     "lat": 39.72,
+     "lon": 43.05,
+     "region": {
+      "tr": "Doğu Anadolu'nun yüksek yaylalarında, İran sınırına yakın.",
+      "en": "On the high plateaus of eastern Anatolia, near the border with Iran."
+     },
+     "population": 491489,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'nin en yüksek dağı Ağrı Dağı (5.137 m) bu ilin adını taşır; zirvesi yazın bile karla kaplıdır.",
+      "en": "Türkiye's highest peak, Mount Ağrı (Ararat, 5,137 m), shares its name with this province; its summit stays snowy even in summer."
+     },
+     "photo": {
+      "url": "photos/tr-04.jpg",
+      "credit": "Armağan Güçlü Arık / Pexels",
+      "source": "https://www.pexels.com/photo/40968044/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-05",
+     "plate": 5,
+     "tr": "Amasya",
+     "en": "Amasya",
+     "lat": 40.65,
+     "lon": 35.83,
+     "region": {
+      "tr": "Orta Karadeniz'in iç kesiminde, Yeşilırmak'ın açtığı dar bir vadide.",
+      "en": "Inland in the central Black Sea region, in a narrow valley carved by the Yeşilırmak River."
+     },
+     "population": 342242,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Yeşilırmak'ın üstündeki sarp kayalara oyulmuş Pontus kral mezarları geceleri ışıklarla aydınlanır.",
+      "en": "Tombs of the ancient Pontic kings, carved into the cliffs above the Yeşilırmak, are lit up at night."
+     },
+     "photo": {
+      "url": "photos/tr-05.jpg",
+      "credit": "Ufuk GEREKLİ / Pexels",
+      "source": "https://www.pexels.com/photo/38034307/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-06",
+     "plate": 6,
+     "tr": "Ankara",
+     "en": "Ankara",
+     "lat": 39.92,
+     "lon": 32.85,
+     "region": {
+      "tr": "İç Anadolu'nun ortasında; 1923'ten beri Türkiye'nin başkenti.",
+      "en": "In the heart of Central Anatolia; Türkiye's capital since 1923."
+     },
+     "population": 5910320,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Yumuşacık tiftik, adını bu şehirden alan Ankara keçisinin yününden elde edilir.",
+      "en": "Soft mohair comes from the wool of the Angora goat, which is named after this city."
+     },
+     "photo": {
+      "url": "photos/tr-06.jpg",
+      "credit": "Ali / Pexels",
+      "source": "https://www.pexels.com/photo/32161440/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-07",
+     "plate": 7,
+     "tr": "Antalya",
+     "en": "Antalya",
+     "lat": 36.89,
+     "lon": 30.7,
+     "region": {
+      "tr": "Akdeniz kıyısında, Toros Dağları ile deniz arasında.",
+      "en": "On the Mediterranean coast, between the Taurus Mountains and the sea."
+     },
+     "population": 2777677,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Düden Şelalesi'nin bir kolu, kentin yalıyarlarından doğrudan Akdeniz'e dökülür.",
+      "en": "One branch of the Düden Waterfall pours straight off the city's cliffs into the Mediterranean."
+     },
+     "photo": {
+      "url": "photos/tr-07.jpg",
+      "credit": "Ayşegül Aytören / Pexels",
+      "source": "https://www.pexels.com/photo/31342419/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-08",
+     "plate": 8,
+     "tr": "Artvin",
+     "en": "Artvin",
+     "lat": 41.18,
+     "lon": 41.83,
+     "region": {
+      "tr": "Karadeniz'in doğu ucunda, Gürcistan sınırında, Çoruh Nehri vadisinde.",
+      "en": "At the eastern end of the Black Sea, on the Georgian border, in the Çoruh River valley."
+     },
+     "population": 167531,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Artvin'deki Camili (Macahel) ormanları, Türkiye'nin UNESCO Biyosfer Rezervi listesine giren ilk alanı oldu.",
+      "en": "Artvin's Camili (Macahel) forests became Türkiye's first UNESCO Biosphere Reserve."
+     },
+     "photo": {
+      "url": "photos/tr-08.jpg",
+      "credit": "Yunus Tuğ / Pexels",
+      "source": "https://www.pexels.com/photo/38066778/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-09",
+     "plate": 9,
+     "tr": "Aydın",
+     "en": "Aydın",
+     "lat": 37.84,
+     "lon": 27.84,
+     "region": {
+      "tr": "Ege'de, Büyük Menderes Nehri'nin bereketli ovasında.",
+      "en": "In the Aegean region, on the fertile plain of the Büyük Menderes River."
+     },
+     "population": 1172107,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Dünyaca ünlü kuru incirin büyük kısmı Aydın'ın Büyük Menderes ovasında yetişir.",
+      "en": "Much of the world-famous dried fig crop grows on Aydın's Büyük Menderes plain."
+     },
+     "photo": {
+      "url": "photos/tr-09.jpg",
+      "credit": "Furkan Dalgacı / Pexels",
+      "source": "https://www.pexels.com/photo/18491670/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-10",
+     "plate": 10,
+     "tr": "Balıkesir",
+     "en": "Balıkesir",
+     "lat": 39.65,
+     "lon": 27.89,
+     "region": {
+      "tr": "Marmara ile Ege arasında; hem Marmara hem Ege Denizi'ne kıyısı var.",
+      "en": "Between the Marmara and Aegean regions, with coasts on both the Sea of Marmara and the Aegean."
+     },
+     "population": 1284517,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Hem Marmara'ya hem Ege'ye kıyısı olan ender illerden; Ayvalık zeytinyağı ve höşmerim tatlısıyla ünlü.",
+      "en": "One of the few provinces with shores on both the Marmara and the Aegean; known for Ayvalık olive oil and höşmerim dessert."
+     },
+     "photo": {
+      "url": "photos/tr-10.jpg",
+      "credit": "Hakan Şentürk / Pexels",
+      "source": "https://www.pexels.com/photo/17228171/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-11",
+     "plate": 11,
+     "tr": "Bilecik",
+     "en": "Bilecik",
+     "lat": 40.14,
+     "lon": 29.98,
+     "region": {
+      "tr": "Marmara'nın güneydoğusunda, Sakarya Nehri'nin vadisinde.",
+      "en": "In the south-east of the Marmara region, in the Sakarya River valley."
+     },
+     "population": 228995,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Osmanlı Beyliği'nin ilk yılları Bilecik'in Söğüt ilçesinde geçti.",
+      "en": "The early years of the Ottoman principality were spent in Söğüt, a district of Bilecik."
+     },
+     "photo": {
+      "url": "photos/tr-11.jpg",
+      "credit": "Samet Berber / Pexels",
+      "source": "https://www.pexels.com/photo/41299211/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-12",
+     "plate": 12,
+     "tr": "Bingöl",
+     "en": "Bingöl",
+     "lat": 38.89,
+     "lon": 40.5,
+     "region": {
+      "tr": "Doğu Anadolu'da, dağlarla çevrili, Murat Nehri havzasında.",
+      "en": "In eastern Anatolia, ringed by mountains, in the Murat River basin."
+     },
+     "population": 282299,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Adı 'bin göl'den gelir; Solhan'daki gölde rüzgârla yer değiştiren yüzen adacıklar vardır.",
+      "en": "Its name means 'a thousand lakes', and a lake in Solhan has floating islets that drift with the wind."
+     },
+     "photo": {
+      "url": "photos/tr-12.jpg",
+      "credit": "Zülfü Demir / Pexels",
+      "source": "https://www.pexels.com/photo/28772597/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-13",
+     "plate": 13,
+     "tr": "Bitlis",
+     "en": "Bitlis",
+     "lat": 38.4,
+     "lon": 42.11,
+     "region": {
+      "tr": "Doğu Anadolu'da, Van Gölü'nün batı ve güneybatı kıyısında.",
+      "en": "In eastern Anatolia, on the western and south-western shores of Lake Van."
+     },
+     "population": 360423,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Nemrut Krater Gölü dünyanın en büyük krater göllerinden; aynı kraterde bir de küçük sıcak su gölü bulunur.",
+      "en": "Nemrut Crater Lake is one of the world's largest crater lakes, and the same crater holds a small warm-water lake too."
+     },
+     "photo": {
+      "url": "photos/tr-13.jpg",
+      "credit": "Meral Oral / Pexels",
+      "source": "https://www.pexels.com/photo/27171059/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-14",
+     "plate": 14,
+     "tr": "Bolu",
+     "en": "Bolu",
+     "lat": 40.74,
+     "lon": 31.6,
+     "region": {
+      "tr": "Batı Karadeniz'in iç kesiminde, İstanbul ile Ankara arasında, ormanlarla çevrili.",
+      "en": "Inland in the western Black Sea region, between Istanbul and Ankara, surrounded by forests."
+     },
+     "population": 327173,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Bolu'nun Mengen ilçesi yüzyıllardır yetiştirdiği usta aşçılarla bilinir.",
+      "en": "Bolu's Mengen district has been known for centuries for the master cooks it trains."
+     },
+     "photo": {
+      "url": "photos/tr-14.jpg",
+      "credit": "Fatih Doğrul / Pexels",
+      "source": "https://www.pexels.com/photo/35071935/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-15",
+     "plate": 15,
+     "tr": "Burdur",
+     "en": "Burdur",
+     "lat": 37.72,
+     "lon": 30.29,
+     "region": {
+      "tr": "Akdeniz Bölgesi'nin iç kesiminde, Göller Yöresi'nde.",
+      "en": "Inland in the Mediterranean region, in Türkiye's Lake District."
+     },
+     "population": 277226,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Bembeyaz kıyılarıyla Salda Gölü, Mars'taki Jezero Krateri'ne benzediği için NASA araştırmalarında yer aldı.",
+      "en": "With its brilliant white shores, Lake Salda featured in NASA research because it resembles Jezero Crater on Mars."
+     },
+     "photo": {
+      "url": "photos/tr-15.jpg",
+      "credit": "Mehmet Kılınç / Pexels",
+      "source": "https://www.pexels.com/photo/8417962/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-16",
+     "plate": 16,
+     "tr": "Bursa",
+     "en": "Bursa",
+     "lat": 40.19,
+     "lon": 29.08,
+     "region": {
+      "tr": "Marmara'nın güneyinde, Uludağ'ın eteğinde.",
+      "en": "In the south of the Marmara region, at the foot of Mount Uludağ."
+     },
+     "population": 3263011,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "İskender kebabı 19. yüzyılda Bursa'da doğdu; şehir Osmanlı'nın ilk başkentiydi.",
+      "en": "The İskender kebab was born in Bursa in the 19th century, and the city was the first Ottoman capital."
+     },
+     "photo": {
+      "url": "photos/tr-16.jpg",
+      "credit": "Yunus Tuğ / Pexels",
+      "source": "https://www.pexels.com/photo/33378801/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-17",
+     "plate": 17,
+     "tr": "Çanakkale",
+     "en": "Çanakkale",
+     "lat": 40.15,
+     "lon": 26.41,
+     "region": {
+      "tr": "Çanakkale Boğazı'nın iki yakasında, Avrupa ile Asya arasında.",
+      "en": "On both sides of the Dardanelles strait, between Europe and Asia."
+     },
+     "population": 573976,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Efsanevi Troya antik kenti burada; şehrin sahilinde dev bir tahta at heykeli ziyaretçileri karşılar.",
+      "en": "The legendary ancient city of Troy is here, and a giant wooden horse greets visitors on the town's seafront."
+     },
+     "photo": {
+      "url": "photos/tr-17.jpg",
+      "credit": "Hobi Photography / Pexels",
+      "source": "https://www.pexels.com/photo/34870800/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-18",
+     "plate": 18,
+     "tr": "Çankırı",
+     "en": "Çankırı",
+     "lat": 40.6,
+     "lon": 33.62,
+     "region": {
+      "tr": "İç Anadolu'nun kuzeyinde, Ankara'nın kuzeydoğusunda.",
+      "en": "In the north of Central Anatolia, north-east of Ankara."
+     },
+     "population": 200549,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Yer altındaki tuz mağarası çok eski çağlardan beri işletilir; içinde tuzdan oyulmuş heykeller vardır.",
+      "en": "Its underground salt cave has been worked since ancient times and holds statues carved out of salt."
+     },
+     "photo": {
+      "url": "photos/tr-18.jpg",
+      "credit": "Abdülkadir KESKİN / Pexels",
+      "source": "https://www.pexels.com/photo/38526194/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-19",
+     "plate": 19,
+     "tr": "Çorum",
+     "en": "Çorum",
+     "lat": 40.55,
+     "lon": 34.95,
+     "region": {
+      "tr": "İç Anadolu ile Karadeniz arasında, Kızılırmak kavsinin içinde.",
+      "en": "Between Central Anatolia and the Black Sea region, inside the great bend of the Kızılırmak."
+     },
+     "population": 519590,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Hititlerin başkenti Hattuşa burada; Çorum leblebisi de ülkenin dört bir yanında aranır.",
+      "en": "Hattusa, capital of the Hittites, is here, and Çorum's roasted chickpeas are sought after across the country."
+     },
+     "photo": {
+      "url": "photos/tr-19.jpg",
+      "credit": "azra irem Topcu / Pexels",
+      "source": "https://www.pexels.com/photo/24380188/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-20",
+     "plate": 20,
+     "tr": "Denizli",
+     "en": "Denizli",
+     "lat": 37.78,
+     "lon": 29.08,
+     "region": {
+      "tr": "Ege'nin iç kesiminde, Büyük Menderes havzasında.",
+      "en": "Inland in the Aegean region, in the Büyük Menderes basin."
+     },
+     "population": 1060975,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Pamukkale'nin bembeyaz travertenleri, kireçli sıcak suların binlerce yılda bıraktığı tortulardan oluştu.",
+      "en": "Pamukkale's snow-white terraces were formed over thousands of years by minerals left behind by warm spring water."
+     },
+     "photo": {
+      "url": "photos/tr-20.jpg",
+      "credit": "Shojol Islam / Pexels",
+      "source": "https://www.pexels.com/photo/39460176/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-21",
+     "plate": 21,
+     "tr": "Diyarbakır",
+     "en": "Diyarbakır",
+     "lat": 37.91,
+     "lon": 40.23,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Dicle Nehri kıyısında.",
+      "en": "In south-eastern Anatolia, on the banks of the Tigris."
+     },
+     "population": 1852356,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kara bazalt surları ve Hevsel Bahçeleri UNESCO listesinde; Diyarbakır karpuzu dev boyutuyla ünlü.",
+      "en": "Its black basalt walls and the Hevsel Gardens are UNESCO World Heritage, and Diyarbakır watermelons are famously huge."
+     },
+     "photo": {
+      "url": "photos/tr-21.jpg",
+      "credit": "Feyza Altun / Pexels",
+      "source": "https://www.pexels.com/photo/34078252/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-22",
+     "plate": 22,
+     "tr": "Edirne",
+     "en": "Edirne",
+     "lat": 41.67,
+     "lon": 26.56,
+     "region": {
+      "tr": "Trakya'nın batısında, Yunanistan ve Bulgaristan sınırına yakın, Meriç ile Tunca'nın kavuştuğu yerde.",
+      "en": "In western Thrace near the Greek and Bulgarian borders, where the Meriç and Tunca rivers meet."
+     },
+     "population": 422438,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kırkpınar Yağlı Güreşleri 1360'lardan beri düzenlenir; dünyanın hâlâ süren en eski spor yarışmalarından.",
+      "en": "The Kırkpınar oil-wrestling festival has been held since the 1360s, one of the oldest sporting contests still running."
+     },
+     "photo": {
+      "url": "photos/tr-22.jpg",
+      "credit": "Nrlh Semiz / Pexels",
+      "source": "https://www.pexels.com/photo/37518886/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-23",
+     "plate": 23,
+     "tr": "Elazığ",
+     "en": "Elazığ",
+     "lat": 38.68,
+     "lon": 39.22,
+     "region": {
+      "tr": "Doğu Anadolu'da, Keban Baraj Gölü ile Hazar Gölü arasında.",
+      "en": "In eastern Anatolia, between the Keban Dam lake and Lake Hazar."
+     },
+     "population": 605678,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Dicle Nehri, Elazığ'daki Hazar Gölü yakınlarındaki dağlardan doğar.",
+      "en": "The Tigris River rises in the mountains near Lake Hazar in Elazığ."
+     },
+     "photo": {
+      "url": "photos/tr-23.jpg",
+      "credit": "Zülfü Demir / Pexels",
+      "source": "https://www.pexels.com/photo/31968843/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-24",
+     "plate": 24,
+     "tr": "Erzincan",
+     "en": "Erzincan",
+     "lat": 39.75,
+     "lon": 39.49,
+     "region": {
+      "tr": "Doğu Anadolu'nun batısında, Fırat Nehri'nin geçtiği geniş bir ovada.",
+      "en": "In the west of eastern Anatolia, on a broad plain crossed by the Euphrates."
+     },
+     "population": 239625,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kemaliye'deki Taş Yol, Karanlık Kanyon'un kayalarına yıllarca elle oyularak açıldı.",
+      "en": "The Stone Road in Kemaliye was cut by hand into the rock walls of the Dark Canyon over many years."
+     },
+     "photo": {
+      "url": "photos/tr-24.jpg",
+      "credit": "Faruk Küçük / Pexels",
+      "source": "https://www.pexels.com/photo/39498714/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-25",
+     "plate": 25,
+     "tr": "Erzurum",
+     "en": "Erzurum",
+     "lat": 39.91,
+     "lon": 41.27,
+     "region": {
+      "tr": "Doğu Anadolu'nun yüksek yaylasında, yaklaşık 1.900 metre rakımda.",
+      "en": "On the high plateau of eastern Anatolia, at about 1,900 metres above sea level."
+     },
+     "population": 736877,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Yatay şişte pişen cağ kebabının memleketi; Palandöken de ülkenin önde gelen kayak merkezlerinden.",
+      "en": "Home of the cağ kebab, cooked on a horizontal spit; Palandöken is one of the country's top ski resorts."
+     },
+     "photo": {
+      "url": "photos/tr-25.jpg",
+      "credit": "Hobi Photography / Pexels",
+      "source": "https://www.pexels.com/photo/36389550/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-26",
+     "plate": 26,
+     "tr": "Eskişehir",
+     "en": "Eskişehir",
+     "lat": 39.77,
+     "lon": 30.52,
+     "region": {
+      "tr": "İç Anadolu'nun kuzeybatısında, Porsuk Çayı'nın iki yakasında.",
+      "en": "In the north-west of Central Anatolia, on both banks of the Porsuk River."
+     },
+     "population": 927956,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Dünyanın en önemli lületaşı yatakları burada; bu yumuşak beyaz taştan pipo ve süs eşyası yapılır.",
+      "en": "The world's most important meerschaum deposits are here; the soft white stone is carved into pipes and ornaments."
+     },
+     "photo": {
+      "url": "photos/tr-26.jpg",
+      "credit": "bugunmayis / Pexels",
+      "source": "https://www.pexels.com/photo/32471802/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-27",
+     "plate": 27,
+     "tr": "Gaziantep",
+     "en": "Gaziantep",
+     "lat": 37.06,
+     "lon": 37.38,
+     "region": {
+      "tr": "Güneydoğu Anadolu'nun batısında, Fırat Nehri'ne yakın.",
+      "en": "In the west of south-eastern Anatolia, near the Euphrates."
+     },
+     "population": 2222415,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Antep baklavası, Avrupa Birliği'nde coğrafi işaretle tescil edilen ilk Türk ürünü oldu.",
+      "en": "Antep baklava was the first Turkish product to receive protected geographical status in the European Union."
+     },
+     "photo": {
+      "url": "photos/tr-27.jpg",
+      "credit": "MÖV Frame / Pexels",
+      "source": "https://www.pexels.com/photo/40238269/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-28",
+     "plate": 28,
+     "tr": "Giresun",
+     "en": "Giresun",
+     "lat": 40.92,
+     "lon": 38.38,
+     "region": {
+      "tr": "Doğu Karadeniz kıyısında, fındık bahçeleriyle kaplı yamaçlarda.",
+      "en": "On the eastern Black Sea coast, on slopes covered with hazelnut orchards."
+     },
+     "population": 455074,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Giresun tombul fındığı dünyaca ünlü; kentin açığındaki Giresun Adası Doğu Karadeniz'in en büyük adası.",
+      "en": "Giresun's round hazelnuts are world-famous, and Giresun Island offshore is the largest island in the eastern Black Sea."
+     },
+     "photo": {
+      "url": "photos/tr-28.jpg",
+      "credit": "azra irem Topcu / Pexels",
+      "source": "https://www.pexels.com/photo/32160550/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-29",
+     "plate": 29,
+     "tr": "Gümüşhane",
+     "en": "Gümüşhane",
+     "lat": 40.46,
+     "lon": 39.48,
+     "region": {
+      "tr": "Doğu Karadeniz'in iç kesiminde, Harşit Çayı vadisinde.",
+      "en": "Inland in the eastern Black Sea region, in the Harşit valley."
+     },
+     "population": 138807,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Adını eski gümüş madenlerinden alır; dut ve cevizle yapılan pestili ve kömesi meşhurdur.",
+      "en": "It takes its name from old silver mines and is famous for pestil and köme, sweets made from mulberries and walnuts."
+     },
+     "photo": {
+      "url": "photos/tr-29.jpg",
+      "credit": "Çiğdem Bilgin / Pexels",
+      "source": "https://www.pexels.com/photo/33238190/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-30",
+     "plate": 30,
+     "tr": "Hakkâri",
+     "en": "Hakkari",
+     "lat": 37.58,
+     "lon": 43.74,
+     "region": {
+      "tr": "Türkiye'nin güneydoğu ucunda, Irak ve İran sınırına yakın yüksek dağlar arasında.",
+      "en": "At Türkiye's south-eastern tip, among high mountains near the borders with Iraq and Iran."
+     },
+     "population": 279681,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Cilo Dağları'nda Türkiye'nin en büyük buzullarından bazıları var; Uludoruk Zirvesi 4.135 metre.",
+      "en": "The Cilo Mountains hold some of Türkiye's largest glaciers, and Uludoruk peak rises to 4,135 metres."
+     },
+     "photo": {
+      "url": "photos/tr-30.jpg",
+      "credit": "Büşra Bedel / Pexels",
+      "source": "https://www.pexels.com/photo/20751302/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-31",
+     "plate": 31,
+     "tr": "Hatay",
+     "en": "Hatay",
+     "lat": 36.2,
+     "lon": 36.16,
+     "region": {
+      "tr": "Akdeniz'in doğu ucunda, Asi Nehri vadisinde, Suriye sınırında.",
+      "en": "At the eastern end of the Mediterranean, in the Asi (Orontes) valley on the Syrian border."
+     },
+     "population": 1577531,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Hatay 2017'de UNESCO Gastronomi Şehri seçildi; sıcak, peynirli künefesi buranın simgesi.",
+      "en": "Hatay was named a UNESCO City of Gastronomy in 2017; its warm, cheesy künefe is the local symbol."
+     },
+     "photo": {
+      "url": "photos/tr-31.jpg",
+      "credit": "Julien Goettelmann / Pexels",
+      "source": "https://www.pexels.com/photo/28966445/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-32",
+     "plate": 32,
+     "tr": "Isparta",
+     "en": "Isparta",
+     "lat": 37.76,
+     "lon": 30.55,
+     "region": {
+      "tr": "Akdeniz Bölgesi'nin iç kesiminde, Göller Yöresi'nde, Eğirdir Gölü'ne yakın.",
+      "en": "Inland in the Mediterranean region, in the Lake District near Lake Eğirdir."
+     },
+     "population": 445303,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Gül yağı üretiminin dünyadaki önde gelen merkezlerinden; mayıs-haziranda gül tarlaları pembeye bürünür.",
+      "en": "One of the world's leading centres of rose-oil production; in May and June the rose fields turn pink."
+     },
+     "photo": {
+      "url": "photos/tr-32.jpg",
+      "credit": "Halid / Pexels",
+      "source": "https://www.pexels.com/photo/18730382/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-33",
+     "plate": 33,
+     "tr": "Mersin",
+     "en": "Mersin",
+     "lat": 36.8,
+     "lon": 34.63,
+     "region": {
+      "tr": "Akdeniz kıyısında, Toros Dağları'nın denize indiği yerde.",
+      "en": "On the Mediterranean coast, where the Taurus Mountains come down to the sea."
+     },
+     "population": 1956428,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kızkalesi, kıyının hemen açığındaki küçük bir adaya kurulmuş bir deniz kalesi; tantuni de Mersin'in lezzeti.",
+      "en": "Kızkalesi is a sea castle built on a small island just off the shore, and tantuni wraps are a Mersin speciality."
+     },
+     "photo": {
+      "url": "photos/tr-33.jpg",
+      "credit": "Baset Alhasan / Pexels",
+      "source": "https://www.pexels.com/photo/12286877/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-34",
+     "plate": 34,
+     "tr": "İstanbul",
+     "en": "Istanbul",
+     "lat": 41.01,
+     "lon": 28.98,
+     "region": {
+      "tr": "Marmara'da, İstanbul Boğazı'nın iki yakasında, Avrupa ile Asya'yı birleştirir.",
+      "en": "In the Marmara region, on both shores of the Bosphorus, joining Europe and Asia."
+     },
+     "population": 15754053,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Boğaz'ın iki yakasına kurulu İstanbul'da sabah Avrupa'da, öğlen Asya'da olabilirsiniz.",
+      "en": "Built on both shores of the Bosphorus, Istanbul lets you spend the morning in Europe and the afternoon in Asia."
+     },
+     "photo": {
+      "url": "photos/tr-34.jpg",
+      "credit": "Senanur Ceylan / Pexels",
+      "source": "https://www.pexels.com/photo/8106840/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-35",
+     "plate": 35,
+     "tr": "İzmir",
+     "en": "Izmir",
+     "lat": 38.42,
+     "lon": 27.13,
+     "region": {
+      "tr": "Ege kıyısında, uzun ve korunaklı bir körfezin sonunda.",
+      "en": "On the Aegean coast, at the head of a long, sheltered gulf."
+     },
+     "population": 4504185,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Efes'teki Celsus Kütüphanesi antik dünyanın en büyük kütüphanelerindendi; İzmir'in boyozu da kahvaltıların yıldızı.",
+      "en": "The Library of Celsus at Ephesus was one of the ancient world's largest libraries, and Izmir's boyoz pastry is a breakfast favourite."
+     },
+     "photo": {
+      "url": "photos/tr-35.jpg",
+      "credit": "Doğan Alpaslan Demir / Pexels",
+      "source": "https://www.pexels.com/photo/39539134/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-36",
+     "plate": 36,
+     "tr": "Kars",
+     "en": "Kars",
+     "lat": 40.61,
+     "lon": 43.09,
+     "region": {
+      "tr": "Kuzeydoğu Anadolu'da, Ermenistan sınırına yakın, yüksek bir yaylada.",
+      "en": "In north-eastern Anatolia, on a high plateau near the Armenian border."
+     },
+     "population": 268991,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kars gravyeri ve kaşarı ünlü; yakındaki Ani Ören Yeri UNESCO Dünya Mirası listesinde.",
+      "en": "Kars is known for its gruyère and kaşar cheeses, and the nearby ruins of Ani are UNESCO World Heritage."
+     },
+     "photo": {
+      "url": "photos/tr-36.jpg",
+      "credit": "Hobi Photography / Pexels",
+      "source": "https://www.pexels.com/photo/36346433/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-37",
+     "plate": 37,
+     "tr": "Kastamonu",
+     "en": "Kastamonu",
+     "lat": 41.38,
+     "lon": 33.78,
+     "region": {
+      "tr": "Batı Karadeniz'de, Küre Dağları ile Ilgaz Dağları arasında.",
+      "en": "In the western Black Sea region, between the Küre and Ilgaz mountains."
+     },
+     "population": 379934,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Taşköprü sarımsağı coğrafi işaretli; Küre Dağları Milli Parkı'nın kanyonları doğa yürüyüşçülerinin gözdesi.",
+      "en": "Taşköprü garlic has protected geographical status, and the canyons of Küre Mountains National Park are loved by hikers."
+     },
+     "photo": {
+      "url": "photos/tr-37.jpg",
+      "credit": "Nrlh Semiz / Pexels",
+      "source": "https://www.pexels.com/photo/39569519/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-38",
+     "plate": 38,
+     "tr": "Kayseri",
+     "en": "Kayseri",
+     "lat": 38.72,
+     "lon": 35.49,
+     "region": {
+      "tr": "İç Anadolu'da, sönmüş bir yanardağ olan Erciyes Dağı'nın eteğinde.",
+      "en": "In Central Anatolia, at the foot of Mount Erciyes, an extinct volcano."
+     },
+     "population": 1458991,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Pastırması ve minicik mantısıyla ünlü; şehrin üstündeki Erciyes Dağı'nda kayak yapılır.",
+      "en": "Famous for pastırma and tiny mantı dumplings; people ski on Mount Erciyes above the city."
+     },
+     "photo": {
+      "url": "photos/tr-38.jpg",
+      "credit": "Osman Arabacı / Pexels",
+      "source": "https://www.pexels.com/photo/35828552/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-39",
+     "plate": 39,
+     "tr": "Kırklareli",
+     "en": "Kırklareli",
+     "lat": 41.74,
+     "lon": 27.22,
+     "region": {
+      "tr": "Trakya'nın kuzeyinde, Bulgaristan sınırında ve Karadeniz kıyısında.",
+      "en": "In northern Thrace, on the Bulgarian border and the Black Sea coast."
+     },
+     "population": 379595,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "İğneada'daki longoz ormanları, zemini suyla kaplı ve Türkiye'de çok nadir görülen ormanlardır.",
+      "en": "The longoz forests at İğneada grow on waterlogged ground and are very rare in Türkiye."
+     },
+     "photo": {
+      "url": "photos/tr-39.jpg",
+      "credit": "Esra Erdoğdu / Pexels",
+      "source": "https://www.pexels.com/photo/34354129/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-40",
+     "plate": 40,
+     "tr": "Kırşehir",
+     "en": "Kırşehir",
+     "lat": 39.15,
+     "lon": 34.16,
+     "region": {
+      "tr": "İç Anadolu'nun ortasında, Kızılırmak'a yakın bir ovada.",
+      "en": "In the middle of Central Anatolia, on a plain near the Kızılırmak River."
+     },
+     "population": 242777,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "1272'de yapılan Cacabey Medresesi, gökyüzü gözlemleri için de kullanılan bir bilim yuvasıydı.",
+      "en": "The Cacabey Madrasa, built in 1272, was a centre of learning that was also used to observe the sky."
+     },
+     "photo": {
+      "url": "photos/tr-40.jpg",
+      "credit": "Tuğba / Pexels",
+      "source": "https://www.pexels.com/photo/15444319/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-41",
+     "plate": 41,
+     "tr": "Kocaeli",
+     "en": "Kocaeli",
+     "lat": 40.77,
+     "lon": 29.94,
+     "region": {
+      "tr": "Marmara'nın doğusunda, İzmit Körfezi'nin çevresinde.",
+      "en": "In the east of the Marmara region, around the Gulf of İzmit."
+     },
+     "population": 2161171,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "İplik gibi ince tellerden oluşan pişmaniye tatlısı Kocaeli'nin simgesidir.",
+      "en": "Pişmaniye, a sweet made of thread-thin strands like cotton candy, is Kocaeli's signature treat."
+     },
+     "photo": {
+      "url": "photos/tr-41.jpg",
+      "credit": "Yunus Tuğ / Pexels",
+      "source": "https://www.pexels.com/photo/33917215/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-42",
+     "plate": 42,
+     "tr": "Konya",
+     "en": "Konya",
+     "lat": 37.87,
+     "lon": 32.49,
+     "region": {
+      "tr": "İç Anadolu'nun güneyinde, geniş Konya Ovası'nda.",
+      "en": "In the south of Central Anatolia, on the wide Konya Plain."
+     },
+     "population": 2343409,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'nin yüzölçümü en büyük ili; upuzun etli ekmeği de Konya'ya özgü.",
+      "en": "Türkiye's largest province by area, and home of etli ekmek, an extra-long flatbread topped with minced meat."
+     },
+     "photo": {
+      "url": "photos/tr-42.jpg",
+      "credit": "Hobi Photography / Pexels",
+      "source": "https://www.pexels.com/photo/30203762/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-43",
+     "plate": 43,
+     "tr": "Kütahya",
+     "en": "Kütahya",
+     "lat": 39.42,
+     "lon": 29.99,
+     "region": {
+      "tr": "İç Ege'de, Porsuk Çayı'nın yukarı vadisinde.",
+      "en": "In the inner Aegean region, in the upper valley of the Porsuk River."
+     },
+     "population": 570478,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kütahya yüzyıllardır süren çini ve seramik ustalığıyla ünlü; kentte bir Çini Müzesi var.",
+      "en": "Kütahya is renowned for centuries of tile and ceramic craftsmanship and even has a Tile Museum."
+     },
+     "photo": {
+      "url": "photos/tr-43.jpg",
+      "credit": "esrannuur / Pexels",
+      "source": "https://www.pexels.com/photo/10457507/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-44",
+     "plate": 44,
+     "tr": "Malatya",
+     "en": "Malatya",
+     "lat": 38.35,
+     "lon": 38.32,
+     "region": {
+      "tr": "Doğu Anadolu'nun batısında, Fırat Nehri'ne yakın verimli bir ovada.",
+      "en": "In the west of eastern Anatolia, on a fertile plain near the Euphrates."
+     },
+     "population": 755854,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Dünyada satılan kuru kayısının büyük bölümü Malatya'da yetişir.",
+      "en": "A large share of the world's dried apricots is grown in Malatya."
+     },
+     "photo": {
+      "url": "photos/tr-44.jpg",
+      "credit": "Serkan Gönültaş / Pexels",
+      "source": "https://www.pexels.com/photo/15052174/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-45",
+     "plate": 45,
+     "tr": "Manisa",
+     "en": "Manisa",
+     "lat": 38.61,
+     "lon": 27.43,
+     "region": {
+      "tr": "Ege'nin iç kesiminde, Gediz Ovası'nda, Spil Dağı'nın eteğinde.",
+      "en": "Inland in the Aegean region, on the Gediz plain at the foot of Mount Spil."
+     },
+     "population": 1477756,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Onlarca baharatla yapılan mesir macunu her bahar meydana saçılır; bu gelenek UNESCO listesinde.",
+      "en": "Every spring, mesir paste made with dozens of spices is tossed to the crowds; the custom is on UNESCO's heritage list."
+     },
+     "photo": {
+      "url": "photos/tr-45.jpg",
+      "credit": "Rana Nur Akpınar / Pexels",
+      "source": "https://www.pexels.com/photo/37535949/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-46",
+     "plate": 46,
+     "tr": "Kahramanmaraş",
+     "en": "Kahramanmaraş",
+     "lat": 37.58,
+     "lon": 36.93,
+     "region": {
+      "tr": "Akdeniz ile Güneydoğu Anadolu arasında, Ahır Dağı'nın eteğinde.",
+      "en": "Between the Mediterranean and south-eastern Anatolia, at the foot of Mount Ahır."
+     },
+     "population": 1146278,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Keçi sütü ve salepten yapılan dövme dondurma o kadar sıkıdır ki bıçak ve çatalla yenebilir.",
+      "en": "Its beaten ice cream, made with goat's milk and salep, is so firm you can eat it with a knife and fork."
+     },
+     "photo": {
+      "url": "photos/tr-46.jpg",
+      "credit": "VAROL • / Pexels",
+      "source": "https://www.pexels.com/photo/34093716/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-47",
+     "plate": 47,
+     "tr": "Mardin",
+     "en": "Mardin",
+     "lat": 37.31,
+     "lon": 40.74,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Mezopotamya ovasına bakan bir tepenin yamacında.",
+      "en": "In south-eastern Anatolia, on a hillside overlooking the plains of Mesopotamia."
+     },
+     "population": 903576,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Sarı taştan evler yamaca basamak basamak dizilir; Midyat'ta gümüş telkari sanatı yaşatılır.",
+      "en": "Honey-coloured stone houses climb the hillside in steps, and in Midyat silver filigree is still made by hand."
+     },
+     "photo": {
+      "url": "photos/tr-47.jpg",
+      "credit": "Hobi Photography / Pexels",
+      "source": "https://www.pexels.com/photo/32163154/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-48",
+     "plate": 48,
+     "tr": "Muğla",
+     "en": "Muğla",
+     "lat": 37.22,
+     "lon": 28.36,
+     "region": {
+      "tr": "Türkiye'nin güneybatı ucunda, Ege ile Akdeniz'in buluştuğu kıyıda.",
+      "en": "At Türkiye's south-western corner, where the Aegean meets the Mediterranean."
+     },
+     "population": 1099547,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Dalyan'daki İztuzu Plajı, Caretta caretta deniz kaplumbağalarının yumurtlamaya geldiği korunan bir sahil.",
+      "en": "İztuzu Beach at Dalyan is a protected shore where loggerhead sea turtles come to lay their eggs."
+     },
+     "photo": {
+      "url": "photos/tr-48.jpg",
+      "credit": "Hilal / Pexels",
+      "source": "https://www.pexels.com/photo/33588533/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-49",
+     "plate": 49,
+     "tr": "Muş",
+     "en": "Muş",
+     "lat": 38.73,
+     "lon": 41.49,
+     "region": {
+      "tr": "Doğu Anadolu'da, Murat Nehri'nin geçtiği Muş Ovası'nda.",
+      "en": "In eastern Anatolia, on the Muş plain crossed by the Murat River."
+     },
+     "population": 389127,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Baharda, dünyada yalnızca bu yörede yetişen kırmızı Muş lalesi ovayı süsler.",
+      "en": "In spring the red Muş tulip, which grows wild only in this area, brightens the plain."
+     }
+    },
+    {
+     "id": "tr-50",
+     "plate": 50,
+     "tr": "Nevşehir",
+     "en": "Nevşehir",
+     "lat": 38.63,
+     "lon": 34.72,
+     "region": {
+      "tr": "İç Anadolu'da, peri bacalarıyla ünlü Kapadokya'nın kalbinde.",
+      "en": "In Central Anatolia, in the heart of Cappadocia and its fairy chimneys."
+     },
+     "population": 320150,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Derinkuyu yeraltı şehri, toprağın onlarca metre altına inen katlarıyla binlerce kişiyi barındırabiliyordu.",
+      "en": "The underground city of Derinkuyu, with levels reaching dozens of metres down, could shelter thousands of people."
+     },
+     "photo": {
+      "url": "photos/tr-50.jpg",
+      "credit": "Ch Jawad / Pexels",
+      "source": "https://www.pexels.com/photo/31536792/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-51",
+     "plate": 51,
+     "tr": "Niğde",
+     "en": "Niğde",
+     "lat": 37.97,
+     "lon": 34.68,
+     "region": {
+      "tr": "İç Anadolu'nun güneyinde, Aladağlar ile Melendiz Dağları arasında.",
+      "en": "In the south of Central Anatolia, between the Aladağlar and Melendiz mountains."
+     },
+     "population": 374492,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Niğde, Türkiye'nin en çok patates üreten illerinden; Aladağlar ise dağcıların gözdesi.",
+      "en": "Niğde is one of Türkiye's top potato-growing provinces, and the Aladağlar range is a favourite of climbers."
+     },
+     "photo": {
+      "url": "photos/tr-51.jpg",
+      "credit": "Fatih Doğrul / Pexels",
+      "source": "https://www.pexels.com/photo/10330049/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-52",
+     "plate": 52,
+     "tr": "Ordu",
+     "en": "Ordu",
+     "lat": 40.98,
+     "lon": 37.88,
+     "region": {
+      "tr": "Orta Karadeniz kıyısında, yeşil tepelerin denize indiği yerde.",
+      "en": "On the central Black Sea coast, where green hills roll down to the sea."
+     },
+     "population": 768087,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'nin en çok fındık üreten ili; Boztepe'ye teleferikle çıkıp şehri kuş bakışı izleyebilirsiniz.",
+      "en": "Türkiye's top hazelnut-producing province; a cable car takes you up Boztepe for a bird's-eye view of the city."
+     },
+     "photo": {
+      "url": "photos/tr-52.jpg",
+      "credit": "kemal can acartürk / Pexels",
+      "source": "https://www.pexels.com/photo/22747747/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-53",
+     "plate": 53,
+     "tr": "Rize",
+     "en": "Rize",
+     "lat": 41.02,
+     "lon": 40.52,
+     "region": {
+      "tr": "Doğu Karadeniz'de, Kaçkar Dağları ile deniz arasında.",
+      "en": "In the eastern Black Sea region, between the Kaçkar Mountains and the sea."
+     },
+     "population": 346947,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'de içilen çayın büyük bölümü Rize'nin yamaçlarındaki bahçelerden toplanır.",
+      "en": "Much of the tea drunk in Türkiye is picked in the hillside gardens of Rize."
+     },
+     "photo": {
+      "url": "photos/tr-53.jpg",
+      "credit": "serap sağbaş / Pexels",
+      "source": "https://www.pexels.com/photo/33474733/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-54",
+     "plate": 54,
+     "tr": "Sakarya",
+     "en": "Sakarya",
+     "lat": 40.77,
+     "lon": 30.4,
+     "region": {
+      "tr": "Marmara'nın doğusunda, Sapanca Gölü ile Sakarya Nehri arasında.",
+      "en": "In the east of the Marmara region, between Lake Sapanca and the Sakarya River."
+     },
+     "population": 1123693,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Ekmeğin baharatlı et suyuna batırılarak köfteyle sunulduğu ıslama köfte, Sakarya'nın meşhur lezzeti.",
+      "en": "Islama köfte, meatballs served on bread soaked in spiced meat broth, is Sakarya's famous dish."
+     },
+     "photo": {
+      "url": "photos/tr-54.jpg",
+      "credit": "Tuba Din / Pexels",
+      "source": "https://www.pexels.com/photo/30483837/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-55",
+     "plate": 55,
+     "tr": "Samsun",
+     "en": "Samsun",
+     "lat": 41.29,
+     "lon": 36.33,
+     "region": {
+      "tr": "Orta Karadeniz kıyısında, Kızılırmak ile Yeşilırmak deltaları arasında.",
+      "en": "On the central Black Sea coast, between the Kızılırmak and Yeşilırmak deltas."
+     },
+     "population": 1392403,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kızılırmak Deltası, 300'den fazla kuş türüne ev sahipliği yapan önemli bir sulak alan.",
+      "en": "The Kızılırmak Delta is an important wetland that is home to more than 300 bird species."
+     },
+     "photo": {
+      "url": "photos/tr-55.jpg",
+      "credit": "Nrlh Semiz / Pexels",
+      "source": "https://www.pexels.com/photo/39540437/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-56",
+     "plate": 56,
+     "tr": "Siirt",
+     "en": "Siirt",
+     "lat": 37.93,
+     "lon": 41.94,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Botan Çayı ile Dicle Nehri'ne yakın.",
+      "en": "In south-eastern Anatolia, near the Botan and Tigris rivers."
+     },
+     "population": 332369,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Büryan kebabı kuyu biçimli fırınlarda saatlerce pişirilir; Siirt fıstığı da iri tanesiyle ünlü.",
+      "en": "Büryan kebab is slow-cooked for hours in pit ovens, and Siirt pistachios are known for their large kernels."
+     },
+     "photo": {
+      "url": "photos/tr-56.jpg",
+      "credit": "Meral Oral / Pexels",
+      "source": "https://www.pexels.com/photo/27581932/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-57",
+     "plate": 57,
+     "tr": "Sinop",
+     "en": "Sinop",
+     "lat": 42.02,
+     "lon": 35.15,
+     "region": {
+      "tr": "Orta Karadeniz'de, denize uzanan bir yarımadanın üzerinde.",
+      "en": "In the central Black Sea region, on a peninsula reaching out into the sea."
+     },
+     "population": 225848,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'nin en kuzey noktası İnceburun burada; Sinop'un doğal limanı Karadeniz'in en korunaklılarından.",
+      "en": "Türkiye's northernmost point, İnceburun, is here, and Sinop's natural harbour is one of the most sheltered on the Black Sea."
+     },
+     "photo": {
+      "url": "photos/tr-57.jpg",
+      "credit": "Kemal arda Yarar / Pexels",
+      "source": "https://www.pexels.com/photo/39583651/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-58",
+     "plate": 58,
+     "tr": "Sivas",
+     "en": "Sivas",
+     "lat": 39.75,
+     "lon": 37.01,
+     "region": {
+      "tr": "İç Anadolu'nun doğusunda, Kızılırmak kıyısında, yüksek bir yaylada.",
+      "en": "In the east of Central Anatolia, on a high plateau beside the Kızılırmak."
+     },
+     "population": 631401,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Dünyaca tanınan Kangal çoban köpeği, adını Sivas'ın Kangal ilçesinden alır.",
+      "en": "The world-famous Kangal shepherd dog is named after Sivas's Kangal district."
+     },
+     "photo": {
+      "url": "photos/tr-58.jpg",
+      "credit": "Nrlh Semiz / Pexels",
+      "source": "https://www.pexels.com/photo/39367627/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-59",
+     "plate": 59,
+     "tr": "Tekirdağ",
+     "en": "Tekirdağ",
+     "lat": 40.98,
+     "lon": 27.51,
+     "region": {
+      "tr": "Trakya'da, Marmara Denizi'nin kuzey kıyısında.",
+      "en": "In Thrace, on the northern shore of the Sea of Marmara."
+     },
+     "population": 1208441,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Tekirdağ köftesi şehrin simgesi; Uçmakdere'nin tepeleri yamaç paraşütçülerinin gözdesi.",
+      "en": "Tekirdağ köfte is the city's signature dish, and the hills above Uçmakdere are popular with paragliders."
+     },
+     "photo": {
+      "url": "photos/tr-59.jpg",
+      "credit": "İlhan ÇAÇA / Pexels",
+      "source": "https://www.pexels.com/photo/32507652/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-60",
+     "plate": 60,
+     "tr": "Tokat",
+     "en": "Tokat",
+     "lat": 40.32,
+     "lon": 36.55,
+     "region": {
+      "tr": "Orta Karadeniz'in iç kesiminde, Yeşilırmak vadisinde.",
+      "en": "Inland in the central Black Sea region, in the Yeşilırmak valley."
+     },
+     "population": 614141,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Tokat, tahta kalıplarla kumaşa desen basılan yazma sanatı ve patlıcanlı Tokat kebabıyla ünlü.",
+      "en": "Tokat is known for yazma, hand-printing patterns onto cloth with wooden blocks, and for its aubergine kebab."
+     },
+     "photo": {
+      "url": "photos/tr-60.jpg",
+      "credit": "Kadrajımda Bugün / Pexels",
+      "source": "https://www.pexels.com/photo/31609382/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-61",
+     "plate": 61,
+     "tr": "Trabzon",
+     "en": "Trabzon",
+     "lat": 41.0,
+     "lon": 39.73,
+     "region": {
+      "tr": "Doğu Karadeniz kıyısında, yeşil dağların denize indiği yerde.",
+      "en": "On the eastern Black Sea coast, where green mountains drop to the sea."
+     },
+     "population": 823323,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Uzungöl, bir heyelanın vadiyi kapatmasıyla oluşmuş bir göl; Akçaabat köftesi de Trabzon'un lezzeti.",
+      "en": "Uzungöl formed when a landslide blocked a valley, and Akçaabat meatballs are a Trabzon favourite."
+     },
+     "photo": {
+      "url": "photos/tr-61.jpg",
+      "credit": "birkaybolushikayesi / Pexels",
+      "source": "https://www.pexels.com/photo/26280221/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-62",
+     "plate": 62,
+     "tr": "Tunceli",
+     "en": "Tunceli",
+     "lat": 39.11,
+     "lon": 39.55,
+     "region": {
+      "tr": "Doğu Anadolu'da, Munzur Dağları'nın eteğinde, Munzur Çayı vadisinde.",
+      "en": "In eastern Anatolia, at the foot of the Munzur Mountains, in the Munzur valley."
+     },
+     "population": 85083,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Munzur Vadisi Milli Parkı, buz gibi kaynakları ve nadir bitkileriyle Türkiye'nin en zengin doğa alanlarından.",
+      "en": "Munzur Valley National Park, with its icy springs and rare plants, is one of Türkiye's richest natural areas."
+     },
+     "photo": {
+      "url": "photos/tr-62.jpg",
+      "credit": "Onur Polat / Pexels",
+      "source": "https://www.pexels.com/photo/37166542/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-63",
+     "plate": 63,
+     "tr": "Şanlıurfa",
+     "en": "Şanlıurfa",
+     "lat": 37.16,
+     "lon": 38.79,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Harran Ovası'nın kuzeyinde.",
+      "en": "In south-eastern Anatolia, north of the Harran plain."
+     },
+     "population": 2265800,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Göbeklitepe yaklaşık 11.600 yıllık; Stonehenge'den ve Mısır piramitlerinden binlerce yıl daha eski.",
+      "en": "Göbeklitepe is about 11,600 years old, thousands of years older than Stonehenge and the Egyptian pyramids."
+     },
+     "photo": {
+      "url": "photos/tr-63.jpg",
+      "credit": "Mihman Duğanlı / Pexels",
+      "source": "https://www.pexels.com/photo/24425159/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-64",
+     "plate": 64,
+     "tr": "Uşak",
+     "en": "Uşak",
+     "lat": 38.67,
+     "lon": 29.41,
+     "region": {
+      "tr": "İç Ege'de, Ege kıyısı ile İç Anadolu arasında.",
+      "en": "In the inner Aegean region, between the Aegean coast and Central Anatolia."
+     },
+     "population": 374405,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Uşak halıları o kadar ünlüydü ki 16. yüzyıl Avrupa tablolarında sıkça resmedildi.",
+      "en": "Uşak carpets were so famous that they often appear in 16th-century European paintings."
+     },
+     "photo": {
+      "url": "photos/tr-64.jpg",
+      "credit": "Hale Ş / Pexels",
+      "source": "https://www.pexels.com/photo/38943770/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-65",
+     "plate": 65,
+     "tr": "Van",
+     "en": "Van",
+     "lat": 38.5,
+     "lon": 43.39,
+     "region": {
+      "tr": "Doğu Anadolu'da, Türkiye'nin en büyük gölü Van Gölü'nün doğu kıyısında.",
+      "en": "In eastern Anatolia, on the eastern shore of Lake Van, Türkiye's largest lake."
+     },
+     "population": 1112013,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Bir gözü mavi, bir gözü kehribar olabilen Van kedisi, çoğu kedinin aksine suda yüzmeyi sever.",
+      "en": "The Van cat, which can have one blue eye and one amber eye, loves swimming, unlike most cats."
+     },
+     "photo": {
+      "url": "photos/tr-65.jpg",
+      "credit": "Ensar * / Pexels",
+      "source": "https://www.pexels.com/photo/27065004/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-66",
+     "plate": 66,
+     "tr": "Yozgat",
+     "en": "Yozgat",
+     "lat": 39.82,
+     "lon": 34.81,
+     "region": {
+      "tr": "İç Anadolu'nun ortasında, Bozok Yaylası'nda.",
+      "en": "In the middle of Central Anatolia, on the Bozok plateau."
+     },
+     "population": 413208,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Yozgat Çamlığı, 1958'de Türkiye'nin ilk milli parkı ilan edildi.",
+      "en": "The Yozgat pine forest became Türkiye's first national park in 1958."
+     },
+     "photo": {
+      "url": "photos/tr-66.jpg",
+      "credit": "Yusuf Onuk / Pexels",
+      "source": "https://www.pexels.com/photo/27531298/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-67",
+     "plate": 67,
+     "tr": "Zonguldak",
+     "en": "Zonguldak",
+     "lat": 41.45,
+     "lon": 31.79,
+     "region": {
+      "tr": "Batı Karadeniz kıyısında, ormanlı tepeler arasında.",
+      "en": "On the western Black Sea coast, among wooded hills."
+     },
+     "population": 585203,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'de taş kömürünün çıkarıldığı başlıca il; Gökgöl Mağarası damlataşlarıyla görülmeye değer.",
+      "en": "Türkiye's main hard-coal mining province; Gökgöl Cave and its stalactites are well worth a visit."
+     },
+     "photo": {
+      "url": "photos/tr-67.jpg",
+      "credit": "Osman İçli / Pexels",
+      "source": "https://www.pexels.com/photo/37469817/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-68",
+     "plate": 68,
+     "tr": "Aksaray",
+     "en": "Aksaray",
+     "lat": 38.37,
+     "lon": 34.02,
+     "region": {
+      "tr": "İç Anadolu'da, Tuz Gölü ile Hasan Dağı arasında.",
+      "en": "In Central Anatolia, between Lake Tuz and Mount Hasan."
+     },
+     "population": 441136,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Ihlara Vadisi, Melendiz Çayı'nın oyduğu yaklaşık 14 km'lik bir kanyon; kayalara oyulmuş eski yapılarla dolu.",
+      "en": "The Ihlara Valley is a canyon about 14 km long carved by the Melendiz stream and full of old rock-cut buildings."
+     },
+     "photo": {
+      "url": "photos/tr-68.jpg",
+      "credit": "Çağrı / Pexels",
+      "source": "https://www.pexels.com/photo/40875029/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-69",
+     "plate": 69,
+     "tr": "Bayburt",
+     "en": "Bayburt",
+     "lat": 40.26,
+     "lon": 40.23,
+     "region": {
+      "tr": "Kuzeydoğu Anadolu'da, Çoruh Nehri kıyısında.",
+      "en": "In north-eastern Anatolia, on the banks of the Çoruh River."
+     },
+     "population": 82836,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'nin en az nüfuslu ili; kentin üstündeki Bayburt Kalesi, Çoruh vadisine yukarıdan bakar.",
+      "en": "Türkiye's least populous province; Bayburt Castle looks down over the Çoruh valley from above the town."
+     },
+     "photo": {
+      "url": "photos/tr-69.jpg",
+      "credit": "Betül / Pexels",
+      "source": "https://www.pexels.com/photo/33686959/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-70",
+     "plate": 70,
+     "tr": "Karaman",
+     "en": "Karaman",
+     "lat": 37.18,
+     "lon": 33.22,
+     "region": {
+      "tr": "İç Anadolu'nun güneyinde, Toros Dağları'nın kuzey eteğinde.",
+      "en": "In the south of Central Anatolia, on the northern slopes of the Taurus Mountains."
+     },
+     "population": 262355,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "1277'de Türkçeyi resmî dil ilan eden ferman burada yayımlandı; Karaman her yıl Dil Bayramı'nı kutlar.",
+      "en": "In 1277 a decree issued here made Turkish the official language, and Karaman celebrates a Language Festival every year."
+     },
+     "photo": {
+      "url": "photos/tr-70.jpg",
+      "credit": "Hilal / Pexels",
+      "source": "https://www.pexels.com/photo/32254057/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-71",
+     "plate": 71,
+     "tr": "Kırıkkale",
+     "en": "Kırıkkale",
+     "lat": 39.84,
+     "lon": 33.51,
+     "region": {
+      "tr": "İç Anadolu'da, Ankara'nın doğusunda, Kızılırmak kıyısında.",
+      "en": "In Central Anatolia, east of Ankara, on the Kızılırmak River."
+     },
+     "population": 282830,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Tamamı Türkiye'de akan en uzun nehir olan Kızılırmak, kentin hemen yanından geçer.",
+      "en": "The Kızılırmak, the longest river flowing entirely within Türkiye, runs right past the city."
+     },
+     "photo": {
+      "url": "photos/tr-71.jpg",
+      "credit": "Kübra / Pexels",
+      "source": "https://www.pexels.com/photo/30558211/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-72",
+     "plate": 72,
+     "tr": "Batman",
+     "en": "Batman",
+     "lat": 37.88,
+     "lon": 41.12,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Dicle Nehri ile Batman Çayı arasında.",
+      "en": "In south-eastern Anatolia, between the Tigris and the Batman River."
+     },
+     "population": 662626,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'de ilk ticari petrol 1940'ta Raman Dağı'nda bulundu; kent bu sayede hızla büyüdü.",
+      "en": "Türkiye's first commercial oil was found on Mount Raman in 1940, and the city grew quickly as a result."
+     },
+     "photo": {
+      "url": "photos/tr-72.jpg",
+      "credit": "Meryem / Pexels",
+      "source": "https://www.pexels.com/photo/26836121/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-73",
+     "plate": 73,
+     "tr": "Şırnak",
+     "en": "Şırnak",
+     "lat": 37.52,
+     "lon": 42.46,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Irak ve Suriye sınırına yakın dağlık bir bölgede.",
+      "en": "In south-eastern Anatolia, in mountainous country near the Iraqi and Syrian borders."
+     },
+     "population": 573666,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Dicle Nehri, Şırnak'ın Cizre ilçesinden geçtikten sonra Türkiye'den ayrılır.",
+      "en": "The Tigris flows through Şırnak's Cizre district shortly before it leaves Türkiye."
+     },
+     "photo": {
+      "url": "photos/tr-73.jpg",
+      "credit": "Mehmet Karaca / Pexels",
+      "source": "https://www.pexels.com/photo/27684749/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-74",
+     "plate": 74,
+     "tr": "Bartın",
+     "en": "Bartın",
+     "lat": 41.63,
+     "lon": 32.34,
+     "region": {
+      "tr": "Batı Karadeniz kıyısında, Bartın Çayı'nın denize ulaştığı yerin yakınında.",
+      "en": "On the western Black Sea coast, near the mouth of the Bartın River."
+     },
+     "population": 206663,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Bartın'ın Amasra ilçesi, Ceneviz surlarıyla çevrili küçük bir yarımadanın üzerine kurulu.",
+      "en": "Bartın's Amasra district sits on a small peninsula ringed by Genoese walls."
+     },
+     "photo": {
+      "url": "photos/tr-74.jpg",
+      "credit": "Zeynep Gül Ceylan / Pexels",
+      "source": "https://www.pexels.com/photo/18687721/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-75",
+     "plate": 75,
+     "tr": "Ardahan",
+     "en": "Ardahan",
+     "lat": 41.11,
+     "lon": 42.7,
+     "region": {
+      "tr": "Kuzeydoğu Anadolu'da, Gürcistan sınırında, yüksek ve serin bir yaylada.",
+      "en": "In north-eastern Anatolia, on a high, cool plateau on the Georgian border."
+     },
+     "population": 90392,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kışın donan Çıldır Gölü'nün üstünde atlı kızaklar gezer, buzda delik açılarak balık tutulur.",
+      "en": "In winter, horse-drawn sleighs glide across frozen Lake Çıldır, and people fish through holes in the ice."
+     },
+     "photo": {
+      "url": "photos/tr-75.jpg",
+      "credit": "Fatih Güney / Pexels",
+      "source": "https://www.pexels.com/photo/15392124/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-76",
+     "plate": 76,
+     "tr": "Iğdır",
+     "en": "Iğdır",
+     "lat": 39.92,
+     "lon": 44.05,
+     "region": {
+      "tr": "Türkiye'nin en doğusunda, Ağrı Dağı'nın kuzey eteğindeki ovada.",
+      "en": "In Türkiye's far east, on the plain at the northern foot of Mount Ağrı."
+     },
+     "population": 205071,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Doğu Anadolu'nun yüksek yaylaları arasında, daha alçak ve ılıman bir ovada kurulu; Iğdır kayısısı çok sevilir.",
+      "en": "It lies on a lower, milder plain among eastern Anatolia's high plateaus, and Iğdır apricots are much loved."
+     },
+     "photo": {
+      "url": "photos/tr-76.jpg",
+      "credit": "Özkan AYGÜN / Pexels",
+      "source": "https://www.pexels.com/photo/10158044/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-77",
+     "plate": 77,
+     "tr": "Yalova",
+     "en": "Yalova",
+     "lat": 40.66,
+     "lon": 29.27,
+     "region": {
+      "tr": "Marmara Denizi'nin güney kıyısında, İzmit Körfezi'nin girişinde.",
+      "en": "On the southern shore of the Sea of Marmara, at the mouth of the Gulf of İzmit."
+     },
+     "population": 311635,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'nin yüzölçümü en küçük ili; Termal'deki kaplıcalar Roma döneminden beri kullanılır.",
+      "en": "Türkiye's smallest province by area; the hot springs at Termal have been used since Roman times."
+     },
+     "photo": {
+      "url": "photos/tr-77.jpg",
+      "credit": "Yunus Tuğ / Pexels",
+      "source": "https://www.pexels.com/photo/33917213/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-78",
+     "plate": 78,
+     "tr": "Karabük",
+     "en": "Karabük",
+     "lat": 41.2,
+     "lon": 32.62,
+     "region": {
+      "tr": "Batı Karadeniz'in iç kesiminde, ormanlık vadiler arasında.",
+      "en": "Inland in the western Black Sea region, among forested valleys."
+     },
+     "population": 249614,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Safranbolu ahşap Osmanlı evleriyle UNESCO listesinde; adını bir zamanlar burada yetişen safrandan alır.",
+      "en": "Safranbolu is on UNESCO's list for its wooden Ottoman houses and takes its name from the saffron once grown here."
+     },
+     "photo": {
+      "url": "photos/tr-78.jpg",
+      "credit": "Fotoğrafınruhu / Pexels",
+      "source": "https://www.pexels.com/photo/16793889/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-79",
+     "plate": 79,
+     "tr": "Kilis",
+     "en": "Kilis",
+     "lat": 36.72,
+     "lon": 37.11,
+     "region": {
+      "tr": "Güneydoğu Anadolu'da, Gaziantep'in güneyinde, Suriye sınırına yakın.",
+      "en": "In south-eastern Anatolia, south of Gaziantep, near the Syrian border."
+     },
+     "population": 157363,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Kilis zeytinyağı ve kendine özgü Kilis tavası ünlü; il, Türkiye'nin en küçük illerinden biri.",
+      "en": "Kilis is known for its olive oil and its own oven dish, Kilis tava, and is one of Türkiye's smallest provinces."
+     },
+     "photo": {
+      "url": "photos/tr-79.jpg",
+      "credit": "Mahmut Uluğtekin / Pexels",
+      "source": "https://www.pexels.com/photo/17528758/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-80",
+     "plate": 80,
+     "tr": "Osmaniye",
+     "en": "Osmaniye",
+     "lat": 37.07,
+     "lon": 36.25,
+     "region": {
+      "tr": "Akdeniz'in doğusunda, Çukurova ile Amanos Dağları arasında.",
+      "en": "In the eastern Mediterranean region, between the Çukurova plain and the Amanos Mountains."
+     },
+     "population": 564123,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Türkiye'nin en çok yer fıstığı üreten ili; Karatepe-Aslantaş'taki yazıtlar eski bir yazının çözülmesine yardım etti.",
+      "en": "Türkiye's top peanut-growing province; inscriptions at Karatepe-Aslantaş helped scholars decipher an ancient script."
+     },
+     "photo": {
+      "url": "photos/tr-80.jpg",
+      "credit": "Yanakin / Pexels",
+      "source": "https://www.pexels.com/photo/32174717/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "tr-81",
+     "plate": 81,
+     "tr": "Düzce",
+     "en": "Düzce",
+     "lat": 40.84,
+     "lon": 31.16,
+     "region": {
+      "tr": "Batı Karadeniz'de, İstanbul-Ankara yolu üzerinde, Melen Çayı'nın ovasında.",
+      "en": "In the western Black Sea region, on the Istanbul-Ankara route, on the Melen plain."
+     },
+     "population": 415622,
+     "popYear": 2025,
+     "popOf": "province",
+     "popSource": "TÜİK ADNKS 2025",
+     "fact": {
+      "tr": "Akçakoca'nın uzun kumsalları ve ormanların içindeki Güzeldere Şelalesi Düzce'nin gözde doğa durakları.",
+      "en": "Akçakoca's long beaches and the Güzeldere Waterfall in the forest are Düzce's favourite nature spots."
+     },
+     "photo": {
+      "url": "photos/tr-81.jpg",
+      "credit": "Hobi Photography / Pexels",
+      "source": "https://www.pexels.com/photo/40947493/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "IT",
+   "tr": "İtalya",
+   "en": "Italy",
+   "worldName": "Italy",
+   "cities": [
+    {
+     "id": "it-venice",
+     "tr": "Venedik",
+     "en": "Venice",
+     "lat": 45.44,
+     "lon": 12.33,
+     "region": {
+      "tr": "İtalya'nın kuzeydoğusunda, Adriyatik kıyısında, 118 adanın üzerine kurulu.",
+      "en": "In north-eastern Italy, on the Adriatic coast, built across 118 small islands."
+     },
+     "population": 249881,
+     "popYear": 2026,
+     "popOf": "city",
+     "popSource": "Wikidata (2026-07-31)",
+     "fact": {
+      "tr": "Venedik'te araba yok; şehirde ulaşım tekneler, vaporettolar ve 400'e yakın köprüyle sağlanır.",
+      "en": "There are no cars in Venice; people get around by boat, water bus and nearly 400 bridges."
+     },
+     "photo": {
+      "url": "photos/it-venice.jpg",
+      "credit": "Kağan Karatay / Pexels",
+      "source": "https://www.pexels.com/photo/31122673/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "it-florence",
+     "tr": "Floransa",
+     "en": "Florence",
+     "lat": 43.77,
+     "lon": 11.25,
+     "region": {
+      "tr": "Orta İtalya'da, Toskana bölgesinde, Arno Nehri'nin iki yakasında.",
+      "en": "In central Italy, in Tuscany, on both banks of the River Arno."
+     },
+     "population": 360603,
+     "popYear": 2026,
+     "popOf": "city",
+     "popSource": "Wikidata (2026-07-31)",
+     "fact": {
+      "tr": "Floransa Katedrali'nin kubbesi, bugün bile dünyanın tuğladan yapılmış en büyük kubbesi.",
+      "en": "The dome of Florence Cathedral is still the largest brick dome ever built."
+     },
+     "photo": {
+      "url": "photos/it-florence.jpg",
+      "credit": "Ch Jawad / Pexels",
+      "source": "https://www.pexels.com/photo/38495397/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "it-rome",
+     "tr": "Roma",
+     "en": "Rome",
+     "lat": 41.89,
+     "lon": 12.48,
+     "region": {
+      "tr": "İtalya'nın orta batısında, Tiber Nehri kıyısında, yedi tepe üzerine kurulu.",
+      "en": "In west-central Italy, on the River Tiber, built on seven hills."
+     },
+     "population": 2743851,
+     "popYear": 2026,
+     "popOf": "city",
+     "popSource": "Wikidata (2026-07-31)",
+     "fact": {
+      "tr": "Pantheon'un kubbesi yaklaşık 1.900 yıldır dünyanın en büyük donatısız beton kubbesi.",
+      "en": "For about 1,900 years the Pantheon's dome has been the largest unreinforced concrete dome in the world."
+     },
+     "photo": {
+      "url": "photos/it-rome.jpg",
+      "credit": "@ATHO&GOODLIFE / Pexels",
+      "source": "https://www.pexels.com/photo/35545683/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GB",
+   "tr": "Birleşik Krallık",
+   "en": "United Kingdom",
+   "worldName": "United Kingdom",
+   "cities": [
+    {
+     "id": "gb-edinburgh",
+     "tr": "Edinburgh",
+     "en": "Edinburgh",
+     "lat": 55.95,
+     "lon": -3.19,
+     "region": {
+      "tr": "İskoçya'nın doğu kıyısında, Forth Körfezi'nin güneyinde, eski volkanik tepeler arasında.",
+      "en": "On Scotland's east coast, south of the Firth of Forth, among old volcanic hills."
+     },
+     "population": 531370,
+     "popYear": 2025,
+     "popOf": "city",
+     "popSource": "NRS mid-year estimate 2025 (council area, via Wikipedia)",
+     "fact": {
+      "tr": "Edinburgh Kalesi, milyonlarca yıl önce sönmüş bir yanardağın kalıntısı olan kayanın tepesinde durur.",
+      "en": "Edinburgh Castle stands on top of the remains of a volcano that went extinct millions of years ago."
+     },
+     "photo": {
+      "url": "photos/gb-edinburgh.jpg",
+      "credit": "K / Pexels",
+      "source": "https://www.pexels.com/photo/28845630/",
+      "license": "Pexels License"
+     }
+    },
+    {
+     "id": "gb-london",
+     "tr": "Londra",
+     "en": "London",
+     "lat": 51.51,
+     "lon": -0.13,
+     "region": {
+      "tr": "İngiltere'nin güneydoğusunda, Thames Nehri'nin iki yakasında.",
+      "en": "In south-east England, on both banks of the River Thames."
+     },
+     "population": 8799728,
+     "popYear": 2021,
+     "popOf": "city",
+     "popSource": "Wikidata (ONS Census 2021, Greater London)",
+     "fact": {
+      "tr": "Londra metrosu 1863'te açıldı; dünyanın ilk yeraltı demiryolu.",
+      "en": "The London Underground opened in 1863, making it the world's first underground railway."
+     },
+     "photo": {
+      "url": "photos/gb-london.jpg",
+      "credit": "Andras Stefuca / Pexels",
+      "source": "https://www.pexels.com/photo/18351703/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CZ",
+   "tr": "Çekya",
+   "en": "Czechia",
+   "worldName": "Czechia",
+   "cities": [
+    {
+     "id": "cz-prague",
+     "tr": "Prag",
+     "en": "Prague",
+     "lat": 50.09,
+     "lon": 14.42,
+     "region": {
+      "tr": "Çekya'nın ortasında, Vltava Nehri'nin kıvrımında.",
+      "en": "In the middle of Czechia, on a bend of the Vltava River."
+     },
+     "population": 1397880,
+     "popYear": 2025,
+     "popOf": "city",
+     "popSource": "Wikidata (2025)",
+     "fact": {
+      "tr": "Prag'ın 1410'da yapılan astronomik saati, hâlâ çalışan en eski astronomik saat.",
+      "en": "Prague's astronomical clock, built in 1410, is the oldest astronomical clock still working."
+     },
+     "photo": {
+      "url": "photos/cz-prague.jpg",
+      "credit": "Alec Doualetas / Pexels",
+      "source": "https://www.pexels.com/photo/35135025/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "PT",
+   "tr": "Portekiz",
+   "en": "Portugal",
+   "worldName": "Portugal",
+   "cities": [
+    {
+     "id": "pt-lisbon",
+     "tr": "Lizbon",
+     "en": "Lisbon",
+     "lat": 38.71,
+     "lon": -9.14,
+     "region": {
+      "tr": "Portekiz'in batı kıyısında, Tejo Nehri'nin Atlas Okyanusu'na açıldığı yerde.",
+      "en": "On Portugal's west coast, where the River Tagus opens into the Atlantic."
+     },
+     "population": 545796,
+     "popYear": 2021,
+     "popOf": "city",
+     "popSource": "Wikidata (INE Census 2021)",
+     "fact": {
+      "tr": "Yedi tepe üzerine kurulu Lizbon'da sarı tramvaylar hâlâ dik ve dar sokaklarda yolcu taşır.",
+      "en": "Lisbon is built on seven hills, and its yellow trams still carry passengers up its steep, narrow streets."
+     },
+     "photo": {
+      "url": "photos/pt-lisbon.jpg",
+      "credit": "Joan Costa / Pexels",
+      "source": "https://www.pexels.com/photo/11936697/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "AE",
+   "tr": "Birleşik Arap Emirlikleri",
+   "en": "United Arab Emirates",
+   "worldName": "United Arab Emirates",
+   "cities": [
+    {
+     "id": "ae-dubai",
+     "tr": "Dubai",
+     "en": "Dubai",
+     "lat": 25.27,
+     "lon": 55.31,
+     "region": {
+      "tr": "Arap Yarımadası'nın doğu kıyısında, çölün denizle buluştuğu yerde.",
+      "en": "On the eastern coast of the Arabian Peninsula, where the desert meets the sea."
+     },
+     "population": 3944751,
+     "popYear": 2025,
+     "popOf": "city",
+     "popSource": "Wikidata (Dubai Statistics Center 2025, whole emirate)",
+     "fact": {
+      "tr": "Dubai'deki Burç Halife 828 metreyle dünyanın en yüksek binası.",
+      "en": "At 828 metres, the Burj Khalifa in Dubai is the tallest building in the world."
+     },
+     "photo": {
+      "url": "photos/ae-dubai.jpg",
+      "credit": "AJ Ahamad / Pexels",
+      "source": "https://www.pexels.com/photo/18795067/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "US",
+   "tr": "Amerika Birleşik Devletleri",
+   "en": "United States",
+   "worldName": "United States of America",
+   "cities": [
+    {
+     "id": "us-new-york",
+     "tr": "New York",
+     "en": "New York",
+     "lat": 40.71,
+     "lon": -74.01,
+     "region": {
+      "tr": "ABD'nin kuzeydoğusunda, Hudson Nehri'nin Atlas Okyanusu'na ulaştığı yerde.",
+      "en": "In the north-eastern United States, where the Hudson River reaches the Atlantic."
+     },
+     "population": 8804190,
+     "popYear": 2020,
+     "popOf": "city",
+     "popSource": "Wikidata (US Census 2020)",
+     "fact": {
+      "tr": "Özgürlük Heykeli, 1886'da Fransa'nın Amerika'ya bir dostluk hediyesiydi.",
+      "en": "The Statue of Liberty was a gift of friendship from France to the United States in 1886."
+     },
+     "photo": {
+      "url": "photos/us-new-york.jpg",
+      "credit": "Chengxiang LIAO / Pexels",
+      "source": "https://www.pexels.com/photo/28279109/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "FR",
+   "tr": "Fransa",
+   "en": "France",
+   "worldName": "France",
+   "cities": [
+    {
+     "id": "fr-paris",
+     "tr": "Paris",
+     "en": "Paris",
+     "lat": 48.86,
+     "lon": 2.35,
+     "region": {
+      "tr": "Fransa'nın kuzeyinde, Seine Nehri'nin iki yakasında.",
+      "en": "In northern France, on both banks of the River Seine."
+     },
+     "population": 2103778,
+     "popYear": 2023,
+     "popOf": "city",
+     "popSource": "Wikidata (INSEE 2023)",
+     "fact": {
+      "tr": "Eyfel Kulesi 1889 fuarı için geçici olarak yapıldı; yaklaşık 20 yıl sonra sökülmesi planlanıyordu.",
+      "en": "The Eiffel Tower was built as a temporary structure for the 1889 World's Fair and was meant to come down after about 20 years."
+     },
+     "photo": {
+      "url": "photos/fr-paris.jpg",
+      "credit": "Regan Dsouza / Pexels",
+      "source": "https://www.pexels.com/photo/32776102/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "IE",
+   "tr": "İrlanda",
+   "en": "Ireland",
+   "worldName": "Ireland",
+   "cities": [
+    {
+     "id": "ie-dublin",
+     "tr": "Dublin",
+     "en": "Dublin",
+     "lat": 53.35,
+     "lon": -6.26,
+     "region": {
+      "tr": "İrlanda'nın doğu kıyısında, Liffey Nehri'nin İrlanda Denizi'ne döküldüğü koyda.",
+      "en": "On Ireland's east coast, on the bay where the River Liffey meets the Irish Sea."
+     },
+     "population": 592713,
+     "popYear": 2022,
+     "popOf": "city",
+     "popSource": "Wikidata (CSO Census 2022)",
+     "fact": {
+      "tr": "Dublin'deki Phoenix Park, Avrupa'nın en büyük kent parklarından; içinde yabani geyikler dolaşır.",
+      "en": "Dublin's Phoenix Park is one of Europe's largest city parks, and wild deer roam inside it."
+     },
+     "photo": {
+      "url": "photos/ie-dublin.jpg",
+      "credit": "Jonathan Borba / Pexels",
+      "source": "https://www.pexels.com/photo/33770009/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "GR",
+   "tr": "Yunanistan",
+   "en": "Greece",
+   "worldName": "Greece",
+   "cities": [
+    {
+     "id": "gr-santorini",
+     "tr": "Santorini",
+     "en": "Santorini",
+     "lat": 36.42,
+     "lon": 25.43,
+     "region": {
+      "tr": "Ege Denizi'nin güneyinde, Kiklad Adaları'nda, hilal biçimli volkanik bir ada.",
+      "en": "In the southern Aegean Sea, in the Cyclades, a crescent-shaped volcanic island."
+     },
+     "population": 15480,
+     "popYear": 2021,
+     "popOf": "city",
+     "popSource": "ELSTAT Census 2021 (Thira municipality, via Wikipedia)",
+     "fact": {
+      "tr": "Santorini'nin beyaz evleri, denizle dolmuş dev bir yanardağ kraterinin yamaçlarına dizilmiştir.",
+      "en": "Santorini's white houses line the cliffs of a huge volcanic crater that is now filled by the sea."
+     },
+     "photo": {
+      "url": "photos/gr-santorini.jpg",
+      "credit": "Joan Costa / Pexels",
+      "source": "https://www.pexels.com/photo/17034836/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "MA",
+   "tr": "Fas",
+   "en": "Morocco",
+   "worldName": "Morocco",
+   "cities": [
+    {
+     "id": "ma-marrakesh",
+     "tr": "Marakeş",
+     "en": "Marrakesh",
+     "lat": 31.63,
+     "lon": -7.99,
+     "region": {
+      "tr": "Fas'ın orta batısında, Atlas Dağları'nın eteğindeki ovada.",
+      "en": "In west-central Morocco, on the plain at the foot of the Atlas Mountains."
+     },
+     "population": 1002697,
+     "popYear": 2024,
+     "popOf": "city",
+     "popSource": "Wikidata (2024)",
+     "fact": {
+      "tr": "Marakeş'teki Cemaa'ül Fena Meydanı, hikâye anlatıcıları ve müzisyenleriyle UNESCO'nun somut olmayan miras listesinde.",
+      "en": "Marrakesh's Jemaa el-Fnaa square, with its storytellers and musicians, is on UNESCO's intangible heritage list."
+     },
+     "photo": {
+      "url": "photos/ma-marrakesh.jpg",
+      "credit": "Gonzalo Mendiola / Pexels",
+      "source": "https://www.pexels.com/photo/17649841/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "NL",
+   "tr": "Hollanda",
+   "en": "Netherlands",
+   "worldName": "Netherlands",
+   "cities": [
+    {
+     "id": "nl-amsterdam",
+     "tr": "Amsterdam",
+     "en": "Amsterdam",
+     "lat": 52.37,
+     "lon": 4.89,
+     "region": {
+      "tr": "Hollanda'nın kuzeybatısında, Amstel Nehri kıyısında, kanallar üzerine kurulu.",
+      "en": "In the north-west of the Netherlands, on the River Amstel, built along canals."
+     },
+     "population": 921468,
+     "popYear": 2023,
+     "popOf": "city",
+     "popSource": "Wikidata (2023)",
+     "fact": {
+      "tr": "Amsterdam'ın 17. yüzyıldan kalma kanal kuşağı UNESCO listesinde; kentte 1.500'ü aşkın köprü var.",
+      "en": "Amsterdam's 17th-century canal ring is a UNESCO World Heritage Site, and the city has more than 1,500 bridges."
+     },
+     "photo": {
+      "url": "photos/nl-amsterdam.jpg",
+      "credit": "Firdavs Murodov / Pexels",
+      "source": "https://www.pexels.com/photo/39450849/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ES",
+   "tr": "İspanya",
+   "en": "Spain",
+   "worldName": "Spain",
+   "cities": [
+    {
+     "id": "es-barcelona",
+     "tr": "Barselona",
+     "en": "Barcelona",
+     "lat": 41.38,
+     "lon": 2.18,
+     "region": {
+      "tr": "İspanya'nın kuzeydoğusunda, Katalonya'da, Akdeniz kıyısında.",
+      "en": "In north-eastern Spain, in Catalonia, on the Mediterranean coast."
+     },
+     "population": 1731649,
+     "popYear": 2025,
+     "popOf": "city",
+     "popSource": "Wikidata (2025)",
+     "fact": {
+      "tr": "Barselona'daki Sagrada Família'nın yapımı 1882'de başladı ve hâlâ sürüyor.",
+      "en": "Construction of Barcelona's Sagrada Família began in 1882 and is still going on."
+     },
+     "photo": {
+      "url": "photos/es-barcelona.jpg",
+      "credit": "Alex Quezada / Pexels",
+      "source": "https://www.pexels.com/photo/11941252/",
+      "license": "Pexels License"
+     }
+    }
+   ]
+  }
+ ]
+}
