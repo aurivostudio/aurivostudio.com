@@ -41,13 +41,22 @@
       document.getElementById("m").textContent = kind === "help"
         ? "Bir arkadaşın ipucu istiyor. Oyun açılıyor…" : "Arkadaşın yardım etti. Oyun açılıyor…";
     }
-    var target = "kelimeatolyesi://" + kind + location.search;
+    var android = /Android/i.test(navigator.userAgent);
+    var play = "https://play.google.com/store/apps/details?id=com.aurivostudio.wordatelier";
+    var target = android
+      ? "intent://" + kind + location.search + "#Intent;scheme=kelimeatolyesi;package=com.aurivostudio.wordatelier;S.browser_fallback_url=" + encodeURIComponent(play) + ";end"
+      : "kelimeatolyesi://" + kind + location.search;
     document.getElementById("open").href = target;
+    if (android) {
+      var store = document.querySelector("a.alt");
+      store.href = play;
+      store.textContent = en ? "Get it on Google Play" : "Google Play'den indir";
+    }
     location.replace(target);
     setTimeout(function () {
       document.getElementById("m").textContent = en
-        ? "If the game didn't open, install it from the App Store, then tap the link again."
-        : "Oyun açılmadıysa App Store'dan yükle, sonra linke tekrar dokun.";
+        ? (android ? "If the game didn't open, tap \"Open in the game\" or get it on Google Play." : "If the game didn't open, install it from the App Store, then tap the link again.")
+        : (android ? "Oyun açılmadıysa \"Oyunda aç\"a dokun ya da Google Play'den yükle." : "Oyun açılmadıysa App Store'dan yükle, sonra linke tekrar dokun.");
     }, 1500);
   })();
 </script>
