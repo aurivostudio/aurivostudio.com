@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "generated": "2026-12-05",
  "race": "https://kelime-race.aurivo.workers.dev/",
  "countries": [
@@ -1121,9 +1121,9 @@
       "en": "Kütahya is renowned for centuries of tile and ceramic craftsmanship and even has a Tile Museum."
      },
      "photo": {
-      "url": "photos/tr-43.jpg",
-      "credit": "esrannuur / Pexels",
-      "source": "https://www.pexels.com/photo/10457507/",
+      "url": "photos/tr-43-v2.jpg",
+      "credit": "Mustafa Akın / Pexels",
+      "source": "https://www.pexels.com/photo/32761515/",
       "license": "Pexels License"
      }
     },
@@ -1147,9 +1147,9 @@
       "en": "A large share of the world's dried apricots is grown in Malatya."
      },
      "photo": {
-      "url": "photos/tr-44.jpg",
+      "url": "photos/tr-44-v2.jpg",
       "credit": "Serkan Gönültaş / Pexels",
-      "source": "https://www.pexels.com/photo/15052174/",
+      "source": "https://www.pexels.com/photo/14755233/",
       "license": "Pexels License"
      }
     },
@@ -1199,9 +1199,9 @@
       "en": "Its beaten ice cream, made with goat's milk and salep, is so firm you can eat it with a knife and fork."
      },
      "photo": {
-      "url": "photos/tr-46.jpg",
-      "credit": "VAROL • / Pexels",
-      "source": "https://www.pexels.com/photo/34093716/",
+      "url": "photos/tr-46-v2.jpg",
+      "credit": "Ömer Furkan Yakar / Pexels",
+      "source": "https://www.pexels.com/photo/41268588/",
       "license": "Pexels License"
      }
     },
@@ -1251,9 +1251,9 @@
       "en": "İztuzu Beach at Dalyan is a protected shore where loggerhead sea turtles come to lay their eggs."
      },
      "photo": {
-      "url": "photos/tr-48.jpg",
-      "credit": "Hilal / Pexels",
-      "source": "https://www.pexels.com/photo/33588533/",
+      "url": "photos/tr-48-v2.jpg",
+      "credit": "Yusufyeldan_ / Pexels",
+      "source": "https://www.pexels.com/photo/27083965/",
       "license": "Pexels License"
      }
     },
@@ -1275,6 +1275,12 @@
      "fact": {
       "tr": "Baharda, dünyada yalnızca bu yörede yetişen kırmızı Muş lalesi ovayı süsler.",
       "en": "In spring the red Muş tulip, which grows wild only in this area, brightens the plain."
+     },
+     "photo": {
+      "url": "photos/tr-49.jpg",
+      "credit": "Mustafa Necati Oksuz / Pexels",
+      "source": "https://www.pexels.com/photo/17328739/",
+      "license": "Pexels License"
      }
     },
     {
@@ -1323,9 +1329,9 @@
       "en": "Niğde is one of Türkiye's top potato-growing provinces, and the Aladağlar range is a favourite of climbers."
      },
      "photo": {
-      "url": "photos/tr-51.jpg",
-      "credit": "Fatih Doğrul / Pexels",
-      "source": "https://www.pexels.com/photo/10330049/",
+      "url": "photos/tr-51-v2.jpg",
+      "credit": "Fatih PAÇ / Pexels",
+      "source": "https://www.pexels.com/photo/21967494/",
       "license": "Pexels License"
      }
     },
@@ -1427,9 +1433,9 @@
       "en": "The Kızılırmak Delta is an important wetland that is home to more than 300 bird species."
      },
      "photo": {
-      "url": "photos/tr-55.jpg",
-      "credit": "Nrlh Semiz / Pexels",
-      "source": "https://www.pexels.com/photo/39540437/",
+      "url": "photos/tr-55-v2.jpg",
+      "credit": "Berna / Pexels",
+      "source": "https://www.pexels.com/photo/26742467/",
       "license": "Pexels License"
      }
     },
@@ -1531,9 +1537,9 @@
       "en": "Tekirdağ köfte is the city's signature dish, and the hills above Uçmakdere are popular with paragliders."
      },
      "photo": {
-      "url": "photos/tr-59.jpg",
-      "credit": "İlhan ÇAÇA / Pexels",
-      "source": "https://www.pexels.com/photo/32507652/",
+      "url": "photos/tr-59-v2.jpg",
+      "credit": "Can Arıcılar / Pexels",
+      "source": "https://www.pexels.com/photo/31708822/",
       "license": "Pexels License"
      }
     },
@@ -1713,9 +1719,9 @@
       "en": "The Yozgat pine forest became Türkiye's first national park in 1958."
      },
      "photo": {
-      "url": "photos/tr-66.jpg",
-      "credit": "Yusuf Onuk / Pexels",
-      "source": "https://www.pexels.com/photo/27531298/",
+      "url": "photos/tr-66-v2.jpg",
+      "credit": "tiredtraveller / Pexels",
+      "source": "https://www.pexels.com/photo/35084688/",
       "license": "Pexels License"
      }
     },
@@ -1973,9 +1979,9 @@
       "en": "It lies on a lower, milder plain among eastern Anatolia's high plateaus, and Iğdır apricots are much loved."
      },
      "photo": {
-      "url": "photos/tr-76.jpg",
-      "credit": "Özkan AYGÜN / Pexels",
-      "source": "https://www.pexels.com/photo/10158044/",
+      "url": "photos/tr-76-v2.jpg",
+      "credit": "Leyla Helvaci / Pexels",
+      "source": "https://www.pexels.com/photo/10351568/",
       "license": "Pexels License"
      }
     },
@@ -2077,10 +2083,10 @@
       "en": "Türkiye's top peanut-growing province; inscriptions at Karatepe-Aslantaş helped scholars decipher an ancient script."
      },
      "photo": {
-      "url": "photos/tr-80.jpg",
-      "credit": "Yanakin / Pexels",
-      "source": "https://www.pexels.com/photo/32174717/",
-      "license": "Pexels License"
+      "url": "photos/tr-80-v2.jpg",
+      "credit": "Verity Cridland / Wikimedia Commons, CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Karatepe_(1600521540).jpg",
+      "license": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)"
      }
     },
     {
@@ -2541,9 +2547,9 @@
       "en": "Amsterdam's 17th-century canal ring is a UNESCO World Heritage Site, and the city has more than 1,500 bridges."
      },
      "photo": {
-      "url": "photos/nl-amsterdam.jpg",
-      "credit": "Firdavs Murodov / Pexels",
-      "source": "https://www.pexels.com/photo/39450849/",
+      "url": "photos/nl-amsterdam-v2.jpg",
+      "credit": "Ömer Gülen / Pexels",
+      "source": "https://www.pexels.com/photo/19749710/",
       "license": "Pexels License"
      }
     }
