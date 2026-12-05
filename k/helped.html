@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kelime Atölyesi</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #140d14; color: #f3e9ee; font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 380px; padding: 32px 24px; text-align: center; }
+  h1 { font: 600 28px/1.2 Georgia, "Times New Roman", serif; margin: 0 0 12px; }
+  p { margin: 0 0 22px; color: #cdbfc6; }
+  a.btn { display: block; padding: 14px 18px; margin: 0 0 12px; border-radius: 999px; text-decoration: none;
+          font-weight: 600; background: #e8c4d6; color: #1a0f16; }
+  a.alt { background: transparent; color: #e8c4d6; border: 1px solid #e8c4d6; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="t">Kelime Atölyesi</h1>
+  <p id="m">Oyun açılıyor…</p>
+  <a class="btn" id="open" href="#">Oyunda aç</a>
+  <a class="btn alt" href="https://apps.apple.com/app/id6839996039">App Store'dan indir</a>
+</main>
+<script>
+  // Ask-a-friend links: /k/help.html?… and /k/helped.html?… forward to kelimeatolyesi://help?… in the app.
+  (function () {
+    var kind = location.pathname.split("/").pop().replace(".html", "");
+    if (kind !== "help" && kind !== "helped") kind = "help";
+    var en = /[?&]l=en(&|$)/.test(location.search) || !/^tr/i.test(navigator.language || "");
+    if (en) {
+      document.documentElement.lang = "en";
+      document.getElementById("t").textContent = "Word Couture";
+      document.getElementById("m").textContent = kind === "help"
+        ? "A friend needs a hint. Opening the game…" : "Your friend helped. Opening the game…";
+      document.getElementById("open").textContent = "Open in the game";
+      document.querySelector("a.alt").textContent = "Get it on the App Store";
+    } else {
+      document.getElementById("m").textContent = kind === "help"
+        ? "Bir arkadaşın ipucu istiyor. Oyun açılıyor…" : "Arkadaşın yardım etti. Oyun açılıyor…";
+    }
+    var target = "kelimeatolyesi://" + kind + location.search;
+    document.getElementById("open").href = target;
+    location.replace(target);
+    setTimeout(function () {
+      document.getElementById("m").textContent = en
+        ? "If the game didn't open, install it from the App Store, then tap the link again."
+        : "Oyun açılmadıysa App Store'dan yükle, sonra linke tekrar dokun.";
+    }, 1500);
+  })();
+</script>
+</body>
+</html>
