@@ -1,6 +1,6 @@
 {
- "version": 2,
- "generated": "2026-12-03",
+ "version": 3,
+ "generated": "2026-12-05",
  "race": "https://kelime-race.aurivo.workers.dev/",
  "countries": [
   {
@@ -1017,10 +1017,10 @@
       "en": "The longoz forests at İğneada grow on waterlogged ground and are very rare in Türkiye."
      },
      "photo": {
-      "url": "photos/tr-39.jpg",
-      "credit": "Esra Erdoğdu / Pexels",
-      "source": "https://www.pexels.com/photo/34354129/",
-      "license": "Pexels License"
+      "url": "photos/tr-39-v2.jpg",
+      "credit": "Sinan Şahin / Wikimedia Commons, CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Plaj_ve_Orman..._-_panoramio.jpg",
+      "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)"
      }
     },
     {
