@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "generated": "2026-12-05",
  "race": "https://kelime-race.aurivo.workers.dev/",
  "countries": [
@@ -211,9 +211,9 @@
       "en": "Artvin's Camili (Macahel) forests became Türkiye's first UNESCO Biosphere Reserve."
      },
      "photo": {
-      "url": "photos/tr-08.jpg",
-      "credit": "Yunus Tuğ / Pexels",
-      "source": "https://www.pexels.com/photo/38066778/",
+      "url": "photos/tr-08-v2.jpg",
+      "credit": "Kürşad Ç. / Pexels",
+      "source": "https://www.pexels.com/photo/37441378/",
       "license": "Pexels License"
      }
     },
@@ -471,9 +471,9 @@
       "en": "Its underground salt cave has been worked since ancient times and holds statues carved out of salt."
      },
      "photo": {
-      "url": "photos/tr-18.jpg",
-      "credit": "Abdülkadir KESKİN / Pexels",
-      "source": "https://www.pexels.com/photo/38526194/",
+      "url": "photos/tr-18-v2.jpg",
+      "credit": "Berna / Pexels",
+      "source": "https://www.pexels.com/photo/40182362/",
       "license": "Pexels License"
      }
     },
@@ -627,9 +627,9 @@
       "en": "The Stone Road in Kemaliye was cut by hand into the rock walls of the Dark Canyon over many years."
      },
      "photo": {
-      "url": "photos/tr-24.jpg",
-      "credit": "Faruk Küçük / Pexels",
-      "source": "https://www.pexels.com/photo/39498714/",
+      "url": "photos/tr-24-v2.jpg",
+      "credit": "Fırat Gedikoğlu / Pexels",
+      "source": "https://www.pexels.com/photo/31239196/",
       "license": "Pexels License"
      }
     },
@@ -731,9 +731,9 @@
       "en": "Giresun's round hazelnuts are world-famous, and Giresun Island offshore is the largest island in the eastern Black Sea."
      },
      "photo": {
-      "url": "photos/tr-28.jpg",
-      "credit": "azra irem Topcu / Pexels",
-      "source": "https://www.pexels.com/photo/32160550/",
+      "url": "photos/tr-28-v2.jpg",
+      "credit": "Seyyah / Pexels",
+      "source": "https://www.pexels.com/photo/16783047/",
       "license": "Pexels License"
      }
     },
@@ -757,10 +757,10 @@
       "en": "It takes its name from old silver mines and is famous for pestil and köme, sweets made from mulberries and walnuts."
      },
      "photo": {
-      "url": "photos/tr-29.jpg",
-      "credit": "Çiğdem Bilgin / Pexels",
-      "source": "https://www.pexels.com/photo/33238190/",
-      "license": "Pexels License"
+      "url": "photos/tr-29-v2.jpg",
+      "credit": "Gümüşhane029 / Wikimedia Commons, CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SANTA_HARABELER%C4%B0_(G%C3%9CM%C3%9C%C5%9EHANE).jpg",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
      }
     },
     {
@@ -783,9 +783,9 @@
       "en": "The Cilo Mountains hold some of Türkiye's largest glaciers, and Uludoruk peak rises to 4,135 metres."
      },
      "photo": {
-      "url": "photos/tr-30.jpg",
-      "credit": "Büşra Bedel / Pexels",
-      "source": "https://www.pexels.com/photo/20751302/",
+      "url": "photos/tr-30-v2.jpg",
+      "credit": "Leyla Helvaci / Pexels",
+      "source": "https://www.pexels.com/photo/13257544/",
       "license": "Pexels License"
      }
     },
@@ -861,9 +861,9 @@
       "en": "Kızkalesi is a sea castle built on a small island just off the shore, and tantuni wraps are a Mersin speciality."
      },
      "photo": {
-      "url": "photos/tr-33.jpg",
-      "credit": "Baset Alhasan / Pexels",
-      "source": "https://www.pexels.com/photo/12286877/",
+      "url": "photos/tr-33-v2.jpg",
+      "credit": "Berfin Bilkay / Pexels",
+      "source": "https://www.pexels.com/photo/13434044/",
       "license": "Pexels License"
      }
     },
@@ -939,9 +939,9 @@
       "en": "Kars is known for its gruyère and kaşar cheeses, and the nearby ruins of Ani are UNESCO World Heritage."
      },
      "photo": {
-      "url": "photos/tr-36.jpg",
-      "credit": "Hobi Photography / Pexels",
-      "source": "https://www.pexels.com/photo/36346433/",
+      "url": "photos/tr-36-v2.jpg",
+      "credit": "Nurullah Macun / Pexels",
+      "source": "https://www.pexels.com/photo/22873454/",
       "license": "Pexels License"
      }
     },
@@ -1043,9 +1043,9 @@
       "en": "The Cacabey Madrasa, built in 1272, was a centre of learning that was also used to observe the sky."
      },
      "photo": {
-      "url": "photos/tr-40.jpg",
+      "url": "photos/tr-40-v2.jpg",
       "credit": "Tuğba / Pexels",
-      "source": "https://www.pexels.com/photo/15444319/",
+      "source": "https://www.pexels.com/photo/15430414/",
       "license": "Pexels License"
      }
     },
@@ -1381,9 +1381,9 @@
       "en": "Much of the tea drunk in Türkiye is picked in the hillside gardens of Rize."
      },
      "photo": {
-      "url": "photos/tr-53.jpg",
-      "credit": "serap sağbaş / Pexels",
-      "source": "https://www.pexels.com/photo/33474733/",
+      "url": "photos/tr-53-v2.jpg",
+      "credit": "Yusuf Çelik / Pexels",
+      "source": "https://www.pexels.com/photo/37915000/",
       "license": "Pexels License"
      }
     },
@@ -1407,9 +1407,9 @@
       "en": "Islama köfte, meatballs served on bread soaked in spiced meat broth, is Sakarya's famous dish."
      },
      "photo": {
-      "url": "photos/tr-54.jpg",
-      "credit": "Tuba Din / Pexels",
-      "source": "https://www.pexels.com/photo/30483837/",
+      "url": "photos/tr-54-v2.jpg",
+      "credit": "Tolga Ahmetler / Pexels",
+      "source": "https://www.pexels.com/photo/35428558/",
       "license": "Pexels License"
      }
     },
@@ -1459,9 +1459,9 @@
       "en": "Büryan kebab is slow-cooked for hours in pit ovens, and Siirt pistachios are known for their large kernels."
      },
      "photo": {
-      "url": "photos/tr-56.jpg",
-      "credit": "Meral Oral / Pexels",
-      "source": "https://www.pexels.com/photo/27581932/",
+      "url": "photos/tr-56-v2.jpg",
+      "credit": "Sefa Türksoy / Pexels",
+      "source": "https://www.pexels.com/photo/33513554/",
       "license": "Pexels License"
      }
     },
@@ -1797,10 +1797,10 @@
       "en": "Türkiye's least populous province; Bayburt Castle looks down over the Çoruh valley from above the town."
      },
      "photo": {
-      "url": "photos/tr-69.jpg",
-      "credit": "Betül / Pexels",
-      "source": "https://www.pexels.com/photo/33686959/",
-      "license": "Pexels License"
+      "url": "photos/tr-69-v2.jpg",
+      "credit": "Murat Sancak / Wikimedia Commons, CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:(26.08.2012)_-_(BAYBURT_-_MERKEZ_-_Halfikale_Mahallesi_-_Bayburt_Kalesi)_-_panoramio_(2).jpg",
+      "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)"
      }
     },
     {
@@ -2415,9 +2415,9 @@
       "en": "The Eiffel Tower was built as a temporary structure for the 1889 World's Fair and was meant to come down after about 20 years."
      },
      "photo": {
-      "url": "photos/fr-paris.jpg",
-      "credit": "Regan Dsouza / Pexels",
-      "source": "https://www.pexels.com/photo/32776102/",
+      "url": "photos/fr-paris-v2.jpg",
+      "credit": "Dan Umareta / Pexels",
+      "source": "https://www.pexels.com/photo/18436941/",
       "license": "Pexels License"
      }
     }
