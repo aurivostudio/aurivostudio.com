@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram'ı bağla – Vitrin</title>
+<link rel="icon" href="../assets/favicon.png">
+<style>
+  :root { --ink:#16131f; --soft:#5b5670; --violet:#4a2fd1; --bg:#f6f5fa; }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:560px; margin:0 auto; padding:48px 20px; }
+  .brand { font-weight:800; color:var(--violet); letter-spacing:.02em; margin-bottom:28px }
+  h1 { font-size:32px; line-height:1.15; margin:0 0 12px }
+  p { color:var(--soft); font-size:18px; line-height:1.5; margin:0 0 20px }
+  form { background:#fff; border-radius:20px; padding:24px; box-shadow:0 6px 24px rgba(20,10,60,.06) }
+  label { display:block; font-weight:700; margin-bottom:10px; font-size:17px }
+  input { width:100%; font-size:30px; font-weight:800; letter-spacing:.25em; text-transform:uppercase; text-align:center;
+          padding:16px; border:2px solid #dcd8ea; border-radius:14px; outline:none; font-family:ui-monospace,Menlo,monospace }
+  input:focus { border-color:var(--violet) }
+  button { margin-top:16px; width:100%; font-size:20px; font-weight:800; color:#fff; background:var(--violet);
+           border:0; border-radius:16px; padding:18px; cursor:pointer }
+  .err { color:#b42318; font-weight:600; min-height:1.5em; margin-top:10px }
+  ol { color:var(--soft); font-size:16px; line-height:1.6; padding-left:20px; margin:24px 0 0 }
+  .lock { margin-top:24px; font-size:15px; color:var(--soft) }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Vitrin</div>
+  <h1>Instagram hesabınızı bağlayın</h1>
+  <p>Vitrin uygulamasında gördüğünüz 8 haneli kodu yazın. Sonra Meta'nın (Facebook) kendi ekranı açılır.</p>
+  <form id="f" autocomplete="off">
+    <label for="code">Bağlantı kodu</label>
+    <input id="code" name="code" maxlength="8" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="ABCD2345" aria-describedby="err">
+    <div id="err" class="err" role="alert"></div>
+    <button type="submit">Devam</button>
+  </form>
+  <ol>
+    <li>Meta ekranında <b>“Facebook ile devam et”</b>i seçin.</li>
+    <li>İşletmenizi ve Instagram hesabınızı seçip <b>“Onayla”</b>ya basın.</li>
+    <li>“Bağlandı!” yazısını görünce telefonda Vitrin'de <b>“Bağladım, kontrol et”</b>e basın.</li>
+  </ol>
+  <p class="lock">Şifrenizi bize vermiyorsunuz; giriş Meta'nın kendi ekranında yapılır.</p>
+</main>
+<script>
+  // The Vitrin server; the code is checked there and sends the browser on to Meta.
+  const SERVER = 'https://erkut-mac-mini.taile4f641.ts.net';
+  const input = document.getElementById('code');
+  const err = document.getElementById('err');
+  const clean = (v) => v.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
+  function go(code) {
+    if (code.length !== 8) { err.textContent = 'Kod 8 haneli olmalı.'; input.focus(); return; }
+    window.location.href = SERVER + '/b/' + encodeURIComponent(code);
+  }
+  input.addEventListener('input', () => { input.value = clean(input.value); err.textContent = ''; });
+  document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); go(clean(input.value)); });
+  const k = new URLSearchParams(location.search).get('k');
+  if (k) { input.value = clean(k); go(input.value); }
+</script>
+</body>
+</html>
