@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kelime Atölyesi</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #140d14; color: #f3e9ee; font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 380px; padding: 32px 24px; text-align: center; }
+  h1 { font: 600 28px/1.2 Georgia, "Times New Roman", serif; margin: 0 0 12px; }
+  p { margin: 0 0 22px; color: #cdbfc6; }
+  .code { font: 600 30px/1.2 ui-monospace, Menlo, monospace; letter-spacing: 6px; color: #f3e9ee; margin: 0 0 8px; }
+  a.btn { display: block; padding: 14px 18px; margin: 0 0 12px; border-radius: 999px; text-decoration: none;
+          font-weight: 600; background: #e8c4d6; color: #1a0f16; }
+  a.alt { background: transparent; color: #e8c4d6; border: 1px solid #e8c4d6; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="t">Kelime Atölyesi</h1>
+  <p class="code" id="c"></p>
+  <p id="m">Oyun açılıyor…</p>
+  <a class="btn" id="open" href="#">Oyunda aç</a>
+  <a class="btn alt" href="https://apps.apple.com/app/id6839996039">App Store'dan indir</a>
+</main>
+<script>
+  // 1.4 club invites: /k/club.html?c=<6-character code> forwards to kelimeatolyesi://club?c=<code> in the app,
+  // where the player confirms the join. The code is also shown, so a new player can type it after installing.
+  (function () {
+    var m = /[?&]c=([A-Za-z0-9]{6})(&|$)/.exec(location.search);
+    var code = m ? m[1].toUpperCase() : "";
+    var query = code ? "?c=" + code : "";
+    var en = /[?&]l=en(&|$)/.test(location.search) || !/^tr/i.test(navigator.language || "");
+    document.getElementById("c").textContent = code;
+    if (en) {
+      document.documentElement.lang = "en";
+      document.getElementById("t").textContent = "Word Couture";
+      document.getElementById("m").textContent = "A friend invites you to their atelier. Opening the game…";
+      document.getElementById("open").textContent = "Open in the game";
+      document.querySelector("a.alt").textContent = "Get it on the App Store";
+    } else {
+      document.getElementById("m").textContent = "Bir arkadaşın seni atölyesine çağırıyor. Oyun açılıyor…";
+    }
+    var android = /Android/i.test(navigator.userAgent);
+    var play = "https://play.google.com/store/apps/details?id=com.aurivostudio.wordatelier";
+    var target = android
+      ? "intent://club" + query + "#Intent;scheme=kelimeatolyesi;package=com.aurivostudio.wordatelier;S.browser_fallback_url=" + encodeURIComponent(play) + ";end"
+      : "kelimeatolyesi://club" + query;
+    document.getElementById("open").href = target;
+    if (android) {
+      var store = document.querySelector("a.alt");
+      store.href = play;
+      store.textContent = en ? "Get it on Google Play" : "Google Play'den indir";
+    }
+    location.replace(target);
+    setTimeout(function () {
+      document.getElementById("m").textContent = en
+        ? (android ? "If the game didn't open, get it on Google Play, then enter the code above under Ateliers." : "If the game didn't open, install it from the App Store, then enter the code above under Ateliers.")
+        : (android ? "Oyun açılmadıysa Google Play'den yükle, sonra Atölyeler'de yukarıdaki kodu gir." : "Oyun açılmadıysa App Store'dan yükle, sonra Atölyeler'de yukarıdaki kodu gir.");
+    }, 1500);
+  })();
+</script>
+</body>
+</html>
