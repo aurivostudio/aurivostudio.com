@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kelime Atölyesi – Günün Bulmacası</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #140d14; color: #f3e9ee; font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 380px; padding: 32px 24px; text-align: center; }
+  h1 { font: 600 28px/1.2 Georgia, "Times New Roman", serif; margin: 0 0 12px; }
+  p { margin: 0 0 22px; color: #cdbfc6; }
+  a.btn { display: block; padding: 14px 18px; margin: 0 0 12px; border-radius: 999px; text-decoration: none;
+          font-weight: 600; background: #e8c4d6; color: #1a0f16; }
+  a.alt { background: transparent; color: #e8c4d6; border: 1px solid #e8c4d6; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="t">Kelime Atölyesi</h1>
+  <p id="m">Bir arkadaşın sana Günün Bulmacası'nda meydan okuyor. Oyun açılıyor…</p>
+  <a class="btn" id="open" href="#">Oyunda aç</a>
+  <a class="btn alt" id="store" href="https://apps.apple.com/app/id6839996039">App Store'dan indir</a>
+</main>
+<script>
+  // Daily Puzzle challenge links (1.4 g5, the Tailor's Report share): /k/daily.html?d=<YYYY-MM-DD>&l=<lang> forward to
+  // kelimeatolyesi://daily?d=…&l=… in the app (today: today's puzzle; a past day still in the catch-up window: offered;
+  // otherwise today's). Without the app the page sends the visitor to the store. No result or score is in the link.
+  (function () {
+    var q = location.search;
+    var day = (q.match(/[?&]d=(\d{4}-\d{2}-\d{2})(&|$)/) || [])[1] || "";
+    var lang = (q.match(/[?&]l=([a-z]{2,3})(&|$)/) || [])[1] || "";
+    var parts = [];
+    if (day) parts.push("d=" + day);
+    if (lang) parts.push("l=" + lang);
+    var search = parts.length ? "?" + parts.join("&") : "";
+    var en = lang ? lang !== "tr" : !/^tr/i.test(navigator.language || "");
+    if (en) {
+      document.documentElement.lang = "en";
+      document.title = "Word Couture – Daily Puzzle";
+      document.getElementById("t").textContent = "Word Couture";
+      document.getElementById("m").textContent = "A friend challenges you to today's Daily Puzzle. Opening the game…";
+      document.getElementById("open").textContent = "Open in the game";
+      document.getElementById("store").textContent = "Get it on the App Store";
+    }
+    var android = /Android/i.test(navigator.userAgent);
+    var play = "https://play.google.com/store/apps/details?id=com.aurivostudio.wordatelier";
+    var appStore = "https://apps.apple.com/app/id6839996039";
+    var target = android
+      ? "intent://daily" + search + "#Intent;scheme=kelimeatolyesi;package=com.aurivostudio.wordatelier;S.browser_fallback_url=" + encodeURIComponent(play) + ";end"
+      : "kelimeatolyesi://daily" + search;
+    document.getElementById("open").href = target;
+    var store = document.getElementById("store");
+    if (android) {
+      store.href = play;
+      store.textContent = en ? "Get it on Google Play" : "Google Play'den indir";
+    }
+    // The daily link always opens something (today's puzzle at least), so a link without d/l still tries the app.
+    var left = false;
+    document.addEventListener("visibilitychange", function () { if (document.hidden) left = true; });
+    window.addEventListener("pagehide", function () { left = true; });
+    location.replace(target);
+    // Still here after a moment: the app is not installed. Android's intent:// falls back to Google Play by itself;
+    // on iPhone the page goes to the App Store.
+    setTimeout(function () {
+      if (left || document.hidden) return;
+      document.getElementById("m").textContent = en
+        ? "The game isn't installed yet. Taking you to the store…"
+        : "Oyun henüz yüklü değil. Mağazaya götürüyoruz…";
+      if (!android) location.href = appStore;
+    }, 1800);
+  })();
+</script>
+</body>
+</html>
