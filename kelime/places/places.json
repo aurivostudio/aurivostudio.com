@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "generated": "2026-12-05",
  "race": "https://kelime-race.aurivo.workers.dev/",
  "countries": [
@@ -18,7 +18,12 @@
      "lon": 35.33,
      "region": {
       "tr": "Akdeniz'in doğusunda, Çukurova'nın bereketli ovasında, Seyhan Nehri kıyısında.",
-      "en": "In the eastern Mediterranean region, on the fertile Çukurova plain beside the Seyhan River."
+      "en": "In the eastern Mediterranean region, on the fertile Çukurova plain beside the Seyhan River.",
+      "de": "In der östlichen Mittelmeerregion, in der fruchtbaren Çukurova-Ebene am Fluss Seyhan.",
+      "es": "En la región del Mediterráneo oriental, en la fértil llanura de Çukurova, junto al río Seyhan.",
+      "pt": "Na região do Mediterrâneo oriental, na fértil planície de Çukurova, às margens do rio Seyhan.",
+      "it": "Nel Mediterraneo orientale, sulla fertile pianura della Çukurova, lungo il fiume Seyhan.",
+      "fr": "Dans l’est de la région méditerranéenne, sur la fertile plaine de Çukurova, au bord du fleuve Seyhan."
      },
      "population": 2283609,
      "popYear": 2025,
@@ -26,7 +31,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Seyhan Nehri üzerindeki Taşköprü Roma döneminden kalma; dünyada hâlâ ayakta olan en eski köprülerden biri.",
-      "en": "The Taşköprü over the Seyhan River dates from Roman times and is one of the oldest bridges still standing."
+      "en": "The Taşköprü over the Seyhan River dates from Roman times and is one of the oldest bridges still standing.",
+      "de": "Die Taşköprü über den Seyhan stammt aus römischer Zeit und ist eine der ältesten Brücken, die noch stehen.",
+      "es": "El Taşköprü, sobre el río Seyhan, data de época romana y es uno de los puentes más antiguos que siguen en pie.",
+      "pt": "A Taşköprü sobre o rio Seyhan data da época romana e é uma das pontes mais antigas ainda de pé.",
+      "it": "Il Taşköprü sul fiume Seyhan risale all'epoca romana ed è uno dei ponti più antichi ancora in piedi.",
+      "fr": "Le Taşköprü, qui enjambe le Seyhan, date de l’époque romaine et compte parmi les plus vieux ponts encore debout."
      },
      "photo": {
       "url": "photos/tr-01.jpg",
@@ -44,7 +54,12 @@
      "lon": 38.28,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Fırat Nehri'nin batısında, Atatürk Baraj Gölü'nün kıyısında.",
-      "en": "In south-eastern Anatolia, west of the Euphrates, on the shore of the Atatürk Dam lake."
+      "en": "In south-eastern Anatolia, west of the Euphrates, on the shore of the Atatürk Dam lake.",
+      "de": "In Südostanatolien, westlich des Euphrat, am Ufer des Atatürk-Stausees.",
+      "es": "En el sudeste de Anatolia, al oeste del Éufrates, a orillas del lago de la presa Atatürk.",
+      "pt": "No sudeste da Anatólia, a oeste do Eufrates, às margens do lago da Represa Atatürk.",
+      "it": "Nell'Anatolia sud-orientale, a ovest dell'Eufrate, sulle rive del lago della diga Atatürk.",
+      "fr": "Dans le sud-est de l’Anatolie, à l’ouest de l’Euphrate, sur la rive du lac du barrage Atatürk."
      },
      "population": 617821,
      "popYear": 2025,
@@ -52,7 +67,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Nemrut Dağı'nın zirvesindeki dev taş başlar 2.000 yılı aşkın süredir gün doğumunu izliyor.",
-      "en": "The giant stone heads on the summit of Mount Nemrut have watched the sunrise for more than 2,000 years."
+      "en": "The giant stone heads on the summit of Mount Nemrut have watched the sunrise for more than 2,000 years.",
+      "de": "Die riesigen Steinköpfe auf dem Gipfel des Nemrut Dağı schauen seit über 2.000 Jahren dem Sonnenaufgang zu.",
+      "es": "Las gigantescas cabezas de piedra de la cima del monte Nemrut llevan más de 2000 años contemplando el amanecer.",
+      "pt": "As gigantescas cabeças de pedra no cume do monte Nemrut assistem ao nascer do sol há mais de 2.000 anos.",
+      "it": "Le gigantesche teste di pietra sulla vetta del monte Nemrut guardano l'alba da oltre 2.000 anni.",
+      "fr": "Au sommet du mont Nemrut, des têtes de pierre géantes regardent le soleil se lever depuis plus de 2 000 ans."
      },
      "photo": {
       "url": "photos/tr-02.jpg",
@@ -70,7 +90,12 @@
      "lon": 30.54,
      "region": {
       "tr": "Ege ile İç Anadolu'nun buluştuğu yerde, volkanik kayalıkların eteğinde.",
-      "en": "Where the Aegean region meets Central Anatolia, at the foot of volcanic crags."
+      "en": "Where the Aegean region meets Central Anatolia, at the foot of volcanic crags.",
+      "de": "Dort, wo die Ägäisregion auf Zentralanatolien trifft, am Fuß vulkanischer Felsen.",
+      "es": "Donde la región del Egeo se une con Anatolia Central, al pie de peñascos volcánicos.",
+      "pt": "Onde a região do Egeu encontra a Anatólia Central, ao pé de penhascos vulcânicos.",
+      "it": "Dove la regione dell'Egeo incontra l'Anatolia centrale, ai piedi di rupi vulcaniche.",
+      "fr": "Là où la région égéenne rejoint l’Anatolie centrale, au pied de pitons volcaniques."
      },
      "population": 751808,
      "popYear": 2025,
@@ -78,7 +103,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kentin ortasında yükselen volkanik kayanın tepesinde bir kale var; şehir kaymağı ve sucuğuyla da ünlü.",
-      "en": "A castle crowns the volcanic rock rising in the middle of town, and the city is famous for its clotted cream and sucuk."
+      "en": "A castle crowns the volcanic rock rising in the middle of town, and the city is famous for its clotted cream and sucuk.",
+      "de": "Eine Burg krönt den Vulkanfelsen mitten in der Stadt, und die Stadt ist berühmt für ihren Rahm (Kaymak) und ihre Sucuk.",
+      "es": "Un castillo corona la roca volcánica que se alza en medio de la ciudad, famosa por su nata espesa (kaymak) y su sucuk.",
+      "pt": "Um castelo coroa a rocha vulcânica que se ergue no meio da cidade, famosa por seu creme coalhado e pelo sucuk.",
+      "it": "Un castello corona la roccia vulcanica che si alza in mezzo alla città, famosa per la sua panna rappresa e il sucuk.",
+      "fr": "Un château couronne le rocher volcanique qui se dresse au milieu de la ville, réputée pour sa crème caillée et son sucuk."
      },
      "photo": {
       "url": "photos/tr-03.jpg",
@@ -96,7 +126,12 @@
      "lon": 43.05,
      "region": {
       "tr": "Doğu Anadolu'nun yüksek yaylalarında, İran sınırına yakın.",
-      "en": "On the high plateaus of eastern Anatolia, near the border with Iran."
+      "en": "On the high plateaus of eastern Anatolia, near the border with Iran.",
+      "de": "Auf den Hochebenen Ostanatoliens, nahe der Grenze zum Iran.",
+      "es": "En las altas mesetas del este de Anatolia, cerca de la frontera con Irán.",
+      "pt": "Nos altos planaltos do leste da Anatólia, perto da fronteira com o Irã.",
+      "it": "Sugli altopiani dell'Anatolia orientale, vicino al confine con l'Iran.",
+      "fr": "Sur les hauts plateaux de l’est de l’Anatolie, près de la frontière iranienne."
      },
      "population": 491489,
      "popYear": 2025,
@@ -104,7 +139,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'nin en yüksek dağı Ağrı Dağı (5.137 m) bu ilin adını taşır; zirvesi yazın bile karla kaplıdır.",
-      "en": "Türkiye's highest peak, Mount Ağrı (Ararat, 5,137 m), shares its name with this province; its summit stays snowy even in summer."
+      "en": "Türkiye's highest peak, Mount Ağrı (Ararat, 5,137 m), shares its name with this province; its summit stays snowy even in summer.",
+      "de": "Der höchste Berg der Türkei, der Ağrı Dağı (Ararat, 5.137 m), teilt seinen Namen mit dieser Provinz; sein Gipfel bleibt selbst im Sommer verschneit.",
+      "es": "La cumbre más alta de Turquía, el monte Ağrı (Ararat, 5137 m), comparte nombre con esta provincia; su cima sigue nevada incluso en verano.",
+      "pt": "O ponto mais alto da Turquia, o monte Ağrı (Ararat, 5.137 m), tem o mesmo nome desta província; seu cume fica nevado até no verão.",
+      "it": "La vetta più alta della Turchia, il monte Ağrı (Ararat, 5.137 m), porta il nome di questa provincia; la cima resta innevata anche d'estate.",
+      "fr": "Le plus haut sommet de Turquie, le mont Ağrı (Ararat, 5 137 m), porte le nom de cette province ; il reste enneigé même en été."
      },
      "photo": {
       "url": "photos/tr-04.jpg",
@@ -122,7 +162,12 @@
      "lon": 35.83,
      "region": {
       "tr": "Orta Karadeniz'in iç kesiminde, Yeşilırmak'ın açtığı dar bir vadide.",
-      "en": "Inland in the central Black Sea region, in a narrow valley carved by the Yeşilırmak River."
+      "en": "Inland in the central Black Sea region, in a narrow valley carved by the Yeşilırmak River.",
+      "de": "Im Landesinneren der mittleren Schwarzmeerregion, in einem engen Tal, das der Fluss Yeşilırmak gegraben hat.",
+      "es": "En el interior de la región central del mar Negro, en un estrecho valle excavado por el río Yeşilırmak.",
+      "pt": "No interior da região central do mar Negro, num vale estreito escavado pelo rio Yeşilırmak.",
+      "it": "Nell'entroterra del Mar Nero centrale, in una stretta valle scavata dal fiume Yeşilırmak.",
+      "fr": "À l’intérieur des terres, dans le centre de la région de la mer Noire, dans une étroite vallée creusée par le Yeşilırmak."
      },
      "population": 342242,
      "popYear": 2025,
@@ -130,7 +175,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Yeşilırmak'ın üstündeki sarp kayalara oyulmuş Pontus kral mezarları geceleri ışıklarla aydınlanır.",
-      "en": "Tombs of the ancient Pontic kings, carved into the cliffs above the Yeşilırmak, are lit up at night."
+      "en": "Tombs of the ancient Pontic kings, carved into the cliffs above the Yeşilırmak, are lit up at night.",
+      "de": "Die Gräber der antiken pontischen Könige, in die Felsen über dem Yeşilırmak gehauen, werden nachts beleuchtet.",
+      "es": "Las tumbas de los antiguos reyes del Ponto, talladas en los acantilados sobre el Yeşilırmak, se iluminan de noche.",
+      "pt": "Os túmulos dos antigos reis do Ponto, esculpidos nos penhascos acima do Yeşilırmak, são iluminados à noite.",
+      "it": "Le tombe degli antichi re del Ponto, scavate nelle rupi sopra lo Yeşilırmak, si illuminano di notte.",
+      "fr": "Les tombeaux des anciens rois du Pont, taillés dans les falaises au-dessus du Yeşilırmak, sont illuminés la nuit."
      },
      "photo": {
       "url": "photos/tr-05.jpg",
@@ -148,7 +198,12 @@
      "lon": 32.85,
      "region": {
       "tr": "İç Anadolu'nun ortasında; 1923'ten beri Türkiye'nin başkenti.",
-      "en": "In the heart of Central Anatolia; Türkiye's capital since 1923."
+      "en": "In the heart of Central Anatolia; Türkiye's capital since 1923.",
+      "de": "Im Herzen Zentralanatoliens; seit 1923 die Hauptstadt der Türkei.",
+      "es": "En el corazón de Anatolia Central; capital de Turquía desde 1923.",
+      "pt": "No coração da Anatólia Central; capital da Turquia desde 1923.",
+      "it": "Nel cuore dell'Anatolia centrale; capitale della Turchia dal 1923.",
+      "fr": "Au cœur de l’Anatolie centrale ; capitale de la Turquie depuis 1923."
      },
      "population": 5910320,
      "popYear": 2025,
@@ -156,7 +211,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Yumuşacık tiftik, adını bu şehirden alan Ankara keçisinin yününden elde edilir.",
-      "en": "Soft mohair comes from the wool of the Angora goat, which is named after this city."
+      "en": "Soft mohair comes from the wool of the Angora goat, which is named after this city.",
+      "de": "Weicher Mohair stammt aus der Wolle der Angoraziege, die nach dieser Stadt benannt ist.",
+      "es": "El suave mohair procede de la lana de la cabra de Angora, que debe su nombre a esta ciudad.",
+      "pt": "O macio mohair vem da lã da cabra angorá, cujo nome vem desta cidade.",
+      "it": "Il morbido mohair viene dalla lana della capra d'Angora, che prende il nome da questa città.",
+      "fr": "Le doux mohair vient de la laine de la chèvre angora, qui doit son nom à cette ville."
      },
      "photo": {
       "url": "photos/tr-06.jpg",
@@ -174,7 +234,12 @@
      "lon": 30.7,
      "region": {
       "tr": "Akdeniz kıyısında, Toros Dağları ile deniz arasında.",
-      "en": "On the Mediterranean coast, between the Taurus Mountains and the sea."
+      "en": "On the Mediterranean coast, between the Taurus Mountains and the sea.",
+      "de": "An der Mittelmeerküste, zwischen dem Taurusgebirge und dem Meer.",
+      "es": "En la costa mediterránea, entre los montes Tauro y el mar.",
+      "pt": "Na costa do Mediterrâneo, entre os montes Taurus e o mar.",
+      "it": "Sulla costa mediterranea, tra i monti del Tauro e il mare.",
+      "fr": "Sur la côte méditerranéenne, entre les monts Taurus et la mer."
      },
      "population": 2777677,
      "popYear": 2025,
@@ -182,7 +247,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Düden Şelalesi'nin bir kolu, kentin yalıyarlarından doğrudan Akdeniz'e dökülür.",
-      "en": "One branch of the Düden Waterfall pours straight off the city's cliffs into the Mediterranean."
+      "en": "One branch of the Düden Waterfall pours straight off the city's cliffs into the Mediterranean.",
+      "de": "Ein Arm des Düden-Wasserfalls stürzt direkt von den Klippen der Stadt ins Mittelmeer.",
+      "es": "Uno de los brazos de la cascada de Düden cae directamente desde los acantilados de la ciudad al Mediterráneo.",
+      "pt": "Um braço da cachoeira de Düden despenca direto dos penhascos da cidade no Mediterrâneo.",
+      "it": "Un ramo della cascata di Düden si getta direttamente dalle scogliere della città nel Mediterraneo.",
+      "fr": "Un bras de la cascade de Düden se jette directement des falaises de la ville dans la Méditerranée."
      },
      "photo": {
       "url": "photos/tr-07.jpg",
@@ -200,7 +270,12 @@
      "lon": 41.83,
      "region": {
       "tr": "Karadeniz'in doğu ucunda, Gürcistan sınırında, Çoruh Nehri vadisinde.",
-      "en": "At the eastern end of the Black Sea, on the Georgian border, in the Çoruh River valley."
+      "en": "At the eastern end of the Black Sea, on the Georgian border, in the Çoruh River valley.",
+      "de": "Am östlichen Ende des Schwarzen Meeres, an der georgischen Grenze, im Tal des Çoruh.",
+      "es": "En el extremo oriental del mar Negro, en la frontera con Georgia, en el valle del río Çoruh.",
+      "pt": "No extremo leste do mar Negro, na fronteira com a Geórgia, no vale do rio Çoruh.",
+      "it": "All'estremità orientale del Mar Nero, al confine con la Georgia, nella valle del fiume Çoruh.",
+      "fr": "À l’extrémité est de la mer Noire, à la frontière géorgienne, dans la vallée du Çoruh."
      },
      "population": 167531,
      "popYear": 2025,
@@ -208,7 +283,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Artvin'deki Camili (Macahel) ormanları, Türkiye'nin UNESCO Biyosfer Rezervi listesine giren ilk alanı oldu.",
-      "en": "Artvin's Camili (Macahel) forests became Türkiye's first UNESCO Biosphere Reserve."
+      "en": "Artvin's Camili (Macahel) forests became Türkiye's first UNESCO Biosphere Reserve.",
+      "de": "Die Wälder von Camili (Macahel) in Artvin wurden das erste UNESCO-Biosphärenreservat der Türkei.",
+      "es": "Los bosques de Camili (Macahel), en Artvin, fueron la primera Reserva de la Biosfera de la UNESCO en Turquía.",
+      "pt": "As florestas de Camili (Macahel), em Artvin, se tornaram a primeira Reserva da Biosfera da UNESCO na Turquia.",
+      "it": "Le foreste di Camili (Macahel), ad Artvin, sono diventate la prima Riserva della Biosfera UNESCO della Turchia.",
+      "fr": "Les forêts de Camili (Macahel), à Artvin, sont devenues la première réserve de biosphère de l’UNESCO en Turquie."
      },
      "photo": {
       "url": "photos/tr-08-v2.jpg",
@@ -226,7 +306,12 @@
      "lon": 27.84,
      "region": {
       "tr": "Ege'de, Büyük Menderes Nehri'nin bereketli ovasında.",
-      "en": "In the Aegean region, on the fertile plain of the Büyük Menderes River."
+      "en": "In the Aegean region, on the fertile plain of the Büyük Menderes River.",
+      "de": "In der Ägäisregion, in der fruchtbaren Ebene des Büyük Menderes.",
+      "es": "En la región del Egeo, en la fértil llanura del río Büyük Menderes.",
+      "pt": "Na região do Egeu, na fértil planície do rio Büyük Menderes.",
+      "it": "Nella regione dell'Egeo, sulla fertile pianura del fiume Büyük Menderes.",
+      "fr": "Dans la région égéenne, sur la fertile plaine du Grand Méandre (Büyük Menderes)."
      },
      "population": 1172107,
      "popYear": 2025,
@@ -234,7 +319,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Dünyaca ünlü kuru incirin büyük kısmı Aydın'ın Büyük Menderes ovasında yetişir.",
-      "en": "Much of the world-famous dried fig crop grows on Aydın's Büyük Menderes plain."
+      "en": "Much of the world-famous dried fig crop grows on Aydın's Büyük Menderes plain.",
+      "de": "Ein großer Teil der weltberühmten getrockneten Feigen wächst in Aydıns Büyük-Menderes-Ebene.",
+      "es": "Gran parte de los higos secos, famosos en todo el mundo, crece en la llanura del Büyük Menderes, en Aydın.",
+      "pt": "Boa parte da famosa safra mundial de figos secos cresce na planície do Büyük Menderes, em Aydın.",
+      "it": "Gran parte dei famosissimi fichi secchi cresce nella pianura del Büyük Menderes, ad Aydın.",
+      "fr": "Une grande partie des célèbres figues sèches du monde pousse dans la plaine du Büyük Menderes, à Aydın."
      },
      "photo": {
       "url": "photos/tr-09.jpg",
@@ -252,7 +342,12 @@
      "lon": 27.89,
      "region": {
       "tr": "Marmara ile Ege arasında; hem Marmara hem Ege Denizi'ne kıyısı var.",
-      "en": "Between the Marmara and Aegean regions, with coasts on both the Sea of Marmara and the Aegean."
+      "en": "Between the Marmara and Aegean regions, with coasts on both the Sea of Marmara and the Aegean.",
+      "de": "Zwischen Marmara- und Ägäisregion, mit Küsten am Marmarameer und an der Ägäis.",
+      "es": "Entre las regiones de Mármara y del Egeo, con costas en el mar de Mármara y en el Egeo.",
+      "pt": "Entre as regiões de Mármara e do Egeu, com litoral tanto no mar de Mármara quanto no Egeu.",
+      "it": "Tra le regioni di Marmara ed Egeo, con coste sia sul Mar di Marmara sia sull'Egeo.",
+      "fr": "Entre les régions de Marmara et de l’Égée, avec des côtes sur la mer de Marmara et sur l’Égée."
      },
      "population": 1284517,
      "popYear": 2025,
@@ -260,7 +355,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Hem Marmara'ya hem Ege'ye kıyısı olan ender illerden; Ayvalık zeytinyağı ve höşmerim tatlısıyla ünlü.",
-      "en": "One of the few provinces with shores on both the Marmara and the Aegean; known for Ayvalık olive oil and höşmerim dessert."
+      "en": "One of the few provinces with shores on both the Marmara and the Aegean; known for Ayvalık olive oil and höşmerim dessert.",
+      "de": "Eine der wenigen Provinzen mit Ufern an Marmarameer und Ägäis; bekannt für Olivenöl aus Ayvalık und die Süßspeise Höşmerim.",
+      "es": "Una de las pocas provincias con costa tanto en el Mármara como en el Egeo; conocida por el aceite de oliva de Ayvalık y el postre höşmerim.",
+      "pt": "Uma das poucas províncias com costa no Mármara e no Egeu; conhecida pelo azeite de Ayvalık e pelo doce höşmerim.",
+      "it": "Una delle poche province affacciate sia sul Marmara sia sull'Egeo; nota per l'olio d'oliva di Ayvalık e il dolce höşmerim.",
+      "fr": "L’une des rares provinces bordées à la fois par la Marmara et l’Égée ; connue pour l’huile d’olive d’Ayvalık et le dessert höşmerim."
      },
      "photo": {
       "url": "photos/tr-10.jpg",
@@ -278,7 +378,12 @@
      "lon": 29.98,
      "region": {
       "tr": "Marmara'nın güneydoğusunda, Sakarya Nehri'nin vadisinde.",
-      "en": "In the south-east of the Marmara region, in the Sakarya River valley."
+      "en": "In the south-east of the Marmara region, in the Sakarya River valley.",
+      "de": "Im Südosten der Marmararegion, im Tal des Sakarya.",
+      "es": "En el sudeste de la región de Mármara, en el valle del río Sakarya.",
+      "pt": "No sudeste da região de Mármara, no vale do rio Sakarya.",
+      "it": "Nel sud-est della regione di Marmara, nella valle del fiume Sakarya.",
+      "fr": "Dans le sud-est de la région de Marmara, dans la vallée du Sakarya."
      },
      "population": 228995,
      "popYear": 2025,
@@ -286,7 +391,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Osmanlı Beyliği'nin ilk yılları Bilecik'in Söğüt ilçesinde geçti.",
-      "en": "The early years of the Ottoman principality were spent in Söğüt, a district of Bilecik."
+      "en": "The early years of the Ottoman principality were spent in Söğüt, a district of Bilecik.",
+      "de": "Die frühen Jahre des osmanischen Fürstentums verbrachte man in Söğüt, einem Landkreis von Bilecik.",
+      "es": "Los primeros años del principado otomano transcurrieron en Söğüt, un distrito de Bilecik.",
+      "pt": "Os primeiros anos do principado otomano se passaram em Söğüt, um distrito de Bilecik.",
+      "it": "I primi anni del principato ottomano trascorsero a Söğüt, un distretto di Bilecik.",
+      "fr": "Les premières années de la principauté ottomane se sont déroulées à Söğüt, un district de Bilecik."
      },
      "photo": {
       "url": "photos/tr-11.jpg",
@@ -304,7 +414,12 @@
      "lon": 40.5,
      "region": {
       "tr": "Doğu Anadolu'da, dağlarla çevrili, Murat Nehri havzasında.",
-      "en": "In eastern Anatolia, ringed by mountains, in the Murat River basin."
+      "en": "In eastern Anatolia, ringed by mountains, in the Murat River basin.",
+      "de": "In Ostanatolien, von Bergen umringt, im Becken des Murat.",
+      "es": "En el este de Anatolia, rodeada de montañas, en la cuenca del río Murat.",
+      "pt": "No leste da Anatólia, cercada de montanhas, na bacia do rio Murat.",
+      "it": "Nell'Anatolia orientale, circondata da montagne, nel bacino del fiume Murat.",
+      "fr": "Dans l’est de l’Anatolie, entouré de montagnes, dans le bassin du Murat."
      },
      "population": 282299,
      "popYear": 2025,
@@ -312,7 +427,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Adı 'bin göl'den gelir; Solhan'daki gölde rüzgârla yer değiştiren yüzen adacıklar vardır.",
-      "en": "Its name means 'a thousand lakes', and a lake in Solhan has floating islets that drift with the wind."
+      "en": "Its name means 'a thousand lakes', and a lake in Solhan has floating islets that drift with the wind.",
+      "de": "Der Name bedeutet „tausend Seen“, und ein See in Solhan hat schwimmende Inselchen, die mit dem Wind treiben.",
+      "es": "Su nombre significa 'mil lagos', y en un lago de Solhan hay islotes flotantes que se desplazan con el viento.",
+      "pt": "Seu nome significa 'mil lagos', e um lago em Solhan tem ilhotas flutuantes que se movem com o vento.",
+      "it": "Il suo nome significa 'mille laghi', e un lago a Solhan ha isolette galleggianti che si spostano col vento.",
+      "fr": "Son nom signifie « mille lacs », et un lac de Solhan possède des îlots flottants qui dérivent au gré du vent."
      },
      "photo": {
       "url": "photos/tr-12.jpg",
@@ -330,7 +450,12 @@
      "lon": 42.11,
      "region": {
       "tr": "Doğu Anadolu'da, Van Gölü'nün batı ve güneybatı kıyısında.",
-      "en": "In eastern Anatolia, on the western and south-western shores of Lake Van."
+      "en": "In eastern Anatolia, on the western and south-western shores of Lake Van.",
+      "de": "In Ostanatolien, am West- und Südwestufer des Vansees.",
+      "es": "En el este de Anatolia, en las orillas occidental y sudoccidental del lago Van.",
+      "pt": "No leste da Anatólia, nas margens oeste e sudoeste do lago Van.",
+      "it": "Nell'Anatolia orientale, sulle sponde occidentali e sud-occidentali del lago di Van.",
+      "fr": "Dans l’est de l’Anatolie, sur les rives ouest et sud-ouest du lac de Van."
      },
      "population": 360423,
      "popYear": 2025,
@@ -338,7 +463,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Nemrut Krater Gölü dünyanın en büyük krater göllerinden; aynı kraterde bir de küçük sıcak su gölü bulunur.",
-      "en": "Nemrut Crater Lake is one of the world's largest crater lakes, and the same crater holds a small warm-water lake too."
+      "en": "Nemrut Crater Lake is one of the world's largest crater lakes, and the same crater holds a small warm-water lake too.",
+      "de": "Der Nemrut-Kratersee ist einer der größten Kraterseen der Welt, und im selben Krater liegt auch ein kleiner Warmwassersee.",
+      "es": "El lago del cráter Nemrut es uno de los lagos de cráter más grandes del mundo, y el mismo cráter alberga también un pequeño lago de agua templada.",
+      "pt": "O lago da cratera do Nemrut é um dos maiores lagos de cratera do mundo, e a mesma cratera também abriga um pequeno lago de águas mornas.",
+      "it": "Il lago del cratere del Nemrut è uno dei laghi craterici più grandi del mondo, e lo stesso cratere ospita anche un piccolo lago di acqua calda.",
+      "fr": "Le lac de cratère du Nemrut est l’un des plus grands lacs de cratère du monde, et le même cratère abrite aussi un petit lac d’eau chaude."
      },
      "photo": {
       "url": "photos/tr-13.jpg",
@@ -356,7 +486,12 @@
      "lon": 31.6,
      "region": {
       "tr": "Batı Karadeniz'in iç kesiminde, İstanbul ile Ankara arasında, ormanlarla çevrili.",
-      "en": "Inland in the western Black Sea region, between Istanbul and Ankara, surrounded by forests."
+      "en": "Inland in the western Black Sea region, between Istanbul and Ankara, surrounded by forests.",
+      "de": "Im Landesinneren der westlichen Schwarzmeerregion, zwischen Istanbul und Ankara, umgeben von Wäldern.",
+      "es": "En el interior de la región occidental del mar Negro, entre Estambul y Ankara, rodeada de bosques.",
+      "pt": "No interior da região oeste do mar Negro, entre Istambul e Ancara, cercada de florestas.",
+      "it": "Nell'entroterra del Mar Nero occidentale, tra Istanbul e Ankara, circondata da foreste.",
+      "fr": "À l’intérieur des terres, dans l’ouest de la région de la mer Noire, entre Istanbul et Ankara, entouré de forêts."
      },
      "population": 327173,
      "popYear": 2025,
@@ -364,7 +499,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Bolu'nun Mengen ilçesi yüzyıllardır yetiştirdiği usta aşçılarla bilinir.",
-      "en": "Bolu's Mengen district has been known for centuries for the master cooks it trains."
+      "en": "Bolu's Mengen district has been known for centuries for the master cooks it trains.",
+      "de": "Bolus Landkreis Mengen ist seit Jahrhunderten für die Meisterköche bekannt, die er ausbildet.",
+      "es": "El distrito de Mengen, en Bolu, es conocido desde hace siglos por los maestros cocineros que forma.",
+      "pt": "O distrito de Mengen, em Bolu, é conhecido há séculos pelos mestres cozinheiros que forma.",
+      "it": "Il distretto di Mengen, a Bolu, è noto da secoli per i maestri cuochi che forma.",
+      "fr": "Le district de Mengen, à Bolu, est réputé depuis des siècles pour les maîtres cuisiniers qu’il forme."
      },
      "photo": {
       "url": "photos/tr-14.jpg",
@@ -382,7 +522,12 @@
      "lon": 30.29,
      "region": {
       "tr": "Akdeniz Bölgesi'nin iç kesiminde, Göller Yöresi'nde.",
-      "en": "Inland in the Mediterranean region, in Türkiye's Lake District."
+      "en": "Inland in the Mediterranean region, in Türkiye's Lake District.",
+      "de": "Im Landesinneren der Mittelmeerregion, im Seengebiet der Türkei.",
+      "es": "En el interior de la región mediterránea, en la Región de los Lagos de Turquía.",
+      "pt": "No interior da região do Mediterrâneo, na Região dos Lagos da Turquia.",
+      "it": "Nell'entroterra mediterraneo, nella Regione dei Laghi della Turchia.",
+      "fr": "À l’intérieur de la région méditerranéenne, dans la région des Lacs de Turquie."
      },
      "population": 277226,
      "popYear": 2025,
@@ -390,7 +535,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Bembeyaz kıyılarıyla Salda Gölü, Mars'taki Jezero Krateri'ne benzediği için NASA araştırmalarında yer aldı.",
-      "en": "With its brilliant white shores, Lake Salda featured in NASA research because it resembles Jezero Crater on Mars."
+      "en": "With its brilliant white shores, Lake Salda featured in NASA research because it resembles Jezero Crater on Mars.",
+      "de": "Mit seinen strahlend weißen Ufern kam der Salda-See in NASA-Forschungen vor, weil er dem Jezero-Krater auf dem Mars ähnelt.",
+      "es": "Con sus orillas de un blanco deslumbrante, el lago Salda formó parte de una investigación de la NASA por su parecido con el cráter Jezero de Marte.",
+      "pt": "Com suas margens de um branco brilhante, o lago Salda apareceu em pesquisas da NASA por lembrar a cratera Jezero, em Marte.",
+      "it": "Con le sue rive bianchissime, il lago Salda è comparso in ricerche della NASA perché somiglia al cratere Jezero su Marte.",
+      "fr": "Avec ses rives d’un blanc éclatant, le lac Salda a servi aux recherches de la NASA, car il ressemble au cratère Jezero sur Mars."
      },
      "photo": {
       "url": "photos/tr-15.jpg",
@@ -408,7 +558,12 @@
      "lon": 29.08,
      "region": {
       "tr": "Marmara'nın güneyinde, Uludağ'ın eteğinde.",
-      "en": "In the south of the Marmara region, at the foot of Mount Uludağ."
+      "en": "In the south of the Marmara region, at the foot of Mount Uludağ.",
+      "de": "Im Süden der Marmararegion, am Fuß des Uludağ.",
+      "es": "En el sur de la región de Mármara, al pie del monte Uludağ.",
+      "pt": "No sul da região de Mármara, ao pé do monte Uludağ.",
+      "it": "Nel sud della regione di Marmara, ai piedi del monte Uludağ.",
+      "fr": "Dans le sud de la région de Marmara, au pied du mont Uludağ."
      },
      "population": 3263011,
      "popYear": 2025,
@@ -416,7 +571,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "İskender kebabı 19. yüzyılda Bursa'da doğdu; şehir Osmanlı'nın ilk başkentiydi.",
-      "en": "The İskender kebab was born in Bursa in the 19th century, and the city was the first Ottoman capital."
+      "en": "The İskender kebab was born in Bursa in the 19th century, and the city was the first Ottoman capital.",
+      "de": "Der İskender-Kebab entstand im 19. Jahrhundert in Bursa, und die Stadt war die erste osmanische Hauptstadt.",
+      "es": "El kebab İskender nació en Bursa en el siglo XIX, y la ciudad fue la primera capital otomana.",
+      "pt": "O kebab İskender nasceu em Bursa no século XIX, e a cidade foi a primeira capital otomana.",
+      "it": "L'İskender kebab è nato a Bursa nel XIX secolo, e la città fu la prima capitale ottomana.",
+      "fr": "Le kebab İskender est né à Bursa au XIXe siècle, et la ville fut la première capitale ottomane."
      },
      "photo": {
       "url": "photos/tr-16.jpg",
@@ -434,7 +594,12 @@
      "lon": 26.41,
      "region": {
       "tr": "Çanakkale Boğazı'nın iki yakasında, Avrupa ile Asya arasında.",
-      "en": "On both sides of the Dardanelles strait, between Europe and Asia."
+      "en": "On both sides of the Dardanelles strait, between Europe and Asia.",
+      "de": "Zu beiden Seiten der Dardanellen, zwischen Europa und Asien.",
+      "es": "A ambos lados del estrecho de los Dardanelos, entre Europa y Asia.",
+      "pt": "Dos dois lados do estreito de Dardanelos, entre a Europa e a Ásia.",
+      "it": "Sulle due sponde dello stretto dei Dardanelli, tra Europa e Asia.",
+      "fr": "Sur les deux rives du détroit des Dardanelles, entre l’Europe et l’Asie."
      },
      "population": 573976,
      "popYear": 2025,
@@ -442,7 +607,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Efsanevi Troya antik kenti burada; şehrin sahilinde dev bir tahta at heykeli ziyaretçileri karşılar.",
-      "en": "The legendary ancient city of Troy is here, and a giant wooden horse greets visitors on the town's seafront."
+      "en": "The legendary ancient city of Troy is here, and a giant wooden horse greets visitors on the town's seafront.",
+      "de": "Hier liegt die sagenhafte antike Stadt Troja, und ein riesiges Holzpferd begrüßt Besucher an der Uferpromenade.",
+      "es": "Aquí está la legendaria ciudad antigua de Troya, y un gigantesco caballo de madera recibe a los visitantes en el paseo marítimo.",
+      "pt": "A lendária cidade antiga de Troia fica aqui, e um cavalo de madeira gigante recebe os visitantes na orla da cidade.",
+      "it": "Qui si trova la leggendaria città antica di Troia, e un gigantesco cavallo di legno accoglie i visitatori sul lungomare.",
+      "fr": "La légendaire cité antique de Troie se trouve ici, et un cheval de bois géant accueille les visiteurs sur le front de mer."
      },
      "photo": {
       "url": "photos/tr-17.jpg",
@@ -460,7 +630,12 @@
      "lon": 33.62,
      "region": {
       "tr": "İç Anadolu'nun kuzeyinde, Ankara'nın kuzeydoğusunda.",
-      "en": "In the north of Central Anatolia, north-east of Ankara."
+      "en": "In the north of Central Anatolia, north-east of Ankara.",
+      "de": "Im Norden Zentralanatoliens, nordöstlich von Ankara.",
+      "es": "En el norte de Anatolia Central, al nordeste de Ankara.",
+      "pt": "No norte da Anatólia Central, a nordeste de Ancara.",
+      "it": "Nel nord dell'Anatolia centrale, a nord-est di Ankara.",
+      "fr": "Dans le nord de l’Anatolie centrale, au nord-est d’Ankara."
      },
      "population": 200549,
      "popYear": 2025,
@@ -468,7 +643,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Yer altındaki tuz mağarası çok eski çağlardan beri işletilir; içinde tuzdan oyulmuş heykeller vardır.",
-      "en": "Its underground salt cave has been worked since ancient times and holds statues carved out of salt."
+      "en": "Its underground salt cave has been worked since ancient times and holds statues carved out of salt.",
+      "de": "Die unterirdische Salzhöhle wird seit der Antike abgebaut und birgt Statuen, die aus Salz gehauen sind.",
+      "es": "Su cueva de sal subterránea se explota desde la Antigüedad y guarda estatuas talladas en sal.",
+      "pt": "Sua caverna de sal subterrânea é explorada desde a Antiguidade e guarda estátuas esculpidas no sal.",
+      "it": "La sua grotta di sale sotterranea è sfruttata fin dall'antichità e custodisce statue scolpite nel sale.",
+      "fr": "Sa grotte de sel souterraine est exploitée depuis l’Antiquité et abrite des statues sculptées dans le sel."
      },
      "photo": {
       "url": "photos/tr-18-v2.jpg",
@@ -486,7 +666,12 @@
      "lon": 34.95,
      "region": {
       "tr": "İç Anadolu ile Karadeniz arasında, Kızılırmak kavsinin içinde.",
-      "en": "Between Central Anatolia and the Black Sea region, inside the great bend of the Kızılırmak."
+      "en": "Between Central Anatolia and the Black Sea region, inside the great bend of the Kızılırmak.",
+      "de": "Zwischen Zentralanatolien und der Schwarzmeerregion, im großen Bogen des Kızılırmak.",
+      "es": "Entre Anatolia Central y la región del mar Negro, dentro del gran meandro del Kızılırmak.",
+      "pt": "Entre a Anatólia Central e a região do mar Negro, dentro da grande curva do Kızılırmak.",
+      "it": "Tra l'Anatolia centrale e il Mar Nero, dentro la grande ansa del Kızılırmak.",
+      "fr": "Entre l’Anatolie centrale et la région de la mer Noire, dans la grande boucle du Kızılırmak."
      },
      "population": 519590,
      "popYear": 2025,
@@ -494,7 +679,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Hititlerin başkenti Hattuşa burada; Çorum leblebisi de ülkenin dört bir yanında aranır.",
-      "en": "Hattusa, capital of the Hittites, is here, and Çorum's roasted chickpeas are sought after across the country."
+      "en": "Hattusa, capital of the Hittites, is here, and Çorum's roasted chickpeas are sought after across the country.",
+      "de": "Hier liegt Hattuša, die Hauptstadt der Hethiter, und Çorums geröstete Kichererbsen sind im ganzen Land begehrt.",
+      "es": "Aquí está Hattusa, la capital de los hititas, y los garbanzos tostados de Çorum son muy buscados en todo el país.",
+      "pt": "Hattusa, capital dos hititas, fica aqui, e o grão-de-bico torrado de Çorum é procurado em todo o país.",
+      "it": "Qui si trova Hattusa, capitale degli Ittiti, e i ceci tostati di Çorum sono ricercati in tutto il Paese.",
+      "fr": "Hattusa, capitale des Hittites, se trouve ici, et les pois chiches grillés de Çorum sont recherchés dans tout le pays."
      },
      "photo": {
       "url": "photos/tr-19.jpg",
@@ -512,7 +702,12 @@
      "lon": 29.08,
      "region": {
       "tr": "Ege'nin iç kesiminde, Büyük Menderes havzasında.",
-      "en": "Inland in the Aegean region, in the Büyük Menderes basin."
+      "en": "Inland in the Aegean region, in the Büyük Menderes basin.",
+      "de": "Im Landesinneren der Ägäisregion, im Becken des Büyük Menderes.",
+      "es": "En el interior de la región del Egeo, en la cuenca del Büyük Menderes.",
+      "pt": "No interior da região do Egeu, na bacia do Büyük Menderes.",
+      "it": "Nell'entroterra dell'Egeo, nel bacino del Büyük Menderes.",
+      "fr": "À l’intérieur de la région égéenne, dans le bassin du Büyük Menderes."
      },
      "population": 1060975,
      "popYear": 2025,
@@ -520,7 +715,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Pamukkale'nin bembeyaz travertenleri, kireçli sıcak suların binlerce yılda bıraktığı tortulardan oluştu.",
-      "en": "Pamukkale's snow-white terraces were formed over thousands of years by minerals left behind by warm spring water."
+      "en": "Pamukkale's snow-white terraces were formed over thousands of years by minerals left behind by warm spring water.",
+      "de": "Die schneeweißen Terrassen von Pamukkale entstanden über Jahrtausende aus Mineralien, die warmes Quellwasser hinterlassen hat.",
+      "es": "Las terrazas blancas como la nieve de Pamukkale se formaron durante miles de años con los minerales que dejó el agua de manantiales templados.",
+      "pt": "Os terraços brancos como a neve de Pamukkale se formaram ao longo de milhares de anos com os minerais deixados pela água morna das fontes.",
+      "it": "Le terrazze bianchissime di Pamukkale si sono formate in migliaia di anni dai minerali lasciati dall'acqua termale.",
+      "fr": "Les terrasses d’un blanc de neige de Pamukkale se sont formées pendant des milliers d’années grâce aux minéraux déposés par l’eau de sources chaudes."
      },
      "photo": {
       "url": "photos/tr-20.jpg",
@@ -538,7 +738,12 @@
      "lon": 40.23,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Dicle Nehri kıyısında.",
-      "en": "In south-eastern Anatolia, on the banks of the Tigris."
+      "en": "In south-eastern Anatolia, on the banks of the Tigris.",
+      "de": "In Südostanatolien, am Ufer des Tigris.",
+      "es": "En el sudeste de Anatolia, a orillas del Tigris.",
+      "pt": "No sudeste da Anatólia, às margens do Tigre.",
+      "it": "Nell'Anatolia sud-orientale, sulle rive del Tigri.",
+      "fr": "Dans le sud-est de l’Anatolie, sur les rives du Tigre."
      },
      "population": 1852356,
      "popYear": 2025,
@@ -546,7 +751,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kara bazalt surları ve Hevsel Bahçeleri UNESCO listesinde; Diyarbakır karpuzu dev boyutuyla ünlü.",
-      "en": "Its black basalt walls and the Hevsel Gardens are UNESCO World Heritage, and Diyarbakır watermelons are famously huge."
+      "en": "Its black basalt walls and the Hevsel Gardens are UNESCO World Heritage, and Diyarbakır watermelons are famously huge.",
+      "de": "Die schwarzen Basaltmauern und die Hevsel-Gärten sind UNESCO-Welterbe, und Wassermelonen aus Diyarbakır sind berühmt für ihre Größe.",
+      "es": "Sus murallas de basalto negro y los Jardines de Hevsel son Patrimonio Mundial de la UNESCO, y las sandías de Diyarbakır son famosas por su enorme tamaño.",
+      "pt": "Suas muralhas de basalto negro e os Jardins de Hevsel são Patrimônio Mundial da UNESCO, e as melancias de Diyarbakır são famosas pelo tamanho enorme.",
+      "it": "Le sue mura di basalto nero e i Giardini di Hevsel sono Patrimonio dell'Umanità UNESCO, e le angurie di Diyarbakır sono famose per le dimensioni enormi.",
+      "fr": "Ses remparts de basalte noir et les jardins de l’Hevsel sont inscrits au patrimoine mondial de l’UNESCO, et les pastèques de Diyarbakır sont célèbres pour leur taille énorme."
      },
      "photo": {
       "url": "photos/tr-21.jpg",
@@ -564,7 +774,12 @@
      "lon": 26.56,
      "region": {
       "tr": "Trakya'nın batısında, Yunanistan ve Bulgaristan sınırına yakın, Meriç ile Tunca'nın kavuştuğu yerde.",
-      "en": "In western Thrace near the Greek and Bulgarian borders, where the Meriç and Tunca rivers meet."
+      "en": "In western Thrace near the Greek and Bulgarian borders, where the Meriç and Tunca rivers meet.",
+      "de": "Im Westen Thrakiens nahe der griechischen und bulgarischen Grenze, wo Meriç und Tunca zusammenfließen.",
+      "es": "En el oeste de Tracia, cerca de las fronteras con Grecia y Bulgaria, donde se unen los ríos Meriç y Tunca.",
+      "pt": "No oeste da Trácia, perto das fronteiras com a Grécia e a Bulgária, onde os rios Meriç e Tunca se encontram.",
+      "it": "Nella Tracia occidentale, vicino ai confini con Grecia e Bulgaria, dove si incontrano i fiumi Meriç e Tunca.",
+      "fr": "Dans l’ouest de la Thrace, près des frontières grecque et bulgare, au confluent de la Meriç et de la Tunca."
      },
      "population": 422438,
      "popYear": 2025,
@@ -572,7 +787,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kırkpınar Yağlı Güreşleri 1360'lardan beri düzenlenir; dünyanın hâlâ süren en eski spor yarışmalarından.",
-      "en": "The Kırkpınar oil-wrestling festival has been held since the 1360s, one of the oldest sporting contests still running."
+      "en": "The Kırkpınar oil-wrestling festival has been held since the 1360s, one of the oldest sporting contests still running.",
+      "de": "Das Ölringer-Fest Kırkpınar findet seit den 1360er-Jahren statt – einer der ältesten noch ausgetragenen Sportwettkämpfe.",
+      "es": "El festival de lucha con aceite de Kırkpınar se celebra desde la década de 1360 y es una de las competiciones deportivas más antiguas que siguen vivas.",
+      "pt": "O festival de luta com óleo de Kırkpınar acontece desde a década de 1360, uma das competições esportivas mais antigas ainda em atividade.",
+      "it": "Il festival di lotta nell'olio di Kırkpınar si tiene dagli anni 1360, una delle gare sportive più antiche ancora in corso.",
+      "fr": "Le festival de lutte à l’huile de Kırkpınar a lieu depuis les années 1360 ; c’est l’une des plus anciennes compétitions sportives encore disputées."
      },
      "photo": {
       "url": "photos/tr-22.jpg",
@@ -590,7 +810,12 @@
      "lon": 39.22,
      "region": {
       "tr": "Doğu Anadolu'da, Keban Baraj Gölü ile Hazar Gölü arasında.",
-      "en": "In eastern Anatolia, between the Keban Dam lake and Lake Hazar."
+      "en": "In eastern Anatolia, between the Keban Dam lake and Lake Hazar.",
+      "de": "In Ostanatolien, zwischen dem Keban-Stausee und dem Hazar-See.",
+      "es": "En el este de Anatolia, entre el lago de la presa de Keban y el lago Hazar.",
+      "pt": "No leste da Anatólia, entre o lago da Represa de Keban e o lago Hazar.",
+      "it": "Nell'Anatolia orientale, tra il lago della diga di Keban e il lago Hazar.",
+      "fr": "Dans l’est de l’Anatolie, entre le lac du barrage de Keban et le lac Hazar."
      },
      "population": 605678,
      "popYear": 2025,
@@ -598,7 +823,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Dicle Nehri, Elazığ'daki Hazar Gölü yakınlarındaki dağlardan doğar.",
-      "en": "The Tigris River rises in the mountains near Lake Hazar in Elazığ."
+      "en": "The Tigris River rises in the mountains near Lake Hazar in Elazığ.",
+      "de": "Der Tigris entspringt in den Bergen nahe dem Hazar-See in Elazığ.",
+      "es": "El río Tigris nace en las montañas cercanas al lago Hazar, en Elazığ.",
+      "pt": "O rio Tigre nasce nas montanhas perto do lago Hazar, em Elazığ.",
+      "it": "Il fiume Tigri nasce sui monti vicino al lago Hazar, a Elazığ.",
+      "fr": "Le Tigre prend sa source dans les montagnes proches du lac Hazar, à Elazığ."
      },
      "photo": {
       "url": "photos/tr-23.jpg",
@@ -616,7 +846,12 @@
      "lon": 39.49,
      "region": {
       "tr": "Doğu Anadolu'nun batısında, Fırat Nehri'nin geçtiği geniş bir ovada.",
-      "en": "In the west of eastern Anatolia, on a broad plain crossed by the Euphrates."
+      "en": "In the west of eastern Anatolia, on a broad plain crossed by the Euphrates.",
+      "de": "Im Westen Ostanatoliens, in einer weiten Ebene, durch die der Euphrat fließt.",
+      "es": "En el oeste del este de Anatolia, en una amplia llanura que cruza el Éufrates.",
+      "pt": "No oeste do leste da Anatólia, numa ampla planície cortada pelo Eufrates.",
+      "it": "Nell'ovest dell'Anatolia orientale, su un'ampia pianura attraversata dall'Eufrate.",
+      "fr": "Dans l’ouest de l’Anatolie orientale, sur une vaste plaine traversée par l’Euphrate."
      },
      "population": 239625,
      "popYear": 2025,
@@ -624,7 +859,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kemaliye'deki Taş Yol, Karanlık Kanyon'un kayalarına yıllarca elle oyularak açıldı.",
-      "en": "The Stone Road in Kemaliye was cut by hand into the rock walls of the Dark Canyon over many years."
+      "en": "The Stone Road in Kemaliye was cut by hand into the rock walls of the Dark Canyon over many years.",
+      "de": "Die Steinstraße in Kemaliye wurde über viele Jahre von Hand in die Felswände des Dunklen Canyons gehauen.",
+      "es": "El Camino de Piedra de Kemaliye se excavó a mano durante muchos años en las paredes rocosas del Cañón Oscuro.",
+      "pt": "A Estrada de Pedra, em Kemaliye, foi escavada à mão nas paredes de rocha do Cânion Escuro ao longo de muitos anos.",
+      "it": "La Strada di Pietra a Kemaliye è stata scavata a mano nelle pareti del Canyon Oscuro nel corso di molti anni.",
+      "fr": "La Route de pierre de Kemaliye a été taillée à la main dans les parois du Canyon noir pendant de nombreuses années."
      },
      "photo": {
       "url": "photos/tr-24-v2.jpg",
@@ -642,7 +882,12 @@
      "lon": 41.27,
      "region": {
       "tr": "Doğu Anadolu'nun yüksek yaylasında, yaklaşık 1.900 metre rakımda.",
-      "en": "On the high plateau of eastern Anatolia, at about 1,900 metres above sea level."
+      "en": "On the high plateau of eastern Anatolia, at about 1,900 metres above sea level.",
+      "de": "Auf der Hochebene Ostanatoliens, etwa 1.900 Meter über dem Meeresspiegel.",
+      "es": "En la alta meseta del este de Anatolia, a unos 1900 metros sobre el nivel del mar.",
+      "pt": "No alto planalto do leste da Anatólia, a cerca de 1.900 metros acima do nível do mar.",
+      "it": "Sull'altopiano dell'Anatolia orientale, a circa 1.900 metri sul livello del mare.",
+      "fr": "Sur le haut plateau de l’est de l’Anatolie, à environ 1 900 mètres d’altitude."
      },
      "population": 736877,
      "popYear": 2025,
@@ -650,7 +895,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Yatay şişte pişen cağ kebabının memleketi; Palandöken de ülkenin önde gelen kayak merkezlerinden.",
-      "en": "Home of the cağ kebab, cooked on a horizontal spit; Palandöken is one of the country's top ski resorts."
+      "en": "Home of the cağ kebab, cooked on a horizontal spit; Palandöken is one of the country's top ski resorts.",
+      "de": "Heimat des Cağ-Kebabs, der an einem waagrechten Spieß gegart wird; Palandöken ist eines der besten Skigebiete des Landes.",
+      "es": "Es la cuna del cağ kebab, asado en un espetón horizontal; Palandöken es una de las mejores estaciones de esquí del país.",
+      "pt": "Terra do cağ kebab, assado num espeto horizontal; Palandöken é uma das melhores estações de esqui do país.",
+      "it": "Patria del cağ kebab, cotto su uno spiedo orizzontale; Palandöken è una delle migliori stazioni sciistiche del Paese.",
+      "fr": "Berceau du cağ kebab, cuit sur une broche horizontale ; Palandöken est l’une des meilleures stations de ski du pays."
      },
      "photo": {
       "url": "photos/tr-25.jpg",
@@ -668,7 +918,12 @@
      "lon": 30.52,
      "region": {
       "tr": "İç Anadolu'nun kuzeybatısında, Porsuk Çayı'nın iki yakasında.",
-      "en": "In the north-west of Central Anatolia, on both banks of the Porsuk River."
+      "en": "In the north-west of Central Anatolia, on both banks of the Porsuk River.",
+      "de": "Im Nordwesten Zentralanatoliens, zu beiden Seiten des Flusses Porsuk.",
+      "es": "En el noroeste de Anatolia Central, a ambas orillas del río Porsuk.",
+      "pt": "No noroeste da Anatólia Central, nas duas margens do rio Porsuk.",
+      "it": "Nel nord-ovest dell'Anatolia centrale, sulle due rive del fiume Porsuk.",
+      "fr": "Dans le nord-ouest de l’Anatolie centrale, sur les deux rives du Porsuk."
      },
      "population": 927956,
      "popYear": 2025,
@@ -676,7 +931,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Dünyanın en önemli lületaşı yatakları burada; bu yumuşak beyaz taştan pipo ve süs eşyası yapılır.",
-      "en": "The world's most important meerschaum deposits are here; the soft white stone is carved into pipes and ornaments."
+      "en": "The world's most important meerschaum deposits are here; the soft white stone is carved into pipes and ornaments.",
+      "de": "Hier liegen die wichtigsten Meerschaum-Vorkommen der Welt; der weiche weiße Stein wird zu Pfeifen und Schmuckstücken geschnitzt.",
+      "es": "Aquí están los yacimientos de espuma de mar más importantes del mundo; esta piedra blanca y blanda se talla para hacer pipas y adornos.",
+      "pt": "As jazidas de espuma-do-mar mais importantes do mundo ficam aqui; essa pedra branca e macia é esculpida em cachimbos e enfeites.",
+      "it": "Qui si trovano i giacimenti di schiuma di mare più importanti del mondo; questa pietra bianca e tenera viene scolpita in pipe e ornamenti.",
+      "fr": "Les plus importants gisements d’écume de mer du monde se trouvent ici ; cette pierre blanche et tendre est sculptée en pipes et en objets décoratifs."
      },
      "photo": {
       "url": "photos/tr-26.jpg",
@@ -694,7 +954,12 @@
      "lon": 37.38,
      "region": {
       "tr": "Güneydoğu Anadolu'nun batısında, Fırat Nehri'ne yakın.",
-      "en": "In the west of south-eastern Anatolia, near the Euphrates."
+      "en": "In the west of south-eastern Anatolia, near the Euphrates.",
+      "de": "Im Westen Südostanatoliens, nahe dem Euphrat.",
+      "es": "En el oeste del sudeste de Anatolia, cerca del Éufrates.",
+      "pt": "No oeste do sudeste da Anatólia, perto do Eufrates.",
+      "it": "Nell'ovest dell'Anatolia sud-orientale, vicino all'Eufrate.",
+      "fr": "Dans l’ouest de l’Anatolie du Sud-Est, près de l’Euphrate."
      },
      "population": 2222415,
      "popYear": 2025,
@@ -702,7 +967,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Antep baklavası, Avrupa Birliği'nde coğrafi işaretle tescil edilen ilk Türk ürünü oldu.",
-      "en": "Antep baklava was the first Turkish product to receive protected geographical status in the European Union."
+      "en": "Antep baklava was the first Turkish product to receive protected geographical status in the European Union.",
+      "de": "Antep-Baklava war das erste türkische Produkt mit geschützter geografischer Angabe in der Europäischen Union.",
+      "es": "El baklava de Antep fue el primer producto turco en obtener una indicación geográfica protegida en la Unión Europea.",
+      "pt": "A baklava de Antep foi o primeiro produto turco a receber indicação geográfica protegida na União Europeia.",
+      "it": "Il baklava di Antep è stato il primo prodotto turco a ottenere un'indicazione geografica protetta nell'Unione Europea.",
+      "fr": "Le baklava d’Antep a été le premier produit turc à obtenir une indication géographique protégée dans l’Union européenne."
      },
      "photo": {
       "url": "photos/tr-27.jpg",
@@ -720,7 +990,12 @@
      "lon": 38.38,
      "region": {
       "tr": "Doğu Karadeniz kıyısında, fındık bahçeleriyle kaplı yamaçlarda.",
-      "en": "On the eastern Black Sea coast, on slopes covered with hazelnut orchards."
+      "en": "On the eastern Black Sea coast, on slopes covered with hazelnut orchards.",
+      "de": "An der östlichen Schwarzmeerküste, an Hängen voller Haselnussgärten.",
+      "es": "En la costa oriental del mar Negro, en laderas cubiertas de avellanos.",
+      "pt": "Na costa leste do mar Negro, em encostas cobertas de plantações de avelã.",
+      "it": "Sulla costa orientale del Mar Nero, su pendii coperti di noccioleti.",
+      "fr": "Sur la côte est de la mer Noire, sur des pentes couvertes de noisetiers."
      },
      "population": 455074,
      "popYear": 2025,
@@ -728,7 +1003,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Giresun tombul fındığı dünyaca ünlü; kentin açığındaki Giresun Adası Doğu Karadeniz'in en büyük adası.",
-      "en": "Giresun's round hazelnuts are world-famous, and Giresun Island offshore is the largest island in the eastern Black Sea."
+      "en": "Giresun's round hazelnuts are world-famous, and Giresun Island offshore is the largest island in the eastern Black Sea.",
+      "de": "Giresuns runde Haselnüsse sind weltberühmt, und die vorgelagerte Insel Giresun ist die größte Insel im östlichen Schwarzen Meer.",
+      "es": "Las avellanas redondas de Giresun son famosas en todo el mundo, y la isla de Giresun, frente a la costa, es la mayor del mar Negro oriental.",
+      "pt": "As avelãs redondas de Giresun são famosas no mundo todo, e a ilha de Giresun, em frente à costa, é a maior ilha do leste do mar Negro.",
+      "it": "Le nocciole tonde di Giresun sono famose nel mondo, e l'isola di Giresun, al largo, è la più grande del Mar Nero orientale.",
+      "fr": "Les noisettes rondes de Giresun sont célèbres dans le monde entier, et l’île de Giresun, au large, est la plus grande île de l’est de la mer Noire."
      },
      "photo": {
       "url": "photos/tr-28-v2.jpg",
@@ -746,7 +1026,12 @@
      "lon": 39.48,
      "region": {
       "tr": "Doğu Karadeniz'in iç kesiminde, Harşit Çayı vadisinde.",
-      "en": "Inland in the eastern Black Sea region, in the Harşit valley."
+      "en": "Inland in the eastern Black Sea region, in the Harşit valley.",
+      "de": "Im Landesinneren der östlichen Schwarzmeerregion, im Tal des Harşit.",
+      "es": "En el interior de la región oriental del mar Negro, en el valle del Harşit.",
+      "pt": "No interior da região leste do mar Negro, no vale do Harşit.",
+      "it": "Nell'entroterra del Mar Nero orientale, nella valle dell'Harşit.",
+      "fr": "À l’intérieur de l’est de la région de la mer Noire, dans la vallée du Harşit."
      },
      "population": 138807,
      "popYear": 2025,
@@ -754,7 +1039,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Adını eski gümüş madenlerinden alır; dut ve cevizle yapılan pestili ve kömesi meşhurdur.",
-      "en": "It takes its name from old silver mines and is famous for pestil and köme, sweets made from mulberries and walnuts."
+      "en": "It takes its name from old silver mines and is famous for pestil and köme, sweets made from mulberries and walnuts.",
+      "de": "Der Name geht auf alte Silberminen zurück, und die Stadt ist berühmt für Pestil und Köme, Süßigkeiten aus Maulbeeren und Walnüssen.",
+      "es": "Debe su nombre a antiguas minas de plata y es famosa por el pestil y el köme, dulces de moras y nueces.",
+      "pt": "Seu nome vem de antigas minas de prata, e a cidade é famosa pelo pestil e pelo köme, doces feitos de amora e nozes.",
+      "it": "Prende il nome da antiche miniere d'argento ed è famosa per pestil e köme, dolci di gelso e noci.",
+      "fr": "Elle doit son nom à d’anciennes mines d’argent et est célèbre pour le pestil et le köme, des douceurs à base de mûres et de noix."
      },
      "photo": {
       "url": "photos/tr-29-v2.jpg",
@@ -772,7 +1062,12 @@
      "lon": 43.74,
      "region": {
       "tr": "Türkiye'nin güneydoğu ucunda, Irak ve İran sınırına yakın yüksek dağlar arasında.",
-      "en": "At Türkiye's south-eastern tip, among high mountains near the borders with Iraq and Iran."
+      "en": "At Türkiye's south-eastern tip, among high mountains near the borders with Iraq and Iran.",
+      "de": "Im äußersten Südosten der Türkei, zwischen hohen Bergen nahe der Grenzen zum Irak und zum Iran.",
+      "es": "En el extremo sudeste de Turquía, entre altas montañas cerca de las fronteras con Irak e Irán.",
+      "pt": "No extremo sudeste da Turquia, entre altas montanhas perto das fronteiras com o Iraque e o Irã.",
+      "it": "All'estremità sud-orientale della Turchia, tra alte montagne vicino ai confini con Iraq e Iran.",
+      "fr": "À la pointe sud-est de la Turquie, parmi de hautes montagnes proches des frontières irakienne et iranienne."
      },
      "population": 279681,
      "popYear": 2025,
@@ -780,7 +1075,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Cilo Dağları'nda Türkiye'nin en büyük buzullarından bazıları var; Uludoruk Zirvesi 4.135 metre.",
-      "en": "The Cilo Mountains hold some of Türkiye's largest glaciers, and Uludoruk peak rises to 4,135 metres."
+      "en": "The Cilo Mountains hold some of Türkiye's largest glaciers, and Uludoruk peak rises to 4,135 metres.",
+      "de": "Im Cilo-Gebirge liegen einige der größten Gletscher der Türkei, und der Gipfel Uludoruk ragt 4.135 Meter hoch.",
+      "es": "Los montes Cilo albergan algunos de los mayores glaciares de Turquía, y el pico Uludoruk alcanza los 4135 metros.",
+      "pt": "Os montes Cilo abrigam algumas das maiores geleiras da Turquia, e o pico Uludoruk chega a 4.135 metros.",
+      "it": "I monti Cilo ospitano alcuni dei ghiacciai più grandi della Turchia, e la vetta dell'Uludoruk raggiunge i 4.135 metri.",
+      "fr": "Les monts Cilo abritent certains des plus grands glaciers de Turquie, et le pic Uludoruk culmine à 4 135 mètres."
      },
      "photo": {
       "url": "photos/tr-30-v2.jpg",
@@ -798,7 +1098,12 @@
      "lon": 36.16,
      "region": {
       "tr": "Akdeniz'in doğu ucunda, Asi Nehri vadisinde, Suriye sınırında.",
-      "en": "At the eastern end of the Mediterranean, in the Asi (Orontes) valley on the Syrian border."
+      "en": "At the eastern end of the Mediterranean, in the Asi (Orontes) valley on the Syrian border.",
+      "de": "Am östlichen Ende des Mittelmeers, im Tal des Asi (Orontes) an der syrischen Grenze.",
+      "es": "En el extremo oriental del Mediterráneo, en el valle del Asi (Orontes), en la frontera con Siria.",
+      "pt": "No extremo leste do Mediterrâneo, no vale do Asi (Orontes), na fronteira com a Síria.",
+      "it": "All'estremità orientale del Mediterraneo, nella valle dell'Asi (Oronte), al confine con la Siria.",
+      "fr": "À l’extrémité est de la Méditerranée, dans la vallée de l’Asi (Oronte), à la frontière syrienne."
      },
      "population": 1577531,
      "popYear": 2025,
@@ -806,7 +1111,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Hatay 2017'de UNESCO Gastronomi Şehri seçildi; sıcak, peynirli künefesi buranın simgesi.",
-      "en": "Hatay was named a UNESCO City of Gastronomy in 2017; its warm, cheesy künefe is the local symbol."
+      "en": "Hatay was named a UNESCO City of Gastronomy in 2017; its warm, cheesy künefe is the local symbol.",
+      "de": "Hatay wurde 2017 zur UNESCO-Stadt der Gastronomie ernannt; das warme Käsedessert Künefe ist sein Wahrzeichen.",
+      "es": "Hatay fue nombrada Ciudad Creativa de la Gastronomía por la UNESCO en 2017; su künefe caliente y con queso es el símbolo local.",
+      "pt": "Hatay foi nomeada Cidade da Gastronomia da UNESCO em 2017; seu künefe quente e com queijo é o símbolo local.",
+      "it": "Nel 2017 Hatay è stata nominata Città UNESCO della Gastronomia; il suo künefe caldo e filante è il simbolo locale.",
+      "fr": "Hatay a été nommée Ville créative de la gastronomie par l’UNESCO en 2017 ; son künefe chaud et fondant au fromage est l’emblème local."
      },
      "photo": {
       "url": "photos/tr-31.jpg",
@@ -824,7 +1134,12 @@
      "lon": 30.55,
      "region": {
       "tr": "Akdeniz Bölgesi'nin iç kesiminde, Göller Yöresi'nde, Eğirdir Gölü'ne yakın.",
-      "en": "Inland in the Mediterranean region, in the Lake District near Lake Eğirdir."
+      "en": "Inland in the Mediterranean region, in the Lake District near Lake Eğirdir.",
+      "de": "Im Landesinneren der Mittelmeerregion, im Seengebiet nahe dem Eğirdir-See.",
+      "es": "En el interior de la región mediterránea, en la Región de los Lagos, cerca del lago Eğirdir.",
+      "pt": "No interior da região do Mediterrâneo, na Região dos Lagos, perto do lago Eğirdir.",
+      "it": "Nell'entroterra mediterraneo, nella Regione dei Laghi, vicino al lago Eğirdir.",
+      "fr": "À l’intérieur de la région méditerranéenne, dans la région des Lacs, près du lac d’Eğirdir."
      },
      "population": 445303,
      "popYear": 2025,
@@ -832,7 +1147,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Gül yağı üretiminin dünyadaki önde gelen merkezlerinden; mayıs-haziranda gül tarlaları pembeye bürünür.",
-      "en": "One of the world's leading centres of rose-oil production; in May and June the rose fields turn pink."
+      "en": "One of the world's leading centres of rose-oil production; in May and June the rose fields turn pink.",
+      "de": "Eines der weltweit führenden Zentren für Rosenöl; im Mai und Juni färben sich die Rosenfelder rosa.",
+      "es": "Es uno de los principales centros del mundo en producción de aceite de rosa; en mayo y junio los campos de rosas se tiñen de rosa.",
+      "pt": "Um dos principais centros do mundo na produção de óleo de rosa; em maio e junho, os campos de rosas ficam cor-de-rosa.",
+      "it": "Uno dei maggiori centri al mondo per la produzione di olio di rosa; a maggio e giugno i campi di rose diventano rosa.",
+      "fr": "L’un des premiers centres mondiaux de production d’huile de rose ; en mai et juin, les champs de roses se teintent de rose."
      },
      "photo": {
       "url": "photos/tr-32.jpg",
@@ -850,7 +1170,12 @@
      "lon": 34.63,
      "region": {
       "tr": "Akdeniz kıyısında, Toros Dağları'nın denize indiği yerde.",
-      "en": "On the Mediterranean coast, where the Taurus Mountains come down to the sea."
+      "en": "On the Mediterranean coast, where the Taurus Mountains come down to the sea.",
+      "de": "An der Mittelmeerküste, wo das Taurusgebirge zum Meer hinabreicht.",
+      "es": "En la costa mediterránea, donde los montes Tauro bajan hasta el mar.",
+      "pt": "Na costa do Mediterrâneo, onde os montes Taurus descem até o mar.",
+      "it": "Sulla costa mediterranea, dove i monti del Tauro scendono fino al mare.",
+      "fr": "Sur la côte méditerranéenne, là où les monts Taurus descendent vers la mer."
      },
      "population": 1956428,
      "popYear": 2025,
@@ -858,7 +1183,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kızkalesi, kıyının hemen açığındaki küçük bir adaya kurulmuş bir deniz kalesi; tantuni de Mersin'in lezzeti.",
-      "en": "Kızkalesi is a sea castle built on a small island just off the shore, and tantuni wraps are a Mersin speciality."
+      "en": "Kızkalesi is a sea castle built on a small island just off the shore, and tantuni wraps are a Mersin speciality.",
+      "de": "Kızkalesi ist eine Seeburg auf einer kleinen Insel direkt vor der Küste, und Tantuni-Wraps sind eine Spezialität aus Mersin.",
+      "es": "Kızkalesi es un castillo marino construido en un islote junto a la orilla, y los rollos de tantuni son una especialidad de Mersin.",
+      "pt": "Kızkalesi é um castelo construído numa pequena ilha logo em frente à costa, e o tantuni enrolado é uma especialidade de Mersin.",
+      "it": "Kızkalesi è un castello marino costruito su un isolotto a pochi passi dalla riva, e il tantuni arrotolato è una specialità di Mersin.",
+      "fr": "Kızkalesi est un château marin bâti sur un îlot tout près du rivage, et les wraps tantuni sont une spécialité de Mersin."
      },
      "photo": {
       "url": "photos/tr-33-v2.jpg",
@@ -876,7 +1206,12 @@
      "lon": 28.98,
      "region": {
       "tr": "Marmara'da, İstanbul Boğazı'nın iki yakasında, Avrupa ile Asya'yı birleştirir.",
-      "en": "In the Marmara region, on both shores of the Bosphorus, joining Europe and Asia."
+      "en": "In the Marmara region, on both shores of the Bosphorus, joining Europe and Asia.",
+      "de": "In der Marmararegion, an beiden Ufern des Bosporus, der Europa und Asien verbindet.",
+      "es": "En la región de Mármara, a ambas orillas del Bósforo, uniendo Europa y Asia.",
+      "pt": "Na região de Mármara, nas duas margens do Bósforo, unindo a Europa e a Ásia.",
+      "it": "Nella regione di Marmara, sulle due sponde del Bosforo, tra Europa e Asia.",
+      "fr": "Dans la région de Marmara, sur les deux rives du Bosphore, entre l’Europe et l’Asie."
      },
      "population": 15754053,
      "popYear": 2025,
@@ -884,13 +1219,22 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Boğaz'ın iki yakasına kurulu İstanbul'da sabah Avrupa'da, öğlen Asya'da olabilirsiniz.",
-      "en": "Built on both shores of the Bosphorus, Istanbul lets you spend the morning in Europe and the afternoon in Asia."
+      "en": "Built on both shores of the Bosphorus, Istanbul lets you spend the morning in Europe and the afternoon in Asia.",
+      "de": "Istanbul liegt an beiden Ufern des Bosporus: Den Morgen verbringst du in Europa, den Nachmittag in Asien.",
+      "es": "Construida a ambas orillas del Bósforo, Estambul te permite pasar la mañana en Europa y la tarde en Asia.",
+      "pt": "Construída nas duas margens do Bósforo, Istambul permite passar a manhã na Europa e a tarde na Ásia.",
+      "it": "Costruita sulle due sponde del Bosforo, Istanbul ti permette di passare la mattina in Europa e il pomeriggio in Asia.",
+      "fr": "Bâtie sur les deux rives du Bosphore, Istanbul permet de passer la matinée en Europe et l’après-midi en Asie."
      },
      "photo": {
       "url": "photos/tr-34.jpg",
       "credit": "Senanur Ceylan / Pexels",
       "source": "https://www.pexels.com/photo/8106840/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "Estambul",
+      "pt": "Istambul"
      }
     },
     {
@@ -902,7 +1246,12 @@
      "lon": 27.13,
      "region": {
       "tr": "Ege kıyısında, uzun ve korunaklı bir körfezin sonunda.",
-      "en": "On the Aegean coast, at the head of a long, sheltered gulf."
+      "en": "On the Aegean coast, at the head of a long, sheltered gulf.",
+      "de": "An der Ägäisküste, am Ende eines langen, geschützten Golfs.",
+      "es": "En la costa del Egeo, al fondo de un golfo largo y resguardado.",
+      "pt": "Na costa do Egeu, no fundo de um golfo longo e protegido.",
+      "it": "Sulla costa egea, in fondo a un lungo golfo riparato.",
+      "fr": "Sur la côte égéenne, au fond d’un long golfe abrité."
      },
      "population": 4504185,
      "popYear": 2025,
@@ -910,7 +1259,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Efes'teki Celsus Kütüphanesi antik dünyanın en büyük kütüphanelerindendi; İzmir'in boyozu da kahvaltıların yıldızı.",
-      "en": "The Library of Celsus at Ephesus was one of the ancient world's largest libraries, and Izmir's boyoz pastry is a breakfast favourite."
+      "en": "The Library of Celsus at Ephesus was one of the ancient world's largest libraries, and Izmir's boyoz pastry is a breakfast favourite.",
+      "de": "Die Celsus-Bibliothek in Ephesos war eine der größten Bibliotheken der Antike, und Izmirs Boyoz-Gebäck ist zum Frühstück beliebt.",
+      "es": "La Biblioteca de Celso, en Éfeso, fue una de las mayores bibliotecas del mundo antiguo, y el boyoz de Izmir es un bollo favorito para el desayuno.",
+      "pt": "A Biblioteca de Celso, em Éfeso, foi uma das maiores bibliotecas do mundo antigo, e o boyoz, um folhado de Izmir, é um favorito do café da manhã.",
+      "it": "La Biblioteca di Celso a Efeso era una delle più grandi biblioteche del mondo antico, e il boyoz di Izmir è un classico della colazione.",
+      "fr": "La bibliothèque de Celsus, à Éphèse, était l’une des plus grandes bibliothèques du monde antique, et la viennoiserie boyoz d’Izmir est un favori du petit-déjeuner."
      },
      "photo": {
       "url": "photos/tr-35.jpg",
@@ -928,7 +1282,12 @@
      "lon": 43.09,
      "region": {
       "tr": "Kuzeydoğu Anadolu'da, Ermenistan sınırına yakın, yüksek bir yaylada.",
-      "en": "In north-eastern Anatolia, on a high plateau near the Armenian border."
+      "en": "In north-eastern Anatolia, on a high plateau near the Armenian border.",
+      "de": "Im Nordosten Anatoliens, auf einer Hochebene nahe der armenischen Grenze.",
+      "es": "En el nordeste de Anatolia, en una alta meseta cerca de la frontera con Armenia.",
+      "pt": "No nordeste da Anatólia, num alto planalto perto da fronteira com a Armênia.",
+      "it": "Nell'Anatolia nord-orientale, su un altopiano vicino al confine con l'Armenia.",
+      "fr": "Dans le nord-est de l’Anatolie, sur un haut plateau près de la frontière arménienne."
      },
      "population": 268991,
      "popYear": 2025,
@@ -936,7 +1295,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kars gravyeri ve kaşarı ünlü; yakındaki Ani Ören Yeri UNESCO Dünya Mirası listesinde.",
-      "en": "Kars is known for its gruyère and kaşar cheeses, and the nearby ruins of Ani are UNESCO World Heritage."
+      "en": "Kars is known for its gruyère and kaşar cheeses, and the nearby ruins of Ani are UNESCO World Heritage.",
+      "de": "Kars ist bekannt für Gruyère- und Kaşar-Käse, und die nahen Ruinen von Ani sind UNESCO-Welterbe.",
+      "es": "Kars es conocida por sus quesos gruyer y kaşar, y las cercanas ruinas de Ani son Patrimonio Mundial de la UNESCO.",
+      "pt": "Kars é conhecida por seus queijos gruyère e kaşar, e as ruínas próximas de Ani são Patrimônio Mundial da UNESCO.",
+      "it": "Kars è nota per i suoi formaggi gruviera e kaşar, e le vicine rovine di Ani sono Patrimonio dell'Umanità UNESCO.",
+      "fr": "Kars est connue pour son gruyère et son fromage kaşar, et les ruines voisines d’Ani sont inscrites au patrimoine mondial de l’UNESCO."
      },
      "photo": {
       "url": "photos/tr-36-v2.jpg",
@@ -954,7 +1318,12 @@
      "lon": 33.78,
      "region": {
       "tr": "Batı Karadeniz'de, Küre Dağları ile Ilgaz Dağları arasında.",
-      "en": "In the western Black Sea region, between the Küre and Ilgaz mountains."
+      "en": "In the western Black Sea region, between the Küre and Ilgaz mountains.",
+      "de": "In der westlichen Schwarzmeerregion, zwischen dem Küre- und dem Ilgaz-Gebirge.",
+      "es": "En la región occidental del mar Negro, entre los montes Küre e Ilgaz.",
+      "pt": "Na região oeste do mar Negro, entre os montes Küre e Ilgaz.",
+      "it": "Nel Mar Nero occidentale, tra i monti Küre e Ilgaz.",
+      "fr": "Dans l’ouest de la région de la mer Noire, entre les monts Küre et Ilgaz."
      },
      "population": 379934,
      "popYear": 2025,
@@ -962,7 +1331,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Taşköprü sarımsağı coğrafi işaretli; Küre Dağları Milli Parkı'nın kanyonları doğa yürüyüşçülerinin gözdesi.",
-      "en": "Taşköprü garlic has protected geographical status, and the canyons of Küre Mountains National Park are loved by hikers."
+      "en": "Taşköprü garlic has protected geographical status, and the canyons of Küre Mountains National Park are loved by hikers.",
+      "de": "Der Knoblauch aus Taşköprü hat eine geschützte geografische Angabe, und die Schluchten des Küre-Nationalparks sind bei Wanderern beliebt.",
+      "es": "El ajo de Taşköprü tiene indicación geográfica protegida, y los cañones del Parque Nacional de los Montes Küre encantan a los senderistas.",
+      "pt": "O alho de Taşköprü tem indicação geográfica protegida, e os cânions do Parque Nacional dos Montes Küre são adorados por quem faz trilhas.",
+      "it": "L'aglio di Taşköprü ha un'indicazione geografica protetta, e i canyon del Parco Nazionale dei Monti Küre sono amati dagli escursionisti.",
+      "fr": "L’ail de Taşköprü bénéficie d’une indication géographique protégée, et les canyons du parc national des monts Küre sont adorés des randonneurs."
      },
      "photo": {
       "url": "photos/tr-37.jpg",
@@ -980,7 +1354,12 @@
      "lon": 35.49,
      "region": {
       "tr": "İç Anadolu'da, sönmüş bir yanardağ olan Erciyes Dağı'nın eteğinde.",
-      "en": "In Central Anatolia, at the foot of Mount Erciyes, an extinct volcano."
+      "en": "In Central Anatolia, at the foot of Mount Erciyes, an extinct volcano.",
+      "de": "In Zentralanatolien, am Fuß des Erciyes, eines erloschenen Vulkans.",
+      "es": "En Anatolia Central, al pie del monte Erciyes, un volcán extinto.",
+      "pt": "Na Anatólia Central, ao pé do monte Erciyes, um vulcão extinto.",
+      "it": "Nell'Anatolia centrale, ai piedi del monte Erciyes, un vulcano spento.",
+      "fr": "En Anatolie centrale, au pied du mont Erciyes, un volcan éteint."
      },
      "population": 1458991,
      "popYear": 2025,
@@ -988,7 +1367,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Pastırması ve minicik mantısıyla ünlü; şehrin üstündeki Erciyes Dağı'nda kayak yapılır.",
-      "en": "Famous for pastırma and tiny mantı dumplings; people ski on Mount Erciyes above the city."
+      "en": "Famous for pastırma and tiny mantı dumplings; people ski on Mount Erciyes above the city.",
+      "de": "Berühmt für Pastırma und winzige Mantı-Teigtaschen; auf dem Erciyes oberhalb der Stadt fährt man Ski.",
+      "es": "Famosa por la pastırma y los diminutos mantı (raviolis); la gente esquía en el monte Erciyes, por encima de la ciudad.",
+      "pt": "Famosa pelo pastırma e pelos minúsculos bolinhos mantı; acima da cidade, as pessoas esquiam no monte Erciyes.",
+      "it": "Famosa per la pastırma e per i minuscoli ravioli mantı; sopra la città si scia sul monte Erciyes.",
+      "fr": "Célèbre pour sa pastırma et ses minuscules raviolis mantı ; on skie sur le mont Erciyes, au-dessus de la ville."
      },
      "photo": {
       "url": "photos/tr-38.jpg",
@@ -1006,7 +1390,12 @@
      "lon": 27.22,
      "region": {
       "tr": "Trakya'nın kuzeyinde, Bulgaristan sınırında ve Karadeniz kıyısında.",
-      "en": "In northern Thrace, on the Bulgarian border and the Black Sea coast."
+      "en": "In northern Thrace, on the Bulgarian border and the Black Sea coast.",
+      "de": "Im Norden Thrakiens, an der bulgarischen Grenze und der Schwarzmeerküste.",
+      "es": "En el norte de Tracia, en la frontera con Bulgaria y en la costa del mar Negro.",
+      "pt": "No norte da Trácia, na fronteira com a Bulgária e na costa do mar Negro.",
+      "it": "Nella Tracia settentrionale, al confine con la Bulgaria e sulla costa del Mar Nero.",
+      "fr": "Dans le nord de la Thrace, à la frontière bulgare et sur la côte de la mer Noire."
      },
      "population": 379595,
      "popYear": 2025,
@@ -1014,7 +1403,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "İğneada'daki longoz ormanları, zemini suyla kaplı ve Türkiye'de çok nadir görülen ormanlardır.",
-      "en": "The longoz forests at İğneada grow on waterlogged ground and are very rare in Türkiye."
+      "en": "The longoz forests at İğneada grow on waterlogged ground and are very rare in Türkiye.",
+      "de": "Die Longoz-Wälder bei İğneada wachsen auf wassergetränktem Boden und sind in der Türkei sehr selten.",
+      "es": "Los bosques de longoz de İğneada crecen en terrenos encharcados y son muy raros en Turquía.",
+      "pt": "As florestas de longoz em İğneada crescem em solo alagado e são muito raras na Turquia.",
+      "it": "Le foreste longoz di İğneada crescono su terreni allagati e sono molto rare in Turchia.",
+      "fr": "Les forêts de longoz d’İğneada poussent sur un sol gorgé d’eau et sont très rares en Turquie."
      },
      "photo": {
       "url": "photos/tr-39-v2.jpg",
@@ -1032,7 +1426,12 @@
      "lon": 34.16,
      "region": {
       "tr": "İç Anadolu'nun ortasında, Kızılırmak'a yakın bir ovada.",
-      "en": "In the middle of Central Anatolia, on a plain near the Kızılırmak River."
+      "en": "In the middle of Central Anatolia, on a plain near the Kızılırmak River.",
+      "de": "Mitten in Zentralanatolien, in einer Ebene nahe dem Kızılırmak.",
+      "es": "En el centro de Anatolia Central, en una llanura cerca del río Kızılırmak.",
+      "pt": "No meio da Anatólia Central, numa planície perto do rio Kızılırmak.",
+      "it": "Nel mezzo dell'Anatolia centrale, su una pianura vicino al fiume Kızılırmak.",
+      "fr": "Au milieu de l’Anatolie centrale, sur une plaine près du Kızılırmak."
      },
      "population": 242777,
      "popYear": 2025,
@@ -1040,7 +1439,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "1272'de yapılan Cacabey Medresesi, gökyüzü gözlemleri için de kullanılan bir bilim yuvasıydı.",
-      "en": "The Cacabey Madrasa, built in 1272, was a centre of learning that was also used to observe the sky."
+      "en": "The Cacabey Madrasa, built in 1272, was a centre of learning that was also used to observe the sky.",
+      "de": "Die 1272 erbaute Cacabey-Medrese war ein Zentrum der Gelehrsamkeit, in dem man auch den Himmel beobachtete.",
+      "es": "La madrasa de Cacabey, construida en 1272, fue un centro de saber que también se usaba para observar el cielo.",
+      "pt": "A Madraça de Cacabey, construída em 1272, foi um centro de estudos que também servia para observar o céu.",
+      "it": "La Madrasa di Cacabey, costruita nel 1272, era un centro di studi usato anche per osservare il cielo.",
+      "fr": "La médersa Cacabey, construite en 1272, était un centre de savoir qui servait aussi à observer le ciel."
      },
      "photo": {
       "url": "photos/tr-40-v2.jpg",
@@ -1058,7 +1462,12 @@
      "lon": 29.94,
      "region": {
       "tr": "Marmara'nın doğusunda, İzmit Körfezi'nin çevresinde.",
-      "en": "In the east of the Marmara region, around the Gulf of İzmit."
+      "en": "In the east of the Marmara region, around the Gulf of İzmit.",
+      "de": "Im Osten der Marmararegion, rund um den Golf von İzmit.",
+      "es": "En el este de la región de Mármara, alrededor del golfo de İzmit.",
+      "pt": "No leste da região de Mármara, ao redor do golfo de İzmit.",
+      "it": "Nell'est della regione di Marmara, intorno al golfo di İzmit.",
+      "fr": "Dans l’est de la région de Marmara, autour du golfe d’İzmit."
      },
      "population": 2161171,
      "popYear": 2025,
@@ -1066,7 +1475,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "İplik gibi ince tellerden oluşan pişmaniye tatlısı Kocaeli'nin simgesidir.",
-      "en": "Pişmaniye, a sweet made of thread-thin strands like cotton candy, is Kocaeli's signature treat."
+      "en": "Pişmaniye, a sweet made of thread-thin strands like cotton candy, is Kocaeli's signature treat.",
+      "de": "Pişmaniye, eine Süßigkeit aus fadendünnen Strängen wie Zuckerwatte, ist Kocaelis typische Leckerei.",
+      "es": "La pişmaniye, un dulce de hebras finísimas como el algodón de azúcar, es la golosina emblemática de Kocaeli.",
+      "pt": "A pişmaniye, um doce de fios finíssimos como algodão-doce, é a guloseima típica de Kocaeli.",
+      "it": "La pişmaniye, un dolce di fili sottilissimi simile allo zucchero filato, è la specialità di Kocaeli.",
+      "fr": "La pişmaniye, une douceur faite de fils très fins comme de la barbe à papa, est la gourmandise emblématique de Kocaeli."
      },
      "photo": {
       "url": "photos/tr-41.jpg",
@@ -1084,7 +1498,12 @@
      "lon": 32.49,
      "region": {
       "tr": "İç Anadolu'nun güneyinde, geniş Konya Ovası'nda.",
-      "en": "In the south of Central Anatolia, on the wide Konya Plain."
+      "en": "In the south of Central Anatolia, on the wide Konya Plain.",
+      "de": "Im Süden Zentralanatoliens, in der weiten Konya-Ebene.",
+      "es": "En el sur de Anatolia Central, en la amplia llanura de Konya.",
+      "pt": "No sul da Anatólia Central, na vasta planície de Konya.",
+      "it": "Nel sud dell'Anatolia centrale, sull'ampia pianura di Konya.",
+      "fr": "Dans le sud de l’Anatolie centrale, sur la vaste plaine de Konya."
      },
      "population": 2343409,
      "popYear": 2025,
@@ -1092,7 +1511,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'nin yüzölçümü en büyük ili; upuzun etli ekmeği de Konya'ya özgü.",
-      "en": "Türkiye's largest province by area, and home of etli ekmek, an extra-long flatbread topped with minced meat."
+      "en": "Türkiye's largest province by area, and home of etli ekmek, an extra-long flatbread topped with minced meat.",
+      "de": "Die flächenmäßig größte Provinz der Türkei und Heimat von Etli Ekmek, einem extralangen Fladenbrot mit Hackfleisch.",
+      "es": "Es la provincia más extensa de Turquía y la cuna del etli ekmek, un pan plano extralargo cubierto de carne picada.",
+      "pt": "A maior província da Turquia em área e terra do etli ekmek, um pão achatado extralongo coberto de carne moída.",
+      "it": "La provincia più estesa della Turchia, e patria dell'etli ekmek, una focaccia lunghissima con carne macinata.",
+      "fr": "La plus grande province de Turquie par sa superficie, et le berceau de l’etli ekmek, un pain plat extra-long garni de viande hachée."
      },
      "photo": {
       "url": "photos/tr-42.jpg",
@@ -1110,7 +1534,12 @@
      "lon": 29.99,
      "region": {
       "tr": "İç Ege'de, Porsuk Çayı'nın yukarı vadisinde.",
-      "en": "In the inner Aegean region, in the upper valley of the Porsuk River."
+      "en": "In the inner Aegean region, in the upper valley of the Porsuk River.",
+      "de": "In der inneren Ägäisregion, im oberen Tal des Porsuk.",
+      "es": "En el interior de la región del Egeo, en el alto valle del río Porsuk.",
+      "pt": "No interior da região do Egeu, no alto vale do rio Porsuk.",
+      "it": "Nell'entroterra dell'Egeo, nell'alta valle del fiume Porsuk.",
+      "fr": "À l’intérieur de la région égéenne, dans la haute vallée du Porsuk."
      },
      "population": 570478,
      "popYear": 2025,
@@ -1118,7 +1547,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kütahya yüzyıllardır süren çini ve seramik ustalığıyla ünlü; kentte bir Çini Müzesi var.",
-      "en": "Kütahya is renowned for centuries of tile and ceramic craftsmanship and even has a Tile Museum."
+      "en": "Kütahya is renowned for centuries of tile and ceramic craftsmanship and even has a Tile Museum.",
+      "de": "Kütahya ist seit Jahrhunderten berühmt für Fliesen- und Keramikkunst und hat sogar ein Fliesenmuseum.",
+      "es": "Kütahya es famosa por siglos de artesanía de azulejos y cerámica, e incluso tiene un Museo del Azulejo.",
+      "pt": "Kütahya é famosa por séculos de arte em azulejos e cerâmica e tem até um Museu do Azulejo.",
+      "it": "Kütahya è rinomata per secoli di arte delle piastrelle e della ceramica, e ha persino un Museo delle Piastrelle.",
+      "fr": "Kütahya est réputée pour des siècles de savoir-faire dans les carreaux et la céramique, et possède même un musée du Carreau."
      },
      "photo": {
       "url": "photos/tr-43-v2.jpg",
@@ -1136,7 +1570,12 @@
      "lon": 38.32,
      "region": {
       "tr": "Doğu Anadolu'nun batısında, Fırat Nehri'ne yakın verimli bir ovada.",
-      "en": "In the west of eastern Anatolia, on a fertile plain near the Euphrates."
+      "en": "In the west of eastern Anatolia, on a fertile plain near the Euphrates.",
+      "de": "Im Westen Ostanatoliens, in einer fruchtbaren Ebene nahe dem Euphrat.",
+      "es": "En el oeste del este de Anatolia, en una fértil llanura cerca del Éufrates.",
+      "pt": "No oeste do leste da Anatólia, numa planície fértil perto do Eufrates.",
+      "it": "Nell'ovest dell'Anatolia orientale, su una fertile pianura vicino all'Eufrate.",
+      "fr": "Dans l’ouest de l’Anatolie orientale, sur une plaine fertile près de l’Euphrate."
      },
      "population": 755854,
      "popYear": 2025,
@@ -1144,7 +1583,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Dünyada satılan kuru kayısının büyük bölümü Malatya'da yetişir.",
-      "en": "A large share of the world's dried apricots is grown in Malatya."
+      "en": "A large share of the world's dried apricots is grown in Malatya.",
+      "de": "Ein großer Teil der getrockneten Aprikosen der Welt wächst in Malatya.",
+      "es": "Una gran parte de los albaricoques secos del mundo se cultiva en Malatya.",
+      "pt": "Uma grande parte dos damascos secos do mundo é cultivada em Malatya.",
+      "it": "Una grande parte delle albicocche secche del mondo viene coltivata a Malatya.",
+      "fr": "Une grande partie des abricots secs du monde est cultivée à Malatya."
      },
      "photo": {
       "url": "photos/tr-44-v2.jpg",
@@ -1162,7 +1606,12 @@
      "lon": 27.43,
      "region": {
       "tr": "Ege'nin iç kesiminde, Gediz Ovası'nda, Spil Dağı'nın eteğinde.",
-      "en": "Inland in the Aegean region, on the Gediz plain at the foot of Mount Spil."
+      "en": "Inland in the Aegean region, on the Gediz plain at the foot of Mount Spil.",
+      "de": "Im Landesinneren der Ägäisregion, in der Gediz-Ebene am Fuß des Spil-Bergs.",
+      "es": "En el interior de la región del Egeo, en la llanura del Gediz, al pie del monte Spil.",
+      "pt": "No interior da região do Egeu, na planície do Gediz, ao pé do monte Spil.",
+      "it": "Nell'entroterra dell'Egeo, sulla pianura del Gediz ai piedi del monte Spil.",
+      "fr": "À l’intérieur de la région égéenne, sur la plaine du Gediz, au pied du mont Spil."
      },
      "population": 1477756,
      "popYear": 2025,
@@ -1170,7 +1619,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Onlarca baharatla yapılan mesir macunu her bahar meydana saçılır; bu gelenek UNESCO listesinde.",
-      "en": "Every spring, mesir paste made with dozens of spices is tossed to the crowds; the custom is on UNESCO's heritage list."
+      "en": "Every spring, mesir paste made with dozens of spices is tossed to the crowds; the custom is on UNESCO's heritage list.",
+      "de": "Jeden Frühling wird Mesir-Paste aus Dutzenden Gewürzen in die Menge geworfen; der Brauch steht auf der UNESCO-Erbeliste.",
+      "es": "Cada primavera se lanza a la multitud pasta mesir, hecha con decenas de especias; la costumbre figura en la lista de patrimonio de la UNESCO.",
+      "pt": "Toda primavera, a pasta mesir, feita com dezenas de especiarias, é jogada para a multidão; o costume está na lista de patrimônio da UNESCO.",
+      "it": "Ogni primavera la pasta mesir, fatta con decine di spezie, viene lanciata alla folla; l'usanza è nella lista del patrimonio UNESCO.",
+      "fr": "Chaque printemps, une pâte appelée mesir, faite de dizaines d’épices, est lancée à la foule ; la coutume figure sur la liste du patrimoine de l’UNESCO."
      },
      "photo": {
       "url": "photos/tr-45.jpg",
@@ -1188,7 +1642,12 @@
      "lon": 36.93,
      "region": {
       "tr": "Akdeniz ile Güneydoğu Anadolu arasında, Ahır Dağı'nın eteğinde.",
-      "en": "Between the Mediterranean and south-eastern Anatolia, at the foot of Mount Ahır."
+      "en": "Between the Mediterranean and south-eastern Anatolia, at the foot of Mount Ahır.",
+      "de": "Zwischen Mittelmeerregion und Südostanatolien, am Fuß des Ahır-Bergs.",
+      "es": "Entre el Mediterráneo y el sudeste de Anatolia, al pie del monte Ahır.",
+      "pt": "Entre o Mediterrâneo e o sudeste da Anatólia, ao pé do monte Ahır.",
+      "it": "Tra il Mediterraneo e l'Anatolia sud-orientale, ai piedi del monte Ahır.",
+      "fr": "Entre la Méditerranée et le sud-est de l’Anatolie, au pied du mont Ahır."
      },
      "population": 1146278,
      "popYear": 2025,
@@ -1196,7 +1655,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Keçi sütü ve salepten yapılan dövme dondurma o kadar sıkıdır ki bıçak ve çatalla yenebilir.",
-      "en": "Its beaten ice cream, made with goat's milk and salep, is so firm you can eat it with a knife and fork."
+      "en": "Its beaten ice cream, made with goat's milk and salep, is so firm you can eat it with a knife and fork.",
+      "de": "Das geschlagene Eis aus Ziegenmilch und Salep ist so fest, dass man es mit Messer und Gabel essen kann.",
+      "es": "Su helado batido, hecho con leche de cabra y salep, es tan firme que se come con cuchillo y tenedor.",
+      "pt": "Seu sorvete batido, feito com leite de cabra e salep, é tão firme que dá para comer com garfo e faca.",
+      "it": "Il suo gelato battuto, fatto con latte di capra e salep, è così compatto che si mangia con coltello e forchetta.",
+      "fr": "Sa glace battue, faite de lait de chèvre et de salep, est si ferme qu’on la mange au couteau et à la fourchette."
      },
      "photo": {
       "url": "photos/tr-46-v2.jpg",
@@ -1214,7 +1678,12 @@
      "lon": 40.74,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Mezopotamya ovasına bakan bir tepenin yamacında.",
-      "en": "In south-eastern Anatolia, on a hillside overlooking the plains of Mesopotamia."
+      "en": "In south-eastern Anatolia, on a hillside overlooking the plains of Mesopotamia.",
+      "de": "In Südostanatolien, an einem Hang mit Blick über die Ebenen Mesopotamiens.",
+      "es": "En el sudeste de Anatolia, en una ladera que domina las llanuras de Mesopotamia.",
+      "pt": "No sudeste da Anatólia, numa encosta com vista para as planícies da Mesopotâmia.",
+      "it": "Nell'Anatolia sud-orientale, su un pendio affacciato sulle pianure della Mesopotamia.",
+      "fr": "Dans le sud-est de l’Anatolie, à flanc de colline, face aux plaines de Mésopotamie."
      },
      "population": 903576,
      "popYear": 2025,
@@ -1222,7 +1691,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Sarı taştan evler yamaca basamak basamak dizilir; Midyat'ta gümüş telkari sanatı yaşatılır.",
-      "en": "Honey-coloured stone houses climb the hillside in steps, and in Midyat silver filigree is still made by hand."
+      "en": "Honey-coloured stone houses climb the hillside in steps, and in Midyat silver filigree is still made by hand.",
+      "de": "Honigfarbene Steinhäuser steigen stufenweise den Hang hinauf, und in Midyat wird Silberfiligran noch von Hand gefertigt.",
+      "es": "Casas de piedra color miel suben por la ladera en escalones, y en Midyat la filigrana de plata se sigue haciendo a mano.",
+      "pt": "Casas de pedra cor de mel sobem a encosta em degraus, e em Midyat a filigrana de prata ainda é feita à mão.",
+      "it": "Case di pietra color miele salgono a gradini sul pendio, e a Midyat la filigrana d'argento si lavora ancora a mano.",
+      "fr": "Des maisons en pierre couleur miel grimpent la colline en gradins, et à Midyat, le filigrane d’argent est encore fait à la main."
      },
      "photo": {
       "url": "photos/tr-47.jpg",
@@ -1240,7 +1714,12 @@
      "lon": 28.36,
      "region": {
       "tr": "Türkiye'nin güneybatı ucunda, Ege ile Akdeniz'in buluştuğu kıyıda.",
-      "en": "At Türkiye's south-western corner, where the Aegean meets the Mediterranean."
+      "en": "At Türkiye's south-western corner, where the Aegean meets the Mediterranean.",
+      "de": "In der Südwestecke der Türkei, wo die Ägäis auf das Mittelmeer trifft.",
+      "es": "En el extremo sudoeste de Turquía, donde el Egeo se une con el Mediterráneo.",
+      "pt": "No canto sudoeste da Turquia, onde o Egeu encontra o Mediterrâneo.",
+      "it": "All'angolo sud-occidentale della Turchia, dove l'Egeo incontra il Mediterraneo.",
+      "fr": "À l’angle sud-ouest de la Turquie, là où l’Égée rencontre la Méditerranée."
      },
      "population": 1099547,
      "popYear": 2025,
@@ -1248,7 +1727,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Dalyan'daki İztuzu Plajı, Caretta caretta deniz kaplumbağalarının yumurtlamaya geldiği korunan bir sahil.",
-      "en": "İztuzu Beach at Dalyan is a protected shore where loggerhead sea turtles come to lay their eggs."
+      "en": "İztuzu Beach at Dalyan is a protected shore where loggerhead sea turtles come to lay their eggs.",
+      "de": "Der İztuzu-Strand bei Dalyan ist ein geschütztes Ufer, an dem Unechte Karettschildkröten ihre Eier ablegen.",
+      "es": "La playa de İztuzu, en Dalyan, es una costa protegida adonde las tortugas bobas llegan a poner sus huevos.",
+      "pt": "A praia de İztuzu, em Dalyan, é uma costa protegida onde as tartarugas-cabeçudas vêm pôr seus ovos.",
+      "it": "La spiaggia di İztuzu a Dalyan è una costa protetta dove le tartarughe Caretta caretta vengono a deporre le uova.",
+      "fr": "La plage d’İztuzu, à Dalyan, est un rivage protégé où les tortues caouannes viennent pondre leurs œufs."
      },
      "photo": {
       "url": "photos/tr-48-v2.jpg",
@@ -1266,7 +1750,12 @@
      "lon": 41.49,
      "region": {
       "tr": "Doğu Anadolu'da, Murat Nehri'nin geçtiği Muş Ovası'nda.",
-      "en": "In eastern Anatolia, on the Muş plain crossed by the Murat River."
+      "en": "In eastern Anatolia, on the Muş plain crossed by the Murat River.",
+      "de": "In Ostanatolien, in der Muş-Ebene, durch die der Murat fließt.",
+      "es": "En el este de Anatolia, en la llanura de Muş, que cruza el río Murat.",
+      "pt": "No leste da Anatólia, na planície de Muş, cortada pelo rio Murat.",
+      "it": "Nell'Anatolia orientale, sulla pianura di Muş attraversata dal fiume Murat.",
+      "fr": "Dans l’est de l’Anatolie, sur la plaine de Muş traversée par le Murat."
      },
      "population": 389127,
      "popYear": 2025,
@@ -1274,7 +1763,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Baharda, dünyada yalnızca bu yörede yetişen kırmızı Muş lalesi ovayı süsler.",
-      "en": "In spring the red Muş tulip, which grows wild only in this area, brightens the plain."
+      "en": "In spring the red Muş tulip, which grows wild only in this area, brightens the plain.",
+      "de": "Im Frühling leuchtet die rote Muş-Tulpe, die nur in dieser Gegend wild wächst, in der Ebene.",
+      "es": "En primavera, el tulipán rojo de Muş, que solo crece silvestre en esta zona, alegra la llanura.",
+      "pt": "Na primavera, a tulipa vermelha de Muş, que só cresce selvagem nesta área, colore a planície.",
+      "it": "In primavera il tulipano rosso di Muş, che cresce spontaneo solo in questa zona, colora la pianura.",
+      "fr": "Au printemps, la tulipe rouge de Muş, qui ne pousse à l’état sauvage que dans cette région, illumine la plaine."
      },
      "photo": {
       "url": "photos/tr-49.jpg",
@@ -1292,7 +1786,12 @@
      "lon": 34.72,
      "region": {
       "tr": "İç Anadolu'da, peri bacalarıyla ünlü Kapadokya'nın kalbinde.",
-      "en": "In Central Anatolia, in the heart of Cappadocia and its fairy chimneys."
+      "en": "In Central Anatolia, in the heart of Cappadocia and its fairy chimneys.",
+      "de": "In Zentralanatolien, im Herzen Kappadokiens mit seinen Feenkaminen.",
+      "es": "En Anatolia Central, en el corazón de Capadocia y sus chimeneas de hadas.",
+      "pt": "Na Anatólia Central, no coração da Capadócia e de suas chaminés de fada.",
+      "it": "Nell'Anatolia centrale, nel cuore della Cappadocia e dei suoi camini delle fate.",
+      "fr": "En Anatolie centrale, au cœur de la Cappadoce et de ses cheminées de fée."
      },
      "population": 320150,
      "popYear": 2025,
@@ -1300,7 +1799,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Derinkuyu yeraltı şehri, toprağın onlarca metre altına inen katlarıyla binlerce kişiyi barındırabiliyordu.",
-      "en": "The underground city of Derinkuyu, with levels reaching dozens of metres down, could shelter thousands of people."
+      "en": "The underground city of Derinkuyu, with levels reaching dozens of metres down, could shelter thousands of people.",
+      "de": "Die unterirdische Stadt Derinkuyu reicht über mehrere Ebenen Dutzende Meter in die Tiefe und konnte Tausenden Menschen Schutz bieten.",
+      "es": "La ciudad subterránea de Derinkuyu, con niveles a decenas de metros de profundidad, podía dar refugio a miles de personas.",
+      "pt": "A cidade subterrânea de Derinkuyu, com níveis que chegam a dezenas de metros de profundidade, podia abrigar milhares de pessoas.",
+      "it": "La città sotterranea di Derinkuyu, con livelli profondi decine di metri, poteva ospitare migliaia di persone.",
+      "fr": "La ville souterraine de Derinkuyu, dont les niveaux descendent à des dizaines de mètres, pouvait abriter des milliers de personnes."
      },
      "photo": {
       "url": "photos/tr-50.jpg",
@@ -1318,7 +1822,12 @@
      "lon": 34.68,
      "region": {
       "tr": "İç Anadolu'nun güneyinde, Aladağlar ile Melendiz Dağları arasında.",
-      "en": "In the south of Central Anatolia, between the Aladağlar and Melendiz mountains."
+      "en": "In the south of Central Anatolia, between the Aladağlar and Melendiz mountains.",
+      "de": "Im Süden Zentralanatoliens, zwischen Aladağlar- und Melendiz-Gebirge.",
+      "es": "En el sur de Anatolia Central, entre los montes Aladağlar y Melendiz.",
+      "pt": "No sul da Anatólia Central, entre os montes Aladağlar e Melendiz.",
+      "it": "Nel sud dell'Anatolia centrale, tra i monti Aladağlar e Melendiz.",
+      "fr": "Dans le sud de l’Anatolie centrale, entre les monts Aladağlar et Melendiz."
      },
      "population": 374492,
      "popYear": 2025,
@@ -1326,7 +1835,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Niğde, Türkiye'nin en çok patates üreten illerinden; Aladağlar ise dağcıların gözdesi.",
-      "en": "Niğde is one of Türkiye's top potato-growing provinces, and the Aladağlar range is a favourite of climbers."
+      "en": "Niğde is one of Türkiye's top potato-growing provinces, and the Aladağlar range is a favourite of climbers.",
+      "de": "Niğde gehört zu den wichtigsten Kartoffelprovinzen der Türkei, und das Aladağlar-Gebirge ist bei Kletterern beliebt.",
+      "es": "Niğde es una de las provincias de Turquía que más papas cultiva, y la cordillera de Aladağlar es una de las favoritas de los escaladores.",
+      "pt": "Niğde é uma das maiores produtoras de batata da Turquia, e a cordilheira de Aladağlar é a preferida dos alpinistas.",
+      "it": "Niğde è una delle principali province turche per le patate, e la catena dell'Aladağlar è amata dagli alpinisti.",
+      "fr": "Niğde est l’une des premières provinces productrices de pommes de terre de Turquie, et le massif des Aladağlar est apprécié des grimpeurs."
      },
      "photo": {
       "url": "photos/tr-51-v2.jpg",
@@ -1344,7 +1858,12 @@
      "lon": 37.88,
      "region": {
       "tr": "Orta Karadeniz kıyısında, yeşil tepelerin denize indiği yerde.",
-      "en": "On the central Black Sea coast, where green hills roll down to the sea."
+      "en": "On the central Black Sea coast, where green hills roll down to the sea.",
+      "de": "An der mittleren Schwarzmeerküste, wo grüne Hügel zum Meer hinabrollen.",
+      "es": "En la costa central del mar Negro, donde verdes colinas descienden hasta el mar.",
+      "pt": "Na costa central do mar Negro, onde colinas verdes descem até o mar.",
+      "it": "Sulla costa del Mar Nero centrale, dove verdi colline scendono verso il mare.",
+      "fr": "Sur la côte centrale de la mer Noire, là où de vertes collines descendent vers la mer."
      },
      "population": 768087,
      "popYear": 2025,
@@ -1352,7 +1871,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'nin en çok fındık üreten ili; Boztepe'ye teleferikle çıkıp şehri kuş bakışı izleyebilirsiniz.",
-      "en": "Türkiye's top hazelnut-producing province; a cable car takes you up Boztepe for a bird's-eye view of the city."
+      "en": "Türkiye's top hazelnut-producing province; a cable car takes you up Boztepe for a bird's-eye view of the city.",
+      "de": "Die Provinz mit der größten Haselnussernte der Türkei; eine Seilbahn bringt dich auf den Boztepe mit Blick über die Stadt.",
+      "es": "Es la provincia de Turquía que más avellanas produce; un teleférico sube a Boztepe para ver la ciudad a vista de pájaro.",
+      "pt": "A maior produtora de avelã da Turquia; um teleférico sobe o Boztepe para uma vista panorâmica da cidade.",
+      "it": "La prima provincia turca per produzione di nocciole; una funivia porta in cima al Boztepe per vedere la città dall'alto.",
+      "fr": "La première province productrice de noisettes de Turquie ; un téléphérique monte au Boztepe pour une vue plongeante sur la ville."
      },
      "photo": {
       "url": "photos/tr-52.jpg",
@@ -1370,7 +1894,12 @@
      "lon": 40.52,
      "region": {
       "tr": "Doğu Karadeniz'de, Kaçkar Dağları ile deniz arasında.",
-      "en": "In the eastern Black Sea region, between the Kaçkar Mountains and the sea."
+      "en": "In the eastern Black Sea region, between the Kaçkar Mountains and the sea.",
+      "de": "In der östlichen Schwarzmeerregion, zwischen dem Kaçkar-Gebirge und dem Meer.",
+      "es": "En la región oriental del mar Negro, entre los montes Kaçkar y el mar.",
+      "pt": "Na região leste do mar Negro, entre os montes Kaçkar e o mar.",
+      "it": "Nel Mar Nero orientale, tra i monti Kaçkar e il mare.",
+      "fr": "Dans l’est de la région de la mer Noire, entre les monts Kaçkar et la mer."
      },
      "population": 346947,
      "popYear": 2025,
@@ -1378,7 +1907,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'de içilen çayın büyük bölümü Rize'nin yamaçlarındaki bahçelerden toplanır.",
-      "en": "Much of the tea drunk in Türkiye is picked in the hillside gardens of Rize."
+      "en": "Much of the tea drunk in Türkiye is picked in the hillside gardens of Rize.",
+      "de": "Ein großer Teil des in der Türkei getrunkenen Tees wird in den Hanggärten von Rize gepflückt.",
+      "es": "Gran parte del té que se bebe en Turquía se recoge en los huertos de las laderas de Rize.",
+      "pt": "Boa parte do chá tomado na Turquia é colhida nas plantações das encostas de Rize.",
+      "it": "Gran parte del tè bevuto in Turchia viene raccolto nelle piantagioni collinari di Rize.",
+      "fr": "Une grande partie du thé bu en Turquie est cueillie dans les jardins à flanc de colline de Rize."
      },
      "photo": {
       "url": "photos/tr-53-v2.jpg",
@@ -1396,7 +1930,12 @@
      "lon": 30.4,
      "region": {
       "tr": "Marmara'nın doğusunda, Sapanca Gölü ile Sakarya Nehri arasında.",
-      "en": "In the east of the Marmara region, between Lake Sapanca and the Sakarya River."
+      "en": "In the east of the Marmara region, between Lake Sapanca and the Sakarya River.",
+      "de": "Im Osten der Marmararegion, zwischen dem Sapanca-See und dem Sakarya.",
+      "es": "En el este de la región de Mármara, entre el lago Sapanca y el río Sakarya.",
+      "pt": "No leste da região de Mármara, entre o lago Sapanca e o rio Sakarya.",
+      "it": "Nell'est della regione di Marmara, tra il lago Sapanca e il fiume Sakarya.",
+      "fr": "Dans l’est de la région de Marmara, entre le lac de Sapanca et le Sakarya."
      },
      "population": 1123693,
      "popYear": 2025,
@@ -1404,7 +1943,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Ekmeğin baharatlı et suyuna batırılarak köfteyle sunulduğu ıslama köfte, Sakarya'nın meşhur lezzeti.",
-      "en": "Islama köfte, meatballs served on bread soaked in spiced meat broth, is Sakarya's famous dish."
+      "en": "Islama köfte, meatballs served on bread soaked in spiced meat broth, is Sakarya's famous dish.",
+      "de": "Islama Köfte, Frikadellen auf Brot, das in gewürzter Fleischbrühe getränkt ist, sind Sakaryas berühmtes Gericht.",
+      "es": "La islama köfte, albóndigas servidas sobre pan empapado en caldo de carne especiado, es el plato famoso de Sakarya.",
+      "pt": "O Islama köfte, almôndegas servidas sobre pão embebido em caldo de carne temperado, é o prato famoso de Sakarya.",
+      "it": "Le islama köfte, polpette servite su pane imbevuto di brodo di carne speziato, sono il piatto famoso di Sakarya.",
+      "fr": "L’islama köfte, des boulettes servies sur du pain trempé dans un bouillon de viande épicé, est le plat phare de Sakarya."
      },
      "photo": {
       "url": "photos/tr-54-v2.jpg",
@@ -1422,7 +1966,12 @@
      "lon": 36.33,
      "region": {
       "tr": "Orta Karadeniz kıyısında, Kızılırmak ile Yeşilırmak deltaları arasında.",
-      "en": "On the central Black Sea coast, between the Kızılırmak and Yeşilırmak deltas."
+      "en": "On the central Black Sea coast, between the Kızılırmak and Yeşilırmak deltas.",
+      "de": "An der mittleren Schwarzmeerküste, zwischen den Deltas von Kızılırmak und Yeşilırmak.",
+      "es": "En la costa central del mar Negro, entre los deltas del Kızılırmak y del Yeşilırmak.",
+      "pt": "Na costa central do mar Negro, entre os deltas do Kızılırmak e do Yeşilırmak.",
+      "it": "Sulla costa del Mar Nero centrale, tra i delta del Kızılırmak e dello Yeşilırmak.",
+      "fr": "Sur la côte centrale de la mer Noire, entre les deltas du Kızılırmak et du Yeşilırmak."
      },
      "population": 1392403,
      "popYear": 2025,
@@ -1430,7 +1979,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kızılırmak Deltası, 300'den fazla kuş türüne ev sahipliği yapan önemli bir sulak alan.",
-      "en": "The Kızılırmak Delta is an important wetland that is home to more than 300 bird species."
+      "en": "The Kızılırmak Delta is an important wetland that is home to more than 300 bird species.",
+      "de": "Das Kızılırmak-Delta ist ein wichtiges Feuchtgebiet und Heimat von mehr als 300 Vogelarten.",
+      "es": "El delta del Kızılırmak es un importante humedal donde viven más de 300 especies de aves.",
+      "pt": "O delta do Kızılırmak é uma importante área úmida que abriga mais de 300 espécies de aves.",
+      "it": "Il delta del Kızılırmak è un'importante zona umida che ospita oltre 300 specie di uccelli.",
+      "fr": "Le delta du Kızılırmak est une zone humide importante qui abrite plus de 300 espèces d’oiseaux."
      },
      "photo": {
       "url": "photos/tr-55-v2.jpg",
@@ -1448,7 +2002,12 @@
      "lon": 41.94,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Botan Çayı ile Dicle Nehri'ne yakın.",
-      "en": "In south-eastern Anatolia, near the Botan and Tigris rivers."
+      "en": "In south-eastern Anatolia, near the Botan and Tigris rivers.",
+      "de": "In Südostanatolien, nahe den Flüssen Botan und Tigris.",
+      "es": "En el sudeste de Anatolia, cerca de los ríos Botan y Tigris.",
+      "pt": "No sudeste da Anatólia, perto dos rios Botan e Tigre.",
+      "it": "Nell'Anatolia sud-orientale, vicino ai fiumi Botan e Tigri.",
+      "fr": "Dans le sud-est de l’Anatolie, près du Botan et du Tigre."
      },
      "population": 332369,
      "popYear": 2025,
@@ -1456,7 +2015,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Büryan kebabı kuyu biçimli fırınlarda saatlerce pişirilir; Siirt fıstığı da iri tanesiyle ünlü.",
-      "en": "Büryan kebab is slow-cooked for hours in pit ovens, and Siirt pistachios are known for their large kernels."
+      "en": "Büryan kebab is slow-cooked for hours in pit ovens, and Siirt pistachios are known for their large kernels.",
+      "de": "Büryan-Kebab gart stundenlang in Erdöfen, und Pistazien aus Siirt sind für ihre großen Kerne bekannt.",
+      "es": "El büryan kebab se cocina a fuego lento durante horas en hornos excavados en el suelo, y los pistachos de Siirt son conocidos por su gran tamaño.",
+      "pt": "O büryan kebab é assado lentamente por horas em fornos de buraco, e os pistaches de Siirt são conhecidos pelas sementes grandes.",
+      "it": "Il büryan kebab cuoce lentamente per ore in forni a pozzo, e i pistacchi di Siirt sono noti per i semi grandi.",
+      "fr": "Le büryan kebab cuit lentement pendant des heures dans des fours creusés dans le sol, et les pistaches de Siirt sont connues pour leurs grosses amandes."
      },
      "photo": {
       "url": "photos/tr-56-v2.jpg",
@@ -1474,7 +2038,12 @@
      "lon": 35.15,
      "region": {
       "tr": "Orta Karadeniz'de, denize uzanan bir yarımadanın üzerinde.",
-      "en": "In the central Black Sea region, on a peninsula reaching out into the sea."
+      "en": "In the central Black Sea region, on a peninsula reaching out into the sea.",
+      "de": "In der mittleren Schwarzmeerregion, auf einer Halbinsel, die ins Meer hinausragt.",
+      "es": "En la región central del mar Negro, en una península que se adentra en el mar.",
+      "pt": "Na região central do mar Negro, numa península que avança mar adentro.",
+      "it": "Nel Mar Nero centrale, su una penisola protesa nel mare.",
+      "fr": "Dans le centre de la région de la mer Noire, sur une péninsule qui avance dans la mer."
      },
      "population": 225848,
      "popYear": 2025,
@@ -1482,7 +2051,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'nin en kuzey noktası İnceburun burada; Sinop'un doğal limanı Karadeniz'in en korunaklılarından.",
-      "en": "Türkiye's northernmost point, İnceburun, is here, and Sinop's natural harbour is one of the most sheltered on the Black Sea."
+      "en": "Türkiye's northernmost point, İnceburun, is here, and Sinop's natural harbour is one of the most sheltered on the Black Sea.",
+      "de": "Hier liegt İnceburun, der nördlichste Punkt der Türkei, und Sinops Naturhafen ist einer der geschütztesten am Schwarzen Meer.",
+      "es": "Aquí está İnceburun, el punto más septentrional de Turquía, y el puerto natural de Sinop es uno de los más resguardados del mar Negro.",
+      "pt": "O ponto mais ao norte da Turquia, İnceburun, fica aqui, e o porto natural de Sinop é um dos mais abrigados do mar Negro.",
+      "it": "Qui si trova İnceburun, il punto più settentrionale della Turchia, e il porto naturale di Sinop è uno dei più riparati del Mar Nero.",
+      "fr": "Le point le plus au nord de la Turquie, İnceburun, se trouve ici, et le port naturel de Sinop est l’un des plus abrités de la mer Noire."
      },
      "photo": {
       "url": "photos/tr-57.jpg",
@@ -1500,7 +2074,12 @@
      "lon": 37.01,
      "region": {
       "tr": "İç Anadolu'nun doğusunda, Kızılırmak kıyısında, yüksek bir yaylada.",
-      "en": "In the east of Central Anatolia, on a high plateau beside the Kızılırmak."
+      "en": "In the east of Central Anatolia, on a high plateau beside the Kızılırmak.",
+      "de": "Im Osten Zentralanatoliens, auf einer Hochebene am Kızılırmak.",
+      "es": "En el este de Anatolia Central, en una alta meseta junto al Kızılırmak.",
+      "pt": "No leste da Anatólia Central, num alto planalto ao lado do Kızılırmak.",
+      "it": "Nell'est dell'Anatolia centrale, su un altopiano lungo il Kızılırmak.",
+      "fr": "Dans l’est de l’Anatolie centrale, sur un haut plateau au bord du Kızılırmak."
      },
      "population": 631401,
      "popYear": 2025,
@@ -1508,7 +2087,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Dünyaca tanınan Kangal çoban köpeği, adını Sivas'ın Kangal ilçesinden alır.",
-      "en": "The world-famous Kangal shepherd dog is named after Sivas's Kangal district."
+      "en": "The world-famous Kangal shepherd dog is named after Sivas's Kangal district.",
+      "de": "Der weltberühmte Kangal-Hirtenhund ist nach dem Landkreis Kangal in Sivas benannt.",
+      "es": "El famoso perro pastor de Kangal debe su nombre al distrito de Kangal, en Sivas.",
+      "pt": "O famoso cão pastor Kangal tem o nome do distrito de Kangal, em Sivas.",
+      "it": "Il famosissimo cane pastore Kangal prende il nome dal distretto di Kangal, a Sivas.",
+      "fr": "Le célèbre chien de berger kangal doit son nom au district de Kangal, à Sivas."
      },
      "photo": {
       "url": "photos/tr-58.jpg",
@@ -1526,7 +2110,12 @@
      "lon": 27.51,
      "region": {
       "tr": "Trakya'da, Marmara Denizi'nin kuzey kıyısında.",
-      "en": "In Thrace, on the northern shore of the Sea of Marmara."
+      "en": "In Thrace, on the northern shore of the Sea of Marmara.",
+      "de": "In Thrakien, am Nordufer des Marmarameers.",
+      "es": "En Tracia, en la orilla norte del mar de Mármara.",
+      "pt": "Na Trácia, na margem norte do mar de Mármara.",
+      "it": "In Tracia, sulla sponda settentrionale del Mar di Marmara.",
+      "fr": "En Thrace, sur la rive nord de la mer de Marmara."
      },
      "population": 1208441,
      "popYear": 2025,
@@ -1534,7 +2123,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Tekirdağ köftesi şehrin simgesi; Uçmakdere'nin tepeleri yamaç paraşütçülerinin gözdesi.",
-      "en": "Tekirdağ köfte is the city's signature dish, and the hills above Uçmakdere are popular with paragliders."
+      "en": "Tekirdağ köfte is the city's signature dish, and the hills above Uçmakdere are popular with paragliders.",
+      "de": "Tekirdağ-Köfte sind das typische Gericht der Stadt, und die Hügel über Uçmakdere sind bei Gleitschirmfliegern beliebt.",
+      "es": "La köfte de Tekirdağ es el plato emblemático de la ciudad, y las colinas sobre Uçmakdere son populares entre los parapentistas.",
+      "pt": "O Tekirdağ köfte é o prato típico da cidade, e as colinas acima de Uçmakdere são populares entre quem pratica parapente.",
+      "it": "Le köfte di Tekirdağ sono il piatto simbolo della città, e le colline sopra Uçmakdere sono amate da chi fa parapendio.",
+      "fr": "Le Tekirdağ köfte est le plat emblématique de la ville, et les collines au-dessus d’Uçmakdere sont prisées des parapentistes."
      },
      "photo": {
       "url": "photos/tr-59-v2.jpg",
@@ -1552,7 +2146,12 @@
      "lon": 36.55,
      "region": {
       "tr": "Orta Karadeniz'in iç kesiminde, Yeşilırmak vadisinde.",
-      "en": "Inland in the central Black Sea region, in the Yeşilırmak valley."
+      "en": "Inland in the central Black Sea region, in the Yeşilırmak valley.",
+      "de": "Im Landesinneren der mittleren Schwarzmeerregion, im Tal des Yeşilırmak.",
+      "es": "En el interior de la región central del mar Negro, en el valle del Yeşilırmak.",
+      "pt": "No interior da região central do mar Negro, no vale do Yeşilırmak.",
+      "it": "Nell'entroterra del Mar Nero centrale, nella valle dello Yeşilırmak.",
+      "fr": "À l’intérieur du centre de la région de la mer Noire, dans la vallée du Yeşilırmak."
      },
      "population": 614141,
      "popYear": 2025,
@@ -1560,7 +2159,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Tokat, tahta kalıplarla kumaşa desen basılan yazma sanatı ve patlıcanlı Tokat kebabıyla ünlü.",
-      "en": "Tokat is known for yazma, hand-printing patterns onto cloth with wooden blocks, and for its aubergine kebab."
+      "en": "Tokat is known for yazma, hand-printing patterns onto cloth with wooden blocks, and for its aubergine kebab.",
+      "de": "Tokat ist bekannt für Yazma, bei dem Muster mit Holzstempeln von Hand auf Stoff gedruckt werden, und für seinen Auberginen-Kebab.",
+      "es": "Tokat es conocida por el yazma, el estampado a mano de telas con bloques de madera, y por su kebab de berenjena.",
+      "pt": "Tokat é conhecida pelo yazma, a estampa feita à mão em tecido com blocos de madeira, e pelo seu kebab de berinjela.",
+      "it": "Tokat è nota per lo yazma, l'arte di stampare a mano motivi sul tessuto con blocchi di legno, e per il kebab di melanzane.",
+      "fr": "Tokat est connue pour le yazma, l’impression de motifs sur tissu à l’aide de blocs de bois, et pour son kebab d’aubergines."
      },
      "photo": {
       "url": "photos/tr-60.jpg",
@@ -1578,7 +2182,12 @@
      "lon": 39.73,
      "region": {
       "tr": "Doğu Karadeniz kıyısında, yeşil dağların denize indiği yerde.",
-      "en": "On the eastern Black Sea coast, where green mountains drop to the sea."
+      "en": "On the eastern Black Sea coast, where green mountains drop to the sea.",
+      "de": "An der östlichen Schwarzmeerküste, wo grüne Berge zum Meer abfallen.",
+      "es": "En la costa oriental del mar Negro, donde verdes montañas caen hacia el mar.",
+      "pt": "Na costa leste do mar Negro, onde montanhas verdes descem até o mar.",
+      "it": "Sulla costa orientale del Mar Nero, dove verdi montagne scendono sul mare.",
+      "fr": "Sur la côte est de la mer Noire, là où de vertes montagnes plongent dans la mer."
      },
      "population": 823323,
      "popYear": 2025,
@@ -1586,7 +2195,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Uzungöl, bir heyelanın vadiyi kapatmasıyla oluşmuş bir göl; Akçaabat köftesi de Trabzon'un lezzeti.",
-      "en": "Uzungöl formed when a landslide blocked a valley, and Akçaabat meatballs are a Trabzon favourite."
+      "en": "Uzungöl formed when a landslide blocked a valley, and Akçaabat meatballs are a Trabzon favourite.",
+      "de": "Der Uzungöl entstand, als ein Erdrutsch ein Tal versperrte, und Akçaabat-Frikadellen sind in Trabzon sehr beliebt.",
+      "es": "Uzungöl se formó cuando un desprendimiento de tierra bloqueó un valle, y las albóndigas de Akçaabat son un clásico de Trabzon.",
+      "pt": "Uzungöl se formou quando um deslizamento de terra bloqueou um vale, e as almôndegas de Akçaabat são uma paixão de Trabzon.",
+      "it": "L'Uzungöl si è formato quando una frana ha chiuso una valle, e le polpette di Akçaabat sono le preferite di Trabzon.",
+      "fr": "Uzungöl s’est formé quand un glissement de terrain a barré une vallée, et les boulettes d’Akçaabat sont un favori de Trabzon."
      },
      "photo": {
       "url": "photos/tr-61.jpg",
@@ -1604,7 +2218,12 @@
      "lon": 39.55,
      "region": {
       "tr": "Doğu Anadolu'da, Munzur Dağları'nın eteğinde, Munzur Çayı vadisinde.",
-      "en": "In eastern Anatolia, at the foot of the Munzur Mountains, in the Munzur valley."
+      "en": "In eastern Anatolia, at the foot of the Munzur Mountains, in the Munzur valley.",
+      "de": "In Ostanatolien, am Fuß des Munzur-Gebirges, im Munzur-Tal.",
+      "es": "En el este de Anatolia, al pie de los montes Munzur, en el valle del Munzur.",
+      "pt": "No leste da Anatólia, ao pé dos montes Munzur, no vale do Munzur.",
+      "it": "Nell'Anatolia orientale, ai piedi dei monti Munzur, nella valle del Munzur.",
+      "fr": "Dans l’est de l’Anatolie, au pied des monts Munzur, dans la vallée du Munzur."
      },
      "population": 85083,
      "popYear": 2025,
@@ -1612,7 +2231,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Munzur Vadisi Milli Parkı, buz gibi kaynakları ve nadir bitkileriyle Türkiye'nin en zengin doğa alanlarından.",
-      "en": "Munzur Valley National Park, with its icy springs and rare plants, is one of Türkiye's richest natural areas."
+      "en": "Munzur Valley National Park, with its icy springs and rare plants, is one of Türkiye's richest natural areas.",
+      "de": "Der Munzur-Tal-Nationalpark mit eiskalten Quellen und seltenen Pflanzen ist eines der reichsten Naturgebiete der Türkei.",
+      "es": "El Parque Nacional del Valle de Munzur, con sus manantiales helados y plantas raras, es una de las zonas naturales más ricas de Turquía.",
+      "pt": "O Parque Nacional do Vale do Munzur, com suas fontes geladas e plantas raras, é uma das áreas naturais mais ricas da Turquia.",
+      "it": "Il Parco Nazionale della Valle del Munzur, con le sue sorgenti gelide e piante rare, è una delle aree naturali più ricche della Turchia.",
+      "fr": "Le parc national de la vallée du Munzur, avec ses sources glacées et ses plantes rares, est l’un des espaces naturels les plus riches de Turquie."
      },
      "photo": {
       "url": "photos/tr-62.jpg",
@@ -1630,7 +2254,12 @@
      "lon": 38.79,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Harran Ovası'nın kuzeyinde.",
-      "en": "In south-eastern Anatolia, north of the Harran plain."
+      "en": "In south-eastern Anatolia, north of the Harran plain.",
+      "de": "In Südostanatolien, nördlich der Harran-Ebene.",
+      "es": "En el sudeste de Anatolia, al norte de la llanura de Harrán.",
+      "pt": "No sudeste da Anatólia, ao norte da planície de Harran.",
+      "it": "Nell'Anatolia sud-orientale, a nord della pianura di Harran.",
+      "fr": "Dans le sud-est de l’Anatolie, au nord de la plaine de Harran."
      },
      "population": 2265800,
      "popYear": 2025,
@@ -1638,7 +2267,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Göbeklitepe yaklaşık 11.600 yıllık; Stonehenge'den ve Mısır piramitlerinden binlerce yıl daha eski.",
-      "en": "Göbeklitepe is about 11,600 years old, thousands of years older than Stonehenge and the Egyptian pyramids."
+      "en": "Göbeklitepe is about 11,600 years old, thousands of years older than Stonehenge and the Egyptian pyramids.",
+      "de": "Göbeklitepe ist etwa 11.600 Jahre alt – Tausende Jahre älter als Stonehenge und die ägyptischen Pyramiden.",
+      "es": "Göbeklitepe tiene unos 11.600 años, miles de años más que Stonehenge y las pirámides de Egipto.",
+      "pt": "Göbeklitepe tem cerca de 11.600 anos, milhares de anos a mais que Stonehenge e as pirâmides do Egito.",
+      "it": "Göbeklitepe ha circa 11.600 anni, migliaia di anni più di Stonehenge e delle piramidi egizie.",
+      "fr": "Göbeklitepe a environ 11 600 ans : des milliers d’années de plus que Stonehenge et les pyramides d’Égypte."
      },
      "photo": {
       "url": "photos/tr-63.jpg",
@@ -1656,7 +2290,12 @@
      "lon": 29.41,
      "region": {
       "tr": "İç Ege'de, Ege kıyısı ile İç Anadolu arasında.",
-      "en": "In the inner Aegean region, between the Aegean coast and Central Anatolia."
+      "en": "In the inner Aegean region, between the Aegean coast and Central Anatolia.",
+      "de": "In der inneren Ägäisregion, zwischen der Ägäisküste und Zentralanatolien.",
+      "es": "En el interior de la región del Egeo, entre la costa del Egeo y Anatolia Central.",
+      "pt": "No interior da região do Egeu, entre a costa do Egeu e a Anatólia Central.",
+      "it": "Nell'entroterra dell'Egeo, tra la costa egea e l'Anatolia centrale.",
+      "fr": "À l’intérieur de la région égéenne, entre la côte égéenne et l’Anatolie centrale."
      },
      "population": 374405,
      "popYear": 2025,
@@ -1664,7 +2303,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Uşak halıları o kadar ünlüydü ki 16. yüzyıl Avrupa tablolarında sıkça resmedildi.",
-      "en": "Uşak carpets were so famous that they often appear in 16th-century European paintings."
+      "en": "Uşak carpets were so famous that they often appear in 16th-century European paintings.",
+      "de": "Uşak-Teppiche waren so berühmt, dass sie oft auf europäischen Gemälden des 16. Jahrhunderts zu sehen sind.",
+      "es": "Las alfombras de Uşak eran tan famosas que aparecen a menudo en pinturas europeas del siglo XVI.",
+      "pt": "Os tapetes de Uşak eram tão famosos que aparecem com frequência em pinturas europeias do século XVI.",
+      "it": "I tappeti di Uşak erano così famosi che compaiono spesso nei dipinti europei del XVI secolo.",
+      "fr": "Les tapis d’Uşak étaient si célèbres qu’ils apparaissent souvent dans la peinture européenne du XVIe siècle."
      },
      "photo": {
       "url": "photos/tr-64.jpg",
@@ -1682,7 +2326,12 @@
      "lon": 43.39,
      "region": {
       "tr": "Doğu Anadolu'da, Türkiye'nin en büyük gölü Van Gölü'nün doğu kıyısında.",
-      "en": "In eastern Anatolia, on the eastern shore of Lake Van, Türkiye's largest lake."
+      "en": "In eastern Anatolia, on the eastern shore of Lake Van, Türkiye's largest lake.",
+      "de": "In Ostanatolien, am Ostufer des Vansees, des größten Sees der Türkei.",
+      "es": "En el este de Anatolia, en la orilla oriental del lago Van, el lago más grande de Turquía.",
+      "pt": "No leste da Anatólia, na margem leste do lago Van, o maior lago da Turquia.",
+      "it": "Nell'Anatolia orientale, sulla sponda orientale del lago di Van, il più grande della Turchia.",
+      "fr": "Dans l’est de l’Anatolie, sur la rive est du lac de Van, le plus grand lac de Turquie."
      },
      "population": 1112013,
      "popYear": 2025,
@@ -1690,7 +2339,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Bir gözü mavi, bir gözü kehribar olabilen Van kedisi, çoğu kedinin aksine suda yüzmeyi sever.",
-      "en": "The Van cat, which can have one blue eye and one amber eye, loves swimming, unlike most cats."
+      "en": "The Van cat, which can have one blue eye and one amber eye, loves swimming, unlike most cats.",
+      "de": "Die Van-Katze, die ein blaues und ein bernsteinfarbenes Auge haben kann, schwimmt gern – anders als die meisten Katzen.",
+      "es": "Al gato de Van, que puede tener un ojo azul y otro ámbar, le encanta nadar, a diferencia de la mayoría de los gatos.",
+      "pt": "O gato de Van, que pode ter um olho azul e outro âmbar, adora nadar, ao contrário da maioria dos gatos.",
+      "it": "Il gatto di Van, che può avere un occhio azzurro e uno ambrato, adora nuotare, a differenza della maggior parte dei gatti.",
+      "fr": "Le chat de Van, qui peut avoir un œil bleu et un œil ambré, adore nager, contrairement à la plupart des chats."
      },
      "photo": {
       "url": "photos/tr-65.jpg",
@@ -1708,7 +2362,12 @@
      "lon": 34.81,
      "region": {
       "tr": "İç Anadolu'nun ortasında, Bozok Yaylası'nda.",
-      "en": "In the middle of Central Anatolia, on the Bozok plateau."
+      "en": "In the middle of Central Anatolia, on the Bozok plateau.",
+      "de": "Mitten in Zentralanatolien, auf der Bozok-Hochebene.",
+      "es": "En el centro de Anatolia Central, en la meseta de Bozok.",
+      "pt": "No meio da Anatólia Central, no planalto de Bozok.",
+      "it": "Nel mezzo dell'Anatolia centrale, sull'altopiano di Bozok.",
+      "fr": "Au milieu de l’Anatolie centrale, sur le plateau de Bozok."
      },
      "population": 413208,
      "popYear": 2025,
@@ -1716,7 +2375,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Yozgat Çamlığı, 1958'de Türkiye'nin ilk milli parkı ilan edildi.",
-      "en": "The Yozgat pine forest became Türkiye's first national park in 1958."
+      "en": "The Yozgat pine forest became Türkiye's first national park in 1958.",
+      "de": "Der Kiefernwald von Yozgat wurde 1958 der erste Nationalpark der Türkei.",
+      "es": "El pinar de Yozgat se convirtió en 1958 en el primer parque nacional de Turquía.",
+      "pt": "O bosque de pinheiros de Yozgat se tornou o primeiro parque nacional da Turquia em 1958.",
+      "it": "La pineta di Yozgat è diventata il primo parco nazionale della Turchia nel 1958.",
+      "fr": "La forêt de pins de Yozgat est devenue le premier parc national de Turquie en 1958."
      },
      "photo": {
       "url": "photos/tr-66-v2.jpg",
@@ -1734,7 +2398,12 @@
      "lon": 31.79,
      "region": {
       "tr": "Batı Karadeniz kıyısında, ormanlı tepeler arasında.",
-      "en": "On the western Black Sea coast, among wooded hills."
+      "en": "On the western Black Sea coast, among wooded hills.",
+      "de": "An der westlichen Schwarzmeerküste, zwischen bewaldeten Hügeln.",
+      "es": "En la costa occidental del mar Negro, entre colinas boscosas.",
+      "pt": "Na costa oeste do mar Negro, entre colinas arborizadas.",
+      "it": "Sulla costa occidentale del Mar Nero, tra colline boscose.",
+      "fr": "Sur la côte ouest de la mer Noire, parmi des collines boisées."
      },
      "population": 585203,
      "popYear": 2025,
@@ -1742,7 +2411,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'de taş kömürünün çıkarıldığı başlıca il; Gökgöl Mağarası damlataşlarıyla görülmeye değer.",
-      "en": "Türkiye's main hard-coal mining province; Gökgöl Cave and its stalactites are well worth a visit."
+      "en": "Türkiye's main hard-coal mining province; Gökgöl Cave and its stalactites are well worth a visit.",
+      "de": "Die wichtigste Steinkohleprovinz der Türkei; die Gökgöl-Höhle mit ihren Stalaktiten ist einen Besuch wert.",
+      "es": "Es la principal provincia de minería de hulla de Turquía; la cueva de Gökgöl y sus estalactitas merecen una visita.",
+      "pt": "A principal província de mineração de hulha da Turquia; a caverna de Gökgöl e suas estalactites valem muito a visita.",
+      "it": "La principale provincia turca per l'estrazione del carbon fossile; la grotta di Gökgöl con le sue stalattiti merita una visita.",
+      "fr": "La principale province minière de houille de Turquie ; la grotte de Gökgöl et ses stalactites valent vraiment le détour."
      },
      "photo": {
       "url": "photos/tr-67.jpg",
@@ -1760,7 +2434,12 @@
      "lon": 34.02,
      "region": {
       "tr": "İç Anadolu'da, Tuz Gölü ile Hasan Dağı arasında.",
-      "en": "In Central Anatolia, between Lake Tuz and Mount Hasan."
+      "en": "In Central Anatolia, between Lake Tuz and Mount Hasan.",
+      "de": "In Zentralanatolien, zwischen dem Tuz-See und dem Hasan Dağı.",
+      "es": "En Anatolia Central, entre el lago Tuz y el monte Hasan.",
+      "pt": "Na Anatólia Central, entre o lago Tuz e o monte Hasan.",
+      "it": "Nell'Anatolia centrale, tra il lago Tuz e il monte Hasan.",
+      "fr": "En Anatolie centrale, entre le lac Tuz et le mont Hasan."
      },
      "population": 441136,
      "popYear": 2025,
@@ -1768,7 +2447,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Ihlara Vadisi, Melendiz Çayı'nın oyduğu yaklaşık 14 km'lik bir kanyon; kayalara oyulmuş eski yapılarla dolu.",
-      "en": "The Ihlara Valley is a canyon about 14 km long carved by the Melendiz stream and full of old rock-cut buildings."
+      "en": "The Ihlara Valley is a canyon about 14 km long carved by the Melendiz stream and full of old rock-cut buildings.",
+      "de": "Das Ihlara-Tal ist eine etwa 14 km lange Schlucht, die der Bach Melendiz gegraben hat, voller alter Felsbauten.",
+      "es": "El valle de Ihlara es un cañón de unos 14 km excavado por el arroyo Melendiz y lleno de antiguas construcciones talladas en la roca.",
+      "pt": "O vale de Ihlara é um cânion de cerca de 14 km escavado pelo riacho Melendiz e cheio de antigas construções talhadas na rocha.",
+      "it": "La valle di Ihlara è un canyon lungo circa 14 km scavato dal torrente Melendiz e pieno di antichi edifici scavati nella roccia.",
+      "fr": "La vallée d’Ihlara est un canyon d’environ 14 km creusé par le ruisseau Melendiz et rempli d’anciens édifices taillés dans la roche."
      },
      "photo": {
       "url": "photos/tr-68.jpg",
@@ -1786,7 +2470,12 @@
      "lon": 40.23,
      "region": {
       "tr": "Kuzeydoğu Anadolu'da, Çoruh Nehri kıyısında.",
-      "en": "In north-eastern Anatolia, on the banks of the Çoruh River."
+      "en": "In north-eastern Anatolia, on the banks of the Çoruh River.",
+      "de": "Im Nordosten Anatoliens, am Ufer des Çoruh.",
+      "es": "En el nordeste de Anatolia, a orillas del río Çoruh.",
+      "pt": "No nordeste da Anatólia, às margens do rio Çoruh.",
+      "it": "Nell'Anatolia nord-orientale, sulle rive del fiume Çoruh.",
+      "fr": "Dans le nord-est de l’Anatolie, sur les rives du Çoruh."
      },
      "population": 82836,
      "popYear": 2025,
@@ -1794,7 +2483,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'nin en az nüfuslu ili; kentin üstündeki Bayburt Kalesi, Çoruh vadisine yukarıdan bakar.",
-      "en": "Türkiye's least populous province; Bayburt Castle looks down over the Çoruh valley from above the town."
+      "en": "Türkiye's least populous province; Bayburt Castle looks down over the Çoruh valley from above the town.",
+      "de": "Die bevölkerungsärmste Provinz der Türkei; die Burg von Bayburt blickt von oberhalb der Stadt auf das Çoruh-Tal.",
+      "es": "Es la provincia menos poblada de Turquía; el castillo de Bayburt domina el valle del Çoruh desde lo alto de la ciudad.",
+      "pt": "A província menos populosa da Turquia; o castelo de Bayburt observa o vale do Çoruh do alto da cidade.",
+      "it": "La provincia meno popolosa della Turchia; il castello di Bayburt domina la valle del Çoruh dall'alto della città.",
+      "fr": "La province la moins peuplée de Turquie ; le château de Bayburt domine la vallée du Çoruh depuis les hauteurs de la ville."
      },
      "photo": {
       "url": "photos/tr-69-v2.jpg",
@@ -1812,7 +2506,12 @@
      "lon": 33.22,
      "region": {
       "tr": "İç Anadolu'nun güneyinde, Toros Dağları'nın kuzey eteğinde.",
-      "en": "In the south of Central Anatolia, on the northern slopes of the Taurus Mountains."
+      "en": "In the south of Central Anatolia, on the northern slopes of the Taurus Mountains.",
+      "de": "Im Süden Zentralanatoliens, an den Nordhängen des Taurusgebirges.",
+      "es": "En el sur de Anatolia Central, en las laderas septentrionales de los montes Tauro.",
+      "pt": "No sul da Anatólia Central, nas encostas norte dos montes Taurus.",
+      "it": "Nel sud dell'Anatolia centrale, sui versanti settentrionali dei monti del Tauro.",
+      "fr": "Dans le sud de l’Anatolie centrale, sur les versants nord des monts Taurus."
      },
      "population": 262355,
      "popYear": 2025,
@@ -1820,7 +2519,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "1277'de Türkçeyi resmî dil ilan eden ferman burada yayımlandı; Karaman her yıl Dil Bayramı'nı kutlar.",
-      "en": "In 1277 a decree issued here made Turkish the official language, and Karaman celebrates a Language Festival every year."
+      "en": "In 1277 a decree issued here made Turkish the official language, and Karaman celebrates a Language Festival every year.",
+      "de": "1277 machte ein hier erlassenes Dekret Türkisch zur Amtssprache, und Karaman feiert jedes Jahr ein Sprachfest.",
+      "es": "En 1277, un decreto promulgado aquí hizo del turco la lengua oficial, y Karaman celebra cada año una Fiesta de la Lengua.",
+      "pt": "Em 1277, um decreto emitido aqui tornou o turco a língua oficial, e Karaman celebra todo ano um Festival da Língua.",
+      "it": "Nel 1277 un decreto emanato qui rese il turco lingua ufficiale, e Karaman celebra ogni anno una Festa della Lingua.",
+      "fr": "En 1277, un décret promulgué ici a fait du turc la langue officielle, et Karaman célèbre chaque année une fête de la Langue."
      },
      "photo": {
       "url": "photos/tr-70.jpg",
@@ -1838,7 +2542,12 @@
      "lon": 33.51,
      "region": {
       "tr": "İç Anadolu'da, Ankara'nın doğusunda, Kızılırmak kıyısında.",
-      "en": "In Central Anatolia, east of Ankara, on the Kızılırmak River."
+      "en": "In Central Anatolia, east of Ankara, on the Kızılırmak River.",
+      "de": "In Zentralanatolien, östlich von Ankara, am Kızılırmak.",
+      "es": "En Anatolia Central, al este de Ankara, a orillas del río Kızılırmak.",
+      "pt": "Na Anatólia Central, a leste de Ancara, às margens do rio Kızılırmak.",
+      "it": "Nell'Anatolia centrale, a est di Ankara, sul fiume Kızılırmak.",
+      "fr": "En Anatolie centrale, à l’est d’Ankara, sur le Kızılırmak."
      },
      "population": 282830,
      "popYear": 2025,
@@ -1846,7 +2555,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Tamamı Türkiye'de akan en uzun nehir olan Kızılırmak, kentin hemen yanından geçer.",
-      "en": "The Kızılırmak, the longest river flowing entirely within Türkiye, runs right past the city."
+      "en": "The Kızılırmak, the longest river flowing entirely within Türkiye, runs right past the city.",
+      "de": "Der Kızılırmak, der längste Fluss, der ganz innerhalb der Türkei fließt, zieht direkt an der Stadt vorbei.",
+      "es": "El Kızılırmak, el río más largo que discurre íntegramente por Turquía, pasa justo junto a la ciudad.",
+      "pt": "O Kızılırmak, o rio mais longo que corre inteiramente dentro da Turquia, passa bem ao lado da cidade.",
+      "it": "Il Kızılırmak, il fiume più lungo che scorre interamente in Turchia, passa proprio accanto alla città.",
+      "fr": "Le Kızılırmak, le plus long fleuve coulant entièrement en Turquie, passe tout près de la ville."
      },
      "photo": {
       "url": "photos/tr-71.jpg",
@@ -1864,7 +2578,12 @@
      "lon": 41.12,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Dicle Nehri ile Batman Çayı arasında.",
-      "en": "In south-eastern Anatolia, between the Tigris and the Batman River."
+      "en": "In south-eastern Anatolia, between the Tigris and the Batman River.",
+      "de": "In Südostanatolien, zwischen dem Tigris und dem Fluss Batman.",
+      "es": "En el sudeste de Anatolia, entre el Tigris y el río Batman.",
+      "pt": "No sudeste da Anatólia, entre o Tigre e o rio Batman.",
+      "it": "Nell'Anatolia sud-orientale, tra il Tigri e il fiume Batman.",
+      "fr": "Dans le sud-est de l’Anatolie, entre le Tigre et la rivière Batman."
      },
      "population": 662626,
      "popYear": 2025,
@@ -1872,7 +2591,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'de ilk ticari petrol 1940'ta Raman Dağı'nda bulundu; kent bu sayede hızla büyüdü.",
-      "en": "Türkiye's first commercial oil was found on Mount Raman in 1940, and the city grew quickly as a result."
+      "en": "Türkiye's first commercial oil was found on Mount Raman in 1940, and the city grew quickly as a result.",
+      "de": "1940 wurde am Raman-Berg das erste kommerzielle Erdöl der Türkei gefunden, und die Stadt wuchs dadurch schnell.",
+      "es": "El primer petróleo comercial de Turquía se encontró en el monte Raman en 1940, y la ciudad creció rápidamente gracias a ello.",
+      "pt": "O primeiro petróleo comercial da Turquia foi encontrado no monte Raman em 1940, e a cidade cresceu rápido por causa disso.",
+      "it": "Il primo petrolio commerciale della Turchia fu trovato sul monte Raman nel 1940, e la città crebbe in fretta.",
+      "fr": "Le premier pétrole commercial de Turquie a été découvert sur le mont Raman en 1940, et la ville a grandi rapidement grâce à lui."
      },
      "photo": {
       "url": "photos/tr-72.jpg",
@@ -1890,7 +2614,12 @@
      "lon": 42.46,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Irak ve Suriye sınırına yakın dağlık bir bölgede.",
-      "en": "In south-eastern Anatolia, in mountainous country near the Iraqi and Syrian borders."
+      "en": "In south-eastern Anatolia, in mountainous country near the Iraqi and Syrian borders.",
+      "de": "In Südostanatolien, im Bergland nahe der irakischen und syrischen Grenze.",
+      "es": "En el sudeste de Anatolia, en una zona montañosa cerca de las fronteras con Irak y Siria.",
+      "pt": "No sudeste da Anatólia, numa região montanhosa perto das fronteiras com o Iraque e a Síria.",
+      "it": "Nell'Anatolia sud-orientale, in una zona montuosa vicino ai confini con Iraq e Siria.",
+      "fr": "Dans le sud-est de l’Anatolie, dans une région montagneuse près des frontières irakienne et syrienne."
      },
      "population": 573666,
      "popYear": 2025,
@@ -1898,7 +2627,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Dicle Nehri, Şırnak'ın Cizre ilçesinden geçtikten sonra Türkiye'den ayrılır.",
-      "en": "The Tigris flows through Şırnak's Cizre district shortly before it leaves Türkiye."
+      "en": "The Tigris flows through Şırnak's Cizre district shortly before it leaves Türkiye.",
+      "de": "Der Tigris fließt durch Şırnaks Landkreis Cizre, kurz bevor er die Türkei verlässt.",
+      "es": "El Tigris atraviesa el distrito de Cizre, en Şırnak, poco antes de salir de Turquía.",
+      "pt": "O Tigre atravessa o distrito de Cizre, em Şırnak, pouco antes de deixar a Turquia.",
+      "it": "Il Tigri attraversa il distretto di Cizre, a Şırnak, poco prima di lasciare la Turchia.",
+      "fr": "Le Tigre traverse le district de Cizre, à Şırnak, peu avant de quitter la Turquie."
      },
      "photo": {
       "url": "photos/tr-73.jpg",
@@ -1916,7 +2650,12 @@
      "lon": 32.34,
      "region": {
       "tr": "Batı Karadeniz kıyısında, Bartın Çayı'nın denize ulaştığı yerin yakınında.",
-      "en": "On the western Black Sea coast, near the mouth of the Bartın River."
+      "en": "On the western Black Sea coast, near the mouth of the Bartın River.",
+      "de": "An der westlichen Schwarzmeerküste, nahe der Mündung des Bartın-Flusses.",
+      "es": "En la costa occidental del mar Negro, cerca de la desembocadura del río Bartın.",
+      "pt": "Na costa oeste do mar Negro, perto da foz do rio Bartın.",
+      "it": "Sulla costa occidentale del Mar Nero, vicino alla foce del fiume Bartın.",
+      "fr": "Sur la côte ouest de la mer Noire, près de l’embouchure de la rivière Bartın."
      },
      "population": 206663,
      "popYear": 2025,
@@ -1924,7 +2663,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Bartın'ın Amasra ilçesi, Ceneviz surlarıyla çevrili küçük bir yarımadanın üzerine kurulu.",
-      "en": "Bartın's Amasra district sits on a small peninsula ringed by Genoese walls."
+      "en": "Bartın's Amasra district sits on a small peninsula ringed by Genoese walls.",
+      "de": "Bartıns Landkreis Amasra liegt auf einer kleinen Halbinsel, umgeben von genuesischen Mauern.",
+      "es": "Amasra, un distrito de Bartın, se asienta en una pequeña península rodeada de murallas genovesas.",
+      "pt": "O distrito de Amasra, em Bartın, fica numa pequena península cercada por muralhas genovesas.",
+      "it": "Il distretto di Amasra, a Bartın, sorge su una piccola penisola cinta da mura genovesi.",
+      "fr": "Le district d’Amasra, à Bartın, occupe une petite péninsule entourée de remparts génois."
      },
      "photo": {
       "url": "photos/tr-74.jpg",
@@ -1942,7 +2686,12 @@
      "lon": 42.7,
      "region": {
       "tr": "Kuzeydoğu Anadolu'da, Gürcistan sınırında, yüksek ve serin bir yaylada.",
-      "en": "In north-eastern Anatolia, on a high, cool plateau on the Georgian border."
+      "en": "In north-eastern Anatolia, on a high, cool plateau on the Georgian border.",
+      "de": "Im Nordosten Anatoliens, auf einer hohen, kühlen Hochebene an der georgischen Grenze.",
+      "es": "En el nordeste de Anatolia, en una meseta alta y fresca en la frontera con Georgia.",
+      "pt": "No nordeste da Anatólia, num planalto alto e fresco na fronteira com a Geórgia.",
+      "it": "Nell'Anatolia nord-orientale, su un altopiano alto e fresco al confine con la Georgia.",
+      "fr": "Dans le nord-est de l’Anatolie, sur un plateau haut et frais, à la frontière géorgienne."
      },
      "population": 90392,
      "popYear": 2025,
@@ -1950,7 +2699,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kışın donan Çıldır Gölü'nün üstünde atlı kızaklar gezer, buzda delik açılarak balık tutulur.",
-      "en": "In winter, horse-drawn sleighs glide across frozen Lake Çıldır, and people fish through holes in the ice."
+      "en": "In winter, horse-drawn sleighs glide across frozen Lake Çıldır, and people fish through holes in the ice.",
+      "de": "Im Winter gleiten Pferdeschlitten über den zugefrorenen Çıldır-See, und man angelt durch Löcher im Eis.",
+      "es": "En invierno, trineos tirados por caballos se deslizan sobre el lago Çıldır helado, y la gente pesca a través de agujeros en el hielo.",
+      "pt": "No inverno, trenós puxados por cavalos deslizam pelo lago Çıldır congelado, e as pessoas pescam por buracos no gelo.",
+      "it": "D'inverno le slitte trainate da cavalli scivolano sul lago Çıldır ghiacciato, e si pesca da buchi nel ghiaccio.",
+      "fr": "En hiver, des traîneaux tirés par des chevaux glissent sur le lac Çıldır gelé, et l’on pêche par des trous dans la glace."
      },
      "photo": {
       "url": "photos/tr-75.jpg",
@@ -1968,7 +2722,12 @@
      "lon": 44.05,
      "region": {
       "tr": "Türkiye'nin en doğusunda, Ağrı Dağı'nın kuzey eteğindeki ovada.",
-      "en": "In Türkiye's far east, on the plain at the northern foot of Mount Ağrı."
+      "en": "In Türkiye's far east, on the plain at the northern foot of Mount Ağrı.",
+      "de": "Im äußersten Osten der Türkei, in der Ebene am Nordfuß des Ağrı Dağı.",
+      "es": "En el extremo oriental de Turquía, en la llanura al pie norte del monte Ağrı.",
+      "pt": "No extremo leste da Turquia, na planície ao pé norte do monte Ağrı.",
+      "it": "Nell'estremo est della Turchia, sulla pianura ai piedi settentrionali del monte Ağrı.",
+      "fr": "À l’extrême est de la Turquie, sur la plaine au pied nord du mont Ağrı."
      },
      "population": 205071,
      "popYear": 2025,
@@ -1976,7 +2735,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Doğu Anadolu'nun yüksek yaylaları arasında, daha alçak ve ılıman bir ovada kurulu; Iğdır kayısısı çok sevilir.",
-      "en": "It lies on a lower, milder plain among eastern Anatolia's high plateaus, and Iğdır apricots are much loved."
+      "en": "It lies on a lower, milder plain among eastern Anatolia's high plateaus, and Iğdır apricots are much loved.",
+      "de": "Es liegt in einer tieferen, milderen Ebene zwischen den Hochebenen Ostanatoliens, und Aprikosen aus Iğdır sind sehr beliebt.",
+      "es": "Se encuentra en una llanura más baja y templada entre las altas mesetas del este de Anatolia, y los albaricoques de Iğdır son muy apreciados.",
+      "pt": "Fica numa planície mais baixa e amena entre os altos planaltos do leste da Anatólia, e os damascos de Iğdır são muito apreciados.",
+      "it": "Si trova su una pianura più bassa e mite tra gli altopiani dell'Anatolia orientale, e le albicocche di Iğdır sono molto amate.",
+      "fr": "Elle s’étend sur une plaine plus basse et plus douce parmi les hauts plateaux de l’est de l’Anatolie, et les abricots d’Iğdır sont très appréciés."
      },
      "photo": {
       "url": "photos/tr-76-v2.jpg",
@@ -1994,7 +2758,12 @@
      "lon": 29.27,
      "region": {
       "tr": "Marmara Denizi'nin güney kıyısında, İzmit Körfezi'nin girişinde.",
-      "en": "On the southern shore of the Sea of Marmara, at the mouth of the Gulf of İzmit."
+      "en": "On the southern shore of the Sea of Marmara, at the mouth of the Gulf of İzmit.",
+      "de": "Am Südufer des Marmarameers, am Eingang des Golfs von İzmit.",
+      "es": "En la orilla sur del mar de Mármara, a la entrada del golfo de İzmit.",
+      "pt": "Na margem sul do mar de Mármara, na entrada do golfo de İzmit.",
+      "it": "Sulla sponda meridionale del Mar di Marmara, all'imbocco del golfo di İzmit.",
+      "fr": "Sur la rive sud de la mer de Marmara, à l’entrée du golfe d’İzmit."
      },
      "population": 311635,
      "popYear": 2025,
@@ -2002,7 +2771,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'nin yüzölçümü en küçük ili; Termal'deki kaplıcalar Roma döneminden beri kullanılır.",
-      "en": "Türkiye's smallest province by area; the hot springs at Termal have been used since Roman times."
+      "en": "Türkiye's smallest province by area; the hot springs at Termal have been used since Roman times.",
+      "de": "Die flächenmäßig kleinste Provinz der Türkei; die heißen Quellen von Termal werden seit der Römerzeit genutzt.",
+      "es": "Es la provincia más pequeña de Turquía; las aguas termales de Termal se usan desde época romana.",
+      "pt": "A menor província da Turquia em área; as fontes termais de Termal são usadas desde a época romana.",
+      "it": "La provincia più piccola della Turchia per superficie; le sorgenti termali di Termal si usano fin dall'epoca romana.",
+      "fr": "La plus petite province de Turquie par sa superficie ; les sources chaudes de Termal sont utilisées depuis l’époque romaine."
      },
      "photo": {
       "url": "photos/tr-77.jpg",
@@ -2020,7 +2794,12 @@
      "lon": 32.62,
      "region": {
       "tr": "Batı Karadeniz'in iç kesiminde, ormanlık vadiler arasında.",
-      "en": "Inland in the western Black Sea region, among forested valleys."
+      "en": "Inland in the western Black Sea region, among forested valleys.",
+      "de": "Im Landesinneren der westlichen Schwarzmeerregion, zwischen bewaldeten Tälern.",
+      "es": "En el interior de la región occidental del mar Negro, entre valles boscosos.",
+      "pt": "No interior da região oeste do mar Negro, entre vales cobertos de florestas.",
+      "it": "Nell'entroterra del Mar Nero occidentale, tra valli boscose.",
+      "fr": "À l’intérieur de l’ouest de la région de la mer Noire, parmi des vallées boisées."
      },
      "population": 249614,
      "popYear": 2025,
@@ -2028,7 +2807,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Safranbolu ahşap Osmanlı evleriyle UNESCO listesinde; adını bir zamanlar burada yetişen safrandan alır.",
-      "en": "Safranbolu is on UNESCO's list for its wooden Ottoman houses and takes its name from the saffron once grown here."
+      "en": "Safranbolu is on UNESCO's list for its wooden Ottoman houses and takes its name from the saffron once grown here.",
+      "de": "Safranbolu steht wegen seiner osmanischen Holzhäuser auf der UNESCO-Liste und ist nach dem Safran benannt, der hier einst wuchs.",
+      "es": "Safranbolu figura en la lista de la UNESCO por sus casas otomanas de madera y debe su nombre al azafrán que antes se cultivaba aquí.",
+      "pt": "Safranbolu está na lista da UNESCO por suas casas otomanas de madeira e tem o nome do açafrão que já foi cultivado ali.",
+      "it": "Safranbolu è nella lista UNESCO per le sue case ottomane in legno e prende il nome dallo zafferano che un tempo vi si coltivava.",
+      "fr": "Safranbolu figure sur la liste de l’UNESCO pour ses maisons ottomanes en bois et doit son nom au safran qu’on y cultivait autrefois."
      },
      "photo": {
       "url": "photos/tr-78.jpg",
@@ -2046,7 +2830,12 @@
      "lon": 37.11,
      "region": {
       "tr": "Güneydoğu Anadolu'da, Gaziantep'in güneyinde, Suriye sınırına yakın.",
-      "en": "In south-eastern Anatolia, south of Gaziantep, near the Syrian border."
+      "en": "In south-eastern Anatolia, south of Gaziantep, near the Syrian border.",
+      "de": "In Südostanatolien, südlich von Gaziantep, nahe der syrischen Grenze.",
+      "es": "En el sudeste de Anatolia, al sur de Gaziantep, cerca de la frontera con Siria.",
+      "pt": "No sudeste da Anatólia, ao sul de Gaziantep, perto da fronteira com a Síria.",
+      "it": "Nell'Anatolia sud-orientale, a sud di Gaziantep, vicino al confine con la Siria.",
+      "fr": "Dans le sud-est de l’Anatolie, au sud de Gaziantep, près de la frontière syrienne."
      },
      "population": 157363,
      "popYear": 2025,
@@ -2054,7 +2843,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Kilis zeytinyağı ve kendine özgü Kilis tavası ünlü; il, Türkiye'nin en küçük illerinden biri.",
-      "en": "Kilis is known for its olive oil and its own oven dish, Kilis tava, and is one of Türkiye's smallest provinces."
+      "en": "Kilis is known for its olive oil and its own oven dish, Kilis tava, and is one of Türkiye's smallest provinces.",
+      "de": "Kilis ist bekannt für sein Olivenöl und sein eigenes Ofengericht, Kilis Tava, und ist eine der kleinsten Provinzen der Türkei.",
+      "es": "Kilis es conocida por su aceite de oliva y su propio plato al horno, el Kilis tava, y es una de las provincias más pequeñas de Turquía.",
+      "pt": "Kilis é conhecida pelo azeite e por seu próprio prato de forno, o Kilis tava, e é uma das menores províncias da Turquia.",
+      "it": "Kilis è nota per il suo olio d'oliva e per un suo piatto al forno, il Kilis tava, ed è una delle province più piccole della Turchia.",
+      "fr": "Kilis est connue pour son huile d’olive et son propre plat au four, le Kilis tava, et c’est l’une des plus petites provinces de Turquie."
      },
      "photo": {
       "url": "photos/tr-79.jpg",
@@ -2072,7 +2866,12 @@
      "lon": 36.25,
      "region": {
       "tr": "Akdeniz'in doğusunda, Çukurova ile Amanos Dağları arasında.",
-      "en": "In the eastern Mediterranean region, between the Çukurova plain and the Amanos Mountains."
+      "en": "In the eastern Mediterranean region, between the Çukurova plain and the Amanos Mountains.",
+      "de": "In der östlichen Mittelmeerregion, zwischen der Çukurova-Ebene und dem Amanos-Gebirge.",
+      "es": "En la región del Mediterráneo oriental, entre la llanura de Çukurova y los montes Amanos.",
+      "pt": "Na região do Mediterrâneo oriental, entre a planície de Çukurova e os montes Amanos.",
+      "it": "Nel Mediterraneo orientale, tra la pianura della Çukurova e i monti Amanos.",
+      "fr": "Dans l’est de la région méditerranéenne, entre la plaine de Çukurova et les monts Amanos."
      },
      "population": 564123,
      "popYear": 2025,
@@ -2080,7 +2879,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Türkiye'nin en çok yer fıstığı üreten ili; Karatepe-Aslantaş'taki yazıtlar eski bir yazının çözülmesine yardım etti.",
-      "en": "Türkiye's top peanut-growing province; inscriptions at Karatepe-Aslantaş helped scholars decipher an ancient script."
+      "en": "Türkiye's top peanut-growing province; inscriptions at Karatepe-Aslantaş helped scholars decipher an ancient script.",
+      "de": "Die wichtigste Erdnussprovinz der Türkei; Inschriften in Karatepe-Aslantaş halfen Forschern, eine antike Schrift zu entziffern.",
+      "es": "Es la provincia de Turquía que más cacahuetes cultiva; las inscripciones de Karatepe-Aslantaş ayudaron a los expertos a descifrar una escritura antigua.",
+      "pt": "A maior produtora de amendoim da Turquia; as inscrições de Karatepe-Aslantaş ajudaram estudiosos a decifrar uma escrita antiga.",
+      "it": "La prima provincia turca per le arachidi; le iscrizioni di Karatepe-Aslantaş hanno aiutato gli studiosi a decifrare un'antica scrittura.",
+      "fr": "La première province productrice d’arachides de Turquie ; les inscriptions de Karatepe-Aslantaş ont aidé les chercheurs à déchiffrer une écriture antique."
      },
      "photo": {
       "url": "photos/tr-80-v2.jpg",
@@ -2098,7 +2902,12 @@
      "lon": 31.16,
      "region": {
       "tr": "Batı Karadeniz'de, İstanbul-Ankara yolu üzerinde, Melen Çayı'nın ovasında.",
-      "en": "In the western Black Sea region, on the Istanbul-Ankara route, on the Melen plain."
+      "en": "In the western Black Sea region, on the Istanbul-Ankara route, on the Melen plain.",
+      "de": "In der westlichen Schwarzmeerregion, an der Strecke Istanbul–Ankara, in der Melen-Ebene.",
+      "es": "En la región occidental del mar Negro, en la ruta Estambul-Ankara, en la llanura de Melen.",
+      "pt": "Na região oeste do mar Negro, na rota Istambul–Ancara, na planície de Melen.",
+      "it": "Nel Mar Nero occidentale, sulla strada Istanbul-Ankara, sulla pianura del Melen.",
+      "fr": "Dans l’ouest de la région de la mer Noire, sur la route Istanbul-Ankara, sur la plaine du Melen."
      },
      "population": 415622,
      "popYear": 2025,
@@ -2106,7 +2915,12 @@
      "popSource": "TÜİK ADNKS 2025",
      "fact": {
       "tr": "Akçakoca'nın uzun kumsalları ve ormanların içindeki Güzeldere Şelalesi Düzce'nin gözde doğa durakları.",
-      "en": "Akçakoca's long beaches and the Güzeldere Waterfall in the forest are Düzce's favourite nature spots."
+      "en": "Akçakoca's long beaches and the Güzeldere Waterfall in the forest are Düzce's favourite nature spots.",
+      "de": "Die langen Strände von Akçakoca und der Güzeldere-Wasserfall im Wald sind Düzces liebste Naturorte.",
+      "es": "Las largas playas de Akçakoca y la cascada de Güzeldere, en pleno bosque, son los rincones naturales favoritos de Düzce.",
+      "pt": "As longas praias de Akçakoca e a cachoeira de Güzeldere, na floresta, são os cantinhos naturais favoritos de Düzce.",
+      "it": "Le lunghe spiagge di Akçakoca e la cascata di Güzeldere nel bosco sono i luoghi naturali preferiti di Düzce.",
+      "fr": "Les longues plages d’Akçakoca et la cascade de Güzeldere, en pleine forêt, sont les coins de nature préférés de Düzce."
      },
      "photo": {
       "url": "photos/tr-81.jpg",
@@ -2115,7 +2929,14 @@
       "license": "Pexels License"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Türkei",
+    "es": "Turquía",
+    "pt": "Turquia",
+    "it": "Turchia",
+    "fr": "Turquie"
+   }
   },
   {
    "id": "IT",
@@ -2131,7 +2952,12 @@
      "lon": 12.33,
      "region": {
       "tr": "İtalya'nın kuzeydoğusunda, Adriyatik kıyısında, 118 adanın üzerine kurulu.",
-      "en": "In north-eastern Italy, on the Adriatic coast, built across 118 small islands."
+      "en": "In north-eastern Italy, on the Adriatic coast, built across 118 small islands.",
+      "de": "Im Nordosten Italiens, an der Adriaküste, auf 118 kleinen Inseln erbaut.",
+      "es": "En el nordeste de Italia, en la costa del Adriático, construida sobre 118 pequeñas islas.",
+      "pt": "No nordeste da Itália, na costa do Adriático, construída sobre 118 pequenas ilhas.",
+      "it": "Nell'Italia nord-orientale, sulla costa adriatica, costruita su 118 piccole isole.",
+      "fr": "Dans le nord-est de l’Italie, sur la côte adriatique, bâtie sur 118 petites îles."
      },
      "population": 249881,
      "popYear": 2026,
@@ -2139,13 +2965,25 @@
      "popSource": "Wikidata (2026-07-31)",
      "fact": {
       "tr": "Venedik'te araba yok; şehirde ulaşım tekneler, vaporettolar ve 400'e yakın köprüyle sağlanır.",
-      "en": "There are no cars in Venice; people get around by boat, water bus and nearly 400 bridges."
+      "en": "There are no cars in Venice; people get around by boat, water bus and nearly 400 bridges.",
+      "de": "In Venedig gibt es keine Autos; man bewegt sich mit Booten, Wasserbussen und über fast 400 Brücken.",
+      "es": "En Venecia no hay automóviles; la gente se mueve en barca, en vaporetto y por casi 400 puentes.",
+      "pt": "Não há carros em Veneza; as pessoas se deslocam de barco, de ônibus aquático e por quase 400 pontes.",
+      "it": "A Venezia non ci sono auto: ci si sposta in barca, in vaporetto e su quasi 400 ponti.",
+      "fr": "Il n’y a pas de voitures à Venise ; on se déplace en bateau, en vaporetto et par près de 400 ponts."
      },
      "photo": {
       "url": "photos/it-venice.jpg",
       "credit": "Kağan Karatay / Pexels",
       "source": "https://www.pexels.com/photo/31122673/",
       "license": "Pexels License"
+     },
+     "names": {
+      "de": "Venedig",
+      "es": "Venecia",
+      "pt": "Veneza",
+      "it": "Venezia",
+      "fr": "Venise"
      }
     },
     {
@@ -2156,7 +2994,12 @@
      "lon": 11.25,
      "region": {
       "tr": "Orta İtalya'da, Toskana bölgesinde, Arno Nehri'nin iki yakasında.",
-      "en": "In central Italy, in Tuscany, on both banks of the River Arno."
+      "en": "In central Italy, in Tuscany, on both banks of the River Arno.",
+      "de": "In Mittelitalien, in der Toskana, zu beiden Seiten des Arno.",
+      "es": "En el centro de Italia, en la Toscana, a ambas orillas del río Arno.",
+      "pt": "No centro da Itália, na Toscana, nas duas margens do rio Arno.",
+      "it": "Nell'Italia centrale, in Toscana, sulle due rive dell'Arno.",
+      "fr": "Dans le centre de l’Italie, en Toscane, sur les deux rives de l’Arno."
      },
      "population": 360603,
      "popYear": 2026,
@@ -2164,13 +3007,24 @@
      "popSource": "Wikidata (2026-07-31)",
      "fact": {
       "tr": "Floransa Katedrali'nin kubbesi, bugün bile dünyanın tuğladan yapılmış en büyük kubbesi.",
-      "en": "The dome of Florence Cathedral is still the largest brick dome ever built."
+      "en": "The dome of Florence Cathedral is still the largest brick dome ever built.",
+      "de": "Die Kuppel des Doms von Florenz ist bis heute die größte jemals gebaute Ziegelkuppel.",
+      "es": "La cúpula de la catedral de Florencia sigue siendo la cúpula de ladrillo más grande jamás construida.",
+      "pt": "A cúpula da Catedral de Florença ainda é a maior cúpula de tijolos já construída.",
+      "it": "La cupola del Duomo di Firenze è ancora la più grande cupola in muratura mai costruita.",
+      "fr": "La coupole de la cathédrale de Florence est toujours la plus grande coupole en briques jamais construite."
      },
      "photo": {
       "url": "photos/it-florence.jpg",
       "credit": "Ch Jawad / Pexels",
       "source": "https://www.pexels.com/photo/38495397/",
       "license": "Pexels License"
+     },
+     "names": {
+      "de": "Florenz",
+      "es": "Florencia",
+      "pt": "Florença",
+      "it": "Firenze"
      }
     },
     {
@@ -2181,7 +3035,12 @@
      "lon": 12.48,
      "region": {
       "tr": "İtalya'nın orta batısında, Tiber Nehri kıyısında, yedi tepe üzerine kurulu.",
-      "en": "In west-central Italy, on the River Tiber, built on seven hills."
+      "en": "In west-central Italy, on the River Tiber, built on seven hills.",
+      "de": "Im westlichen Mittelitalien, am Tiber, auf sieben Hügeln erbaut.",
+      "es": "En el centro-oeste de Italia, a orillas del río Tíber, construida sobre siete colinas.",
+      "pt": "No centro-oeste da Itália, às margens do rio Tibre, construída sobre sete colinas.",
+      "it": "Nell'Italia centro-occidentale, sul Tevere, costruita su sette colli.",
+      "fr": "Dans le centre-ouest de l’Italie, sur le Tibre, bâtie sur sept collines."
      },
      "population": 2743851,
      "popYear": 2026,
@@ -2189,16 +3048,33 @@
      "popSource": "Wikidata (2026-07-31)",
      "fact": {
       "tr": "Pantheon'un kubbesi yaklaşık 1.900 yıldır dünyanın en büyük donatısız beton kubbesi.",
-      "en": "For about 1,900 years the Pantheon's dome has been the largest unreinforced concrete dome in the world."
+      "en": "For about 1,900 years the Pantheon's dome has been the largest unreinforced concrete dome in the world.",
+      "de": "Seit rund 1.900 Jahren ist die Kuppel des Pantheons die größte Kuppel der Welt aus unbewehrtem Beton.",
+      "es": "Desde hace unos 1900 años, la cúpula del Panteón es la mayor cúpula de hormigón sin armar del mundo.",
+      "pt": "Há cerca de 1.900 anos, a cúpula do Panteão é a maior cúpula de concreto não armado do mundo.",
+      "it": "Da circa 1.900 anni la cupola del Pantheon è la più grande cupola in calcestruzzo non armato del mondo.",
+      "fr": "Depuis environ 1 900 ans, la coupole du Panthéon est la plus grande coupole en béton non armé du monde."
      },
      "photo": {
       "url": "photos/it-rome.jpg",
       "credit": "@ATHO&GOODLIFE / Pexels",
       "source": "https://www.pexels.com/photo/35545683/",
       "license": "Pexels License"
+     },
+     "names": {
+      "de": "Rom",
+      "es": "Roma",
+      "it": "Roma"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Italien",
+    "es": "Italia",
+    "pt": "Itália",
+    "it": "Italia",
+    "fr": "Italie"
+   }
   },
   {
    "id": "GB",
@@ -2214,7 +3090,12 @@
      "lon": -3.19,
      "region": {
       "tr": "İskoçya'nın doğu kıyısında, Forth Körfezi'nin güneyinde, eski volkanik tepeler arasında.",
-      "en": "On Scotland's east coast, south of the Firth of Forth, among old volcanic hills."
+      "en": "On Scotland's east coast, south of the Firth of Forth, among old volcanic hills.",
+      "de": "An der Ostküste Schottlands, südlich des Firth of Forth, zwischen alten Vulkanhügeln.",
+      "es": "En la costa este de Escocia, al sur del estuario de Forth, entre antiguas colinas volcánicas.",
+      "pt": "Na costa leste da Escócia, ao sul do estuário do Forth, entre antigas colinas vulcânicas.",
+      "it": "Sulla costa orientale della Scozia, a sud del Firth of Forth, tra antiche colline vulcaniche.",
+      "fr": "Sur la côte est de l’Écosse, au sud du Firth of Forth, parmi d’anciennes collines volcaniques."
      },
      "population": 531370,
      "popYear": 2025,
@@ -2222,13 +3103,24 @@
      "popSource": "NRS mid-year estimate 2025 (council area, via Wikipedia)",
      "fact": {
       "tr": "Edinburgh Kalesi, milyonlarca yıl önce sönmüş bir yanardağın kalıntısı olan kayanın tepesinde durur.",
-      "en": "Edinburgh Castle stands on top of the remains of a volcano that went extinct millions of years ago."
+      "en": "Edinburgh Castle stands on top of the remains of a volcano that went extinct millions of years ago.",
+      "de": "Edinburgh Castle steht auf den Resten eines Vulkans, der vor Millionen Jahren erloschen ist.",
+      "es": "El castillo de Edimburgo se alza sobre los restos de un volcán que se extinguió hace millones de años.",
+      "pt": "O Castelo de Edimburgo fica sobre os restos de um vulcão que se extinguiu há milhões de anos.",
+      "it": "Il castello di Edimburgo sorge sui resti di un vulcano spento milioni di anni fa.",
+      "fr": "Le château d’Édimbourg se dresse sur les restes d’un volcan éteint depuis des millions d’années."
      },
      "photo": {
       "url": "photos/gb-edinburgh.jpg",
       "credit": "K / Pexels",
       "source": "https://www.pexels.com/photo/28845630/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "Edimburgo",
+      "pt": "Edimburgo",
+      "it": "Edimburgo",
+      "fr": "Édimbourg"
      }
     },
     {
@@ -2239,7 +3131,12 @@
      "lon": -0.13,
      "region": {
       "tr": "İngiltere'nin güneydoğusunda, Thames Nehri'nin iki yakasında.",
-      "en": "In south-east England, on both banks of the River Thames."
+      "en": "In south-east England, on both banks of the River Thames.",
+      "de": "Im Südosten Englands, zu beiden Seiten der Themse.",
+      "es": "En el sudeste de Inglaterra, a ambas orillas del río Támesis.",
+      "pt": "No sudeste da Inglaterra, nas duas margens do rio Tâmisa.",
+      "it": "Nell'Inghilterra sud-orientale, sulle due rive del Tamigi.",
+      "fr": "Dans le sud-est de l’Angleterre, sur les deux rives de la Tamise."
      },
      "population": 8799728,
      "popYear": 2021,
@@ -2247,16 +3144,34 @@
      "popSource": "Wikidata (ONS Census 2021, Greater London)",
      "fact": {
       "tr": "Londra metrosu 1863'te açıldı; dünyanın ilk yeraltı demiryolu.",
-      "en": "The London Underground opened in 1863, making it the world's first underground railway."
+      "en": "The London Underground opened in 1863, making it the world's first underground railway.",
+      "de": "Die Londoner U-Bahn wurde 1863 eröffnet und war damit die erste U-Bahn der Welt.",
+      "es": "El metro de Londres se inauguró en 1863 y fue el primer ferrocarril subterráneo del mundo.",
+      "pt": "O metrô de Londres foi inaugurado em 1863, o que faz dele o primeiro metrô do mundo.",
+      "it": "La metropolitana di Londra fu inaugurata nel 1863: è stata la prima ferrovia sotterranea del mondo.",
+      "fr": "Le métro de Londres a ouvert en 1863 : c’était le premier chemin de fer souterrain du monde."
      },
      "photo": {
       "url": "photos/gb-london.jpg",
       "credit": "Andras Stefuca / Pexels",
       "source": "https://www.pexels.com/photo/18351703/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "Londres",
+      "pt": "Londres",
+      "it": "Londra",
+      "fr": "Londres"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Vereinigtes Königreich",
+    "es": "Reino Unido",
+    "pt": "Reino Unido",
+    "it": "Regno Unito",
+    "fr": "Royaume-Uni"
+   }
   },
   {
    "id": "CZ",
@@ -2272,7 +3187,12 @@
      "lon": 14.42,
      "region": {
       "tr": "Çekya'nın ortasında, Vltava Nehri'nin kıvrımında.",
-      "en": "In the middle of Czechia, on a bend of the Vltava River."
+      "en": "In the middle of Czechia, on a bend of the Vltava River.",
+      "de": "In der Mitte Tschechiens, an einer Biegung der Moldau.",
+      "es": "En el centro de Chequia, en un meandro del río Moldava.",
+      "pt": "No meio da Tchéquia, numa curva do rio Vltava.",
+      "it": "Nel centro della Cechia, su un'ansa della Moldava.",
+      "fr": "Au milieu de la Tchéquie, dans une boucle de la Vltava."
      },
      "population": 1397880,
      "popYear": 2025,
@@ -2280,16 +3200,34 @@
      "popSource": "Wikidata (2025)",
      "fact": {
       "tr": "Prag'ın 1410'da yapılan astronomik saati, hâlâ çalışan en eski astronomik saat.",
-      "en": "Prague's astronomical clock, built in 1410, is the oldest astronomical clock still working."
+      "en": "Prague's astronomical clock, built in 1410, is the oldest astronomical clock still working.",
+      "de": "Prags astronomische Uhr von 1410 ist die älteste astronomische Uhr, die noch läuft.",
+      "es": "El reloj astronómico de Praga, construido en 1410, es el reloj astronómico más antiguo que sigue funcionando.",
+      "pt": "O relógio astronômico de Praga, construído em 1410, é o relógio astronômico mais antigo ainda em funcionamento.",
+      "it": "L'orologio astronomico di Praga, costruito nel 1410, è l'orologio astronomico più antico ancora funzionante.",
+      "fr": "L’horloge astronomique de Prague, construite en 1410, est la plus ancienne horloge astronomique encore en marche."
      },
      "photo": {
       "url": "photos/cz-prague.jpg",
       "credit": "Alec Doualetas / Pexels",
       "source": "https://www.pexels.com/photo/35135025/",
       "license": "Pexels License"
+     },
+     "names": {
+      "de": "Prag",
+      "es": "Praga",
+      "pt": "Praga",
+      "it": "Praga"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Tschechien",
+    "es": "Chequia",
+    "pt": "Tchéquia",
+    "it": "Cechia",
+    "fr": "Tchéquie"
+   }
   },
   {
    "id": "PT",
@@ -2305,7 +3243,12 @@
      "lon": -9.14,
      "region": {
       "tr": "Portekiz'in batı kıyısında, Tejo Nehri'nin Atlas Okyanusu'na açıldığı yerde.",
-      "en": "On Portugal's west coast, where the River Tagus opens into the Atlantic."
+      "en": "On Portugal's west coast, where the River Tagus opens into the Atlantic.",
+      "de": "An der Westküste Portugals, wo der Tejo in den Atlantik mündet.",
+      "es": "En la costa oeste de Portugal, donde el río Tajo se abre al Atlántico.",
+      "pt": "Na costa oeste de Portugal, onde o rio Tejo se abre para o Atlântico.",
+      "it": "Sulla costa occidentale del Portogallo, dove il Tago sfocia nell'Atlantico.",
+      "fr": "Sur la côte ouest du Portugal, là où le Tage s’ouvre sur l’Atlantique."
      },
      "population": 545796,
      "popYear": 2021,
@@ -2313,16 +3256,35 @@
      "popSource": "Wikidata (INE Census 2021)",
      "fact": {
       "tr": "Yedi tepe üzerine kurulu Lizbon'da sarı tramvaylar hâlâ dik ve dar sokaklarda yolcu taşır.",
-      "en": "Lisbon is built on seven hills, and its yellow trams still carry passengers up its steep, narrow streets."
+      "en": "Lisbon is built on seven hills, and its yellow trams still carry passengers up its steep, narrow streets.",
+      "de": "Lissabon ist auf sieben Hügeln erbaut, und seine gelben Straßenbahnen fahren noch immer Fahrgäste durch die steilen, engen Gassen.",
+      "es": "Lisboa está construida sobre siete colinas, y sus tranvías amarillos aún suben pasajeros por sus calles empinadas y estrechas.",
+      "pt": "Lisboa foi construída sobre sete colinas, e seus bondes amarelos ainda levam passageiros pelas ruas íngremes e estreitas.",
+      "it": "Lisbona è costruita su sette colli, e i suoi tram gialli portano ancora i passeggeri su per le vie strette e ripide.",
+      "fr": "Lisbonne est bâtie sur sept collines, et ses tramways jaunes transportent encore des passagers dans ses rues étroites et escarpées."
      },
      "photo": {
       "url": "photos/pt-lisbon.jpg",
       "credit": "Joan Costa / Pexels",
       "source": "https://www.pexels.com/photo/11936697/",
       "license": "Pexels License"
+     },
+     "names": {
+      "de": "Lissabon",
+      "es": "Lisboa",
+      "pt": "Lisboa",
+      "it": "Lisbona",
+      "fr": "Lisbonne"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Portugal",
+    "es": "Portugal",
+    "pt": "Portugal",
+    "it": "Portogallo",
+    "fr": "Portugal"
+   }
   },
   {
    "id": "AE",
@@ -2338,7 +3300,12 @@
      "lon": 55.31,
      "region": {
       "tr": "Arap Yarımadası'nın doğu kıyısında, çölün denizle buluştuğu yerde.",
-      "en": "On the eastern coast of the Arabian Peninsula, where the desert meets the sea."
+      "en": "On the eastern coast of the Arabian Peninsula, where the desert meets the sea.",
+      "de": "An der Ostküste der Arabischen Halbinsel, wo die Wüste auf das Meer trifft.",
+      "es": "En la costa oriental de la península arábiga, donde el desierto se encuentra con el mar.",
+      "pt": "Na costa leste da Península Arábica, onde o deserto encontra o mar.",
+      "it": "Sulla costa orientale della Penisola Arabica, dove il deserto incontra il mare.",
+      "fr": "Sur la côte est de la péninsule Arabique, là où le désert rencontre la mer."
      },
      "population": 3944751,
      "popYear": 2025,
@@ -2346,16 +3313,32 @@
      "popSource": "Wikidata (Dubai Statistics Center 2025, whole emirate)",
      "fact": {
       "tr": "Dubai'deki Burç Halife 828 metreyle dünyanın en yüksek binası.",
-      "en": "At 828 metres, the Burj Khalifa in Dubai is the tallest building in the world."
+      "en": "At 828 metres, the Burj Khalifa in Dubai is the tallest building in the world.",
+      "de": "Mit 828 Metern ist der Burj Khalifa in Dubai das höchste Gebäude der Welt.",
+      "es": "Con 828 metros, el Burj Khalifa de Dubái es el edificio más alto del mundo.",
+      "pt": "Com 828 metros, o Burj Khalifa, em Dubai, é o prédio mais alto do mundo.",
+      "it": "Con i suoi 828 metri, il Burj Khalifa di Dubai è l'edificio più alto del mondo.",
+      "fr": "Avec ses 828 mètres, le Burj Khalifa de Dubaï est le plus haut bâtiment du monde."
      },
      "photo": {
       "url": "photos/ae-dubai.jpg",
       "credit": "AJ Ahamad / Pexels",
       "source": "https://www.pexels.com/photo/18795067/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "Dubái",
+      "fr": "Dubaï"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Vereinigte Arabische Emirate",
+    "es": "Emiratos Árabes Unidos",
+    "pt": "Emirados Árabes Unidos",
+    "it": "Emirati Arabi Uniti",
+    "fr": "Émirats arabes unis"
+   }
   },
   {
    "id": "US",
@@ -2371,7 +3354,12 @@
      "lon": -74.01,
      "region": {
       "tr": "ABD'nin kuzeydoğusunda, Hudson Nehri'nin Atlas Okyanusu'na ulaştığı yerde.",
-      "en": "In the north-eastern United States, where the Hudson River reaches the Atlantic."
+      "en": "In the north-eastern United States, where the Hudson River reaches the Atlantic.",
+      "de": "Im Nordosten der Vereinigten Staaten, wo der Hudson den Atlantik erreicht.",
+      "es": "En el nordeste de Estados Unidos, donde el río Hudson llega al Atlántico.",
+      "pt": "No nordeste dos Estados Unidos, onde o rio Hudson chega ao Atlântico.",
+      "it": "Nel nord-est degli Stati Uniti, dove il fiume Hudson raggiunge l'Atlantico.",
+      "fr": "Dans le nord-est des États-Unis, là où l’Hudson rejoint l’Atlantique."
      },
      "population": 8804190,
      "popYear": 2020,
@@ -2379,16 +3367,32 @@
      "popSource": "Wikidata (US Census 2020)",
      "fact": {
       "tr": "Özgürlük Heykeli, 1886'da Fransa'nın Amerika'ya bir dostluk hediyesiydi.",
-      "en": "The Statue of Liberty was a gift of friendship from France to the United States in 1886."
+      "en": "The Statue of Liberty was a gift of friendship from France to the United States in 1886.",
+      "de": "Die Freiheitsstatue war 1886 ein Freundschaftsgeschenk Frankreichs an die Vereinigten Staaten.",
+      "es": "La Estatua de la Libertad fue un regalo de amistad de Francia a Estados Unidos en 1886.",
+      "pt": "A Estátua da Liberdade foi um presente de amizade da França aos Estados Unidos em 1886.",
+      "it": "La Statua della Libertà fu un dono d'amicizia della Francia agli Stati Uniti nel 1886.",
+      "fr": "La statue de la Liberté a été offerte par la France aux États-Unis en 1886, en signe d’amitié."
      },
      "photo": {
       "url": "photos/us-new-york.jpg",
       "credit": "Chengxiang LIAO / Pexels",
       "source": "https://www.pexels.com/photo/28279109/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "Nueva York",
+      "pt": "Nova York"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Vereinigte Staaten",
+    "es": "Estados Unidos",
+    "pt": "Estados Unidos",
+    "it": "Stati Uniti",
+    "fr": "États-Unis"
+   }
   },
   {
    "id": "FR",
@@ -2404,7 +3408,12 @@
      "lon": 2.35,
      "region": {
       "tr": "Fransa'nın kuzeyinde, Seine Nehri'nin iki yakasında.",
-      "en": "In northern France, on both banks of the River Seine."
+      "en": "In northern France, on both banks of the River Seine.",
+      "de": "In Nordfrankreich, zu beiden Seiten der Seine.",
+      "es": "En el norte de Francia, a ambas orillas del río Sena.",
+      "pt": "No norte da França, nas duas margens do rio Sena.",
+      "it": "Nella Francia settentrionale, sulle due rive della Senna.",
+      "fr": "Dans le nord de la France, sur les deux rives de la Seine."
      },
      "population": 2103778,
      "popYear": 2023,
@@ -2412,16 +3421,32 @@
      "popSource": "Wikidata (INSEE 2023)",
      "fact": {
       "tr": "Eyfel Kulesi 1889 fuarı için geçici olarak yapıldı; yaklaşık 20 yıl sonra sökülmesi planlanıyordu.",
-      "en": "The Eiffel Tower was built as a temporary structure for the 1889 World's Fair and was meant to come down after about 20 years."
+      "en": "The Eiffel Tower was built as a temporary structure for the 1889 World's Fair and was meant to come down after about 20 years.",
+      "de": "Der Eiffelturm wurde als vorübergehender Bau für die Weltausstellung 1889 errichtet und sollte nach etwa 20 Jahren wieder abgebaut werden.",
+      "es": "La torre Eiffel se construyó como estructura temporal para la Exposición Universal de 1889 y debía desmontarse al cabo de unos 20 años.",
+      "pt": "A Torre Eiffel foi construída como estrutura temporária para a Exposição Universal de 1889 e deveria ser desmontada depois de uns 20 anos.",
+      "it": "La Torre Eiffel fu costruita come struttura temporanea per l'Esposizione Universale del 1889 e doveva essere smontata dopo circa 20 anni.",
+      "fr": "La tour Eiffel a été construite comme une structure temporaire pour l’Exposition universelle de 1889 et devait être démontée au bout d’environ 20 ans."
      },
      "photo": {
       "url": "photos/fr-paris-v2.jpg",
       "credit": "Dan Umareta / Pexels",
       "source": "https://www.pexels.com/photo/18436941/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "París",
+      "it": "Parigi"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Frankreich",
+    "es": "Francia",
+    "pt": "França",
+    "it": "Francia",
+    "fr": "France"
+   }
   },
   {
    "id": "IE",
@@ -2437,7 +3462,12 @@
      "lon": -6.26,
      "region": {
       "tr": "İrlanda'nın doğu kıyısında, Liffey Nehri'nin İrlanda Denizi'ne döküldüğü koyda.",
-      "en": "On Ireland's east coast, on the bay where the River Liffey meets the Irish Sea."
+      "en": "On Ireland's east coast, on the bay where the River Liffey meets the Irish Sea.",
+      "de": "An der Ostküste Irlands, an der Bucht, in der die Liffey auf die Irische See trifft.",
+      "es": "En la costa este de Irlanda, en la bahía donde el río Liffey se une con el mar de Irlanda.",
+      "pt": "Na costa leste da Irlanda, na baía onde o rio Liffey encontra o mar da Irlanda.",
+      "it": "Sulla costa orientale dell'Irlanda, sulla baia dove il fiume Liffey incontra il Mare d'Irlanda.",
+      "fr": "Sur la côte est de l’Irlande, sur la baie où la Liffey rejoint la mer d’Irlande."
      },
      "population": 592713,
      "popYear": 2022,
@@ -2445,16 +3475,32 @@
      "popSource": "Wikidata (CSO Census 2022)",
      "fact": {
       "tr": "Dublin'deki Phoenix Park, Avrupa'nın en büyük kent parklarından; içinde yabani geyikler dolaşır.",
-      "en": "Dublin's Phoenix Park is one of Europe's largest city parks, and wild deer roam inside it."
+      "en": "Dublin's Phoenix Park is one of Europe's largest city parks, and wild deer roam inside it.",
+      "de": "Dublins Phoenix Park ist einer der größten Stadtparks Europas, und darin streifen wilde Hirsche umher.",
+      "es": "El Phoenix Park de Dublín es uno de los mayores parques urbanos de Europa, y en él viven ciervos en libertad.",
+      "pt": "O Phoenix Park, em Dublin, é um dos maiores parques urbanos da Europa, e cervos selvagens circulam livres por ele.",
+      "it": "Il Phoenix Park di Dublino è uno dei parchi urbani più grandi d'Europa, e al suo interno vivono cervi selvatici.",
+      "fr": "Le Phoenix Park de Dublin est l’un des plus grands parcs urbains d’Europe, et des cerfs sauvages s’y promènent."
      },
      "photo": {
       "url": "photos/ie-dublin.jpg",
       "credit": "Jonathan Borba / Pexels",
       "source": "https://www.pexels.com/photo/33770009/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "Dublín",
+      "it": "Dublino"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Irland",
+    "es": "Irlanda",
+    "pt": "Irlanda",
+    "it": "Irlanda",
+    "fr": "Irlande"
+   }
   },
   {
    "id": "GR",
@@ -2470,7 +3516,12 @@
      "lon": 25.43,
      "region": {
       "tr": "Ege Denizi'nin güneyinde, Kiklad Adaları'nda, hilal biçimli volkanik bir ada.",
-      "en": "In the southern Aegean Sea, in the Cyclades, a crescent-shaped volcanic island."
+      "en": "In the southern Aegean Sea, in the Cyclades, a crescent-shaped volcanic island.",
+      "de": "In der südlichen Ägäis, in den Kykladen; eine sichelförmige Vulkaninsel.",
+      "es": "En el sur del mar Egeo, en las Cícladas; una isla volcánica en forma de media luna.",
+      "pt": "No sul do mar Egeu, nas Cíclades, uma ilha vulcânica em forma de lua crescente.",
+      "it": "Nel Mar Egeo meridionale, nelle Cicladi, un'isola vulcanica a forma di mezzaluna.",
+      "fr": "Dans le sud de la mer Égée, dans les Cyclades, une île volcanique en forme de croissant."
      },
      "population": 15480,
      "popYear": 2021,
@@ -2478,16 +3529,31 @@
      "popSource": "ELSTAT Census 2021 (Thira municipality, via Wikipedia)",
      "fact": {
       "tr": "Santorini'nin beyaz evleri, denizle dolmuş dev bir yanardağ kraterinin yamaçlarına dizilmiştir.",
-      "en": "Santorini's white houses line the cliffs of a huge volcanic crater that is now filled by the sea."
+      "en": "Santorini's white houses line the cliffs of a huge volcanic crater that is now filled by the sea.",
+      "de": "Santorinis weiße Häuser säumen die Klippen eines riesigen Vulkankraters, der heute vom Meer gefüllt ist.",
+      "es": "Las casas blancas de Santorini bordean los acantilados de un enorme cráter volcánico que hoy ocupa el mar.",
+      "pt": "As casas brancas de Santorini se enfileiram nos penhascos de uma enorme cratera vulcânica hoje tomada pelo mar.",
+      "it": "Le case bianche di Santorini si affacciano sulle scogliere di un enorme cratere vulcanico oggi riempito dal mare.",
+      "fr": "Les maisons blanches de Santorin bordent les falaises d’un immense cratère volcanique aujourd’hui envahi par la mer."
      },
      "photo": {
       "url": "photos/gr-santorini.jpg",
       "credit": "Joan Costa / Pexels",
       "source": "https://www.pexels.com/photo/17034836/",
       "license": "Pexels License"
+     },
+     "names": {
+      "fr": "Santorin"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Griechenland",
+    "es": "Grecia",
+    "pt": "Grécia",
+    "it": "Grecia",
+    "fr": "Grèce"
+   }
   },
   {
    "id": "MA",
@@ -2503,7 +3569,12 @@
      "lon": -7.99,
      "region": {
       "tr": "Fas'ın orta batısında, Atlas Dağları'nın eteğindeki ovada.",
-      "en": "In west-central Morocco, on the plain at the foot of the Atlas Mountains."
+      "en": "In west-central Morocco, on the plain at the foot of the Atlas Mountains.",
+      "de": "Im westlichen Zentralmarokko, in der Ebene am Fuß des Atlasgebirges.",
+      "es": "En el centro-oeste de Marruecos, en la llanura al pie de los montes Atlas.",
+      "pt": "No centro-oeste do Marrocos, na planície ao pé da cordilheira do Atlas.",
+      "it": "Nel Marocco centro-occidentale, sulla pianura ai piedi dei monti dell'Atlante.",
+      "fr": "Dans le centre-ouest du Maroc, sur la plaine au pied de l’Atlas."
      },
      "population": 1002697,
      "popYear": 2024,
@@ -2511,16 +3582,35 @@
      "popSource": "Wikidata (2024)",
      "fact": {
       "tr": "Marakeş'teki Cemaa'ül Fena Meydanı, hikâye anlatıcıları ve müzisyenleriyle UNESCO'nun somut olmayan miras listesinde.",
-      "en": "Marrakesh's Jemaa el-Fnaa square, with its storytellers and musicians, is on UNESCO's intangible heritage list."
+      "en": "Marrakesh's Jemaa el-Fnaa square, with its storytellers and musicians, is on UNESCO's intangible heritage list.",
+      "de": "Der Platz Djemaa el Fna in Marrakesch mit seinen Geschichtenerzählern und Musikern steht auf der UNESCO-Liste des immateriellen Erbes.",
+      "es": "La plaza Yemaa el Fna de Marrakech, con sus cuentacuentos y músicos, figura en la lista del patrimonio inmaterial de la UNESCO.",
+      "pt": "A praça Jemaa el-Fnaa, em Marrakech, com seus contadores de histórias e músicos, está na lista de patrimônio imaterial da UNESCO.",
+      "it": "La piazza Jemaa el-Fnaa di Marrakech, con i suoi cantastorie e musicisti, è nella lista UNESCO del patrimonio immateriale.",
+      "fr": "La place Jemaa el-Fna de Marrakech, avec ses conteurs et ses musiciens, figure sur la liste du patrimoine immatériel de l’UNESCO."
      },
      "photo": {
       "url": "photos/ma-marrakesh.jpg",
       "credit": "Gonzalo Mendiola / Pexels",
       "source": "https://www.pexels.com/photo/17649841/",
       "license": "Pexels License"
+     },
+     "names": {
+      "de": "Marrakesch",
+      "es": "Marrakech",
+      "pt": "Marrakech",
+      "it": "Marrakech",
+      "fr": "Marrakech"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Marokko",
+    "es": "Marruecos",
+    "pt": "Marrocos",
+    "it": "Marocco",
+    "fr": "Maroc"
+   }
   },
   {
    "id": "NL",
@@ -2536,7 +3626,12 @@
      "lon": 4.89,
      "region": {
       "tr": "Hollanda'nın kuzeybatısında, Amstel Nehri kıyısında, kanallar üzerine kurulu.",
-      "en": "In the north-west of the Netherlands, on the River Amstel, built along canals."
+      "en": "In the north-west of the Netherlands, on the River Amstel, built along canals.",
+      "de": "Im Nordwesten der Niederlande, an der Amstel, entlang von Grachten erbaut.",
+      "es": "En el noroeste de los Países Bajos, a orillas del río Amstel, construida a lo largo de canales.",
+      "pt": "No noroeste dos Países Baixos, às margens do rio Amstel, construída ao longo de canais.",
+      "it": "Nel nord-ovest dei Paesi Bassi, sul fiume Amstel, costruita lungo i canali.",
+      "fr": "Dans le nord-ouest des Pays-Bas, sur l’Amstel, bâtie le long de canaux."
      },
      "population": 921468,
      "popYear": 2023,
@@ -2544,16 +3639,32 @@
      "popSource": "Wikidata (2023)",
      "fact": {
       "tr": "Amsterdam'ın 17. yüzyıldan kalma kanal kuşağı UNESCO listesinde; kentte 1.500'ü aşkın köprü var.",
-      "en": "Amsterdam's 17th-century canal ring is a UNESCO World Heritage Site, and the city has more than 1,500 bridges."
+      "en": "Amsterdam's 17th-century canal ring is a UNESCO World Heritage Site, and the city has more than 1,500 bridges.",
+      "de": "Amsterdams Grachtengürtel aus dem 17. Jahrhundert ist UNESCO-Welterbe, und die Stadt hat mehr als 1.500 Brücken.",
+      "es": "El anillo de canales del siglo XVII de Ámsterdam es Patrimonio Mundial de la UNESCO, y la ciudad tiene más de 1500 puentes.",
+      "pt": "O anel de canais do século XVII de Amsterdã é Patrimônio Mundial da UNESCO, e a cidade tem mais de 1.500 pontes.",
+      "it": "L'anello dei canali del XVII secolo di Amsterdam è Patrimonio dell'Umanità UNESCO, e la città ha più di 1.500 ponti.",
+      "fr": "La ceinture de canaux d’Amsterdam, datant du XVIIe siècle, est inscrite au patrimoine mondial de l’UNESCO, et la ville compte plus de 1 500 ponts."
      },
      "photo": {
       "url": "photos/nl-amsterdam-v2.jpg",
       "credit": "Ömer Gülen / Pexels",
       "source": "https://www.pexels.com/photo/19749710/",
       "license": "Pexels License"
+     },
+     "names": {
+      "es": "Ámsterdam",
+      "pt": "Amsterdã"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Niederlande",
+    "es": "Países Bajos",
+    "pt": "Países Baixos",
+    "it": "Paesi Bassi",
+    "fr": "Pays-Bas"
+   }
   },
   {
    "id": "ES",
@@ -2569,7 +3680,12 @@
      "lon": 2.18,
      "region": {
       "tr": "İspanya'nın kuzeydoğusunda, Katalonya'da, Akdeniz kıyısında.",
-      "en": "In north-eastern Spain, in Catalonia, on the Mediterranean coast."
+      "en": "In north-eastern Spain, in Catalonia, on the Mediterranean coast.",
+      "de": "Im Nordosten Spaniens, in Katalonien, an der Mittelmeerküste.",
+      "es": "En el nordeste de España, en Cataluña, en la costa mediterránea.",
+      "pt": "No nordeste da Espanha, na Catalunha, na costa do Mediterrâneo.",
+      "it": "Nella Spagna nord-orientale, in Catalogna, sulla costa mediterranea.",
+      "fr": "Dans le nord-est de l’Espagne, en Catalogne, sur la côte méditerranéenne."
      },
      "population": 1731649,
      "popYear": 2025,
@@ -2577,16 +3693,32 @@
      "popSource": "Wikidata (2025)",
      "fact": {
       "tr": "Barselona'daki Sagrada Família'nın yapımı 1882'de başladı ve hâlâ sürüyor.",
-      "en": "Construction of Barcelona's Sagrada Família began in 1882 and is still going on."
+      "en": "Construction of Barcelona's Sagrada Família began in 1882 and is still going on.",
+      "de": "Der Bau der Sagrada Família in Barcelona begann 1882 und dauert bis heute an.",
+      "es": "Las obras de la Sagrada Familia de Barcelona empezaron en 1882 y aún continúan.",
+      "pt": "A construção da Sagrada Família, em Barcelona, começou em 1882 e ainda não terminou.",
+      "it": "La costruzione della Sagrada Família di Barcellona è iniziata nel 1882 ed è ancora in corso.",
+      "fr": "La construction de la Sagrada Família de Barcelone a commencé en 1882 et se poursuit toujours."
      },
      "photo": {
       "url": "photos/es-barcelona.jpg",
       "credit": "Alex Quezada / Pexels",
       "source": "https://www.pexels.com/photo/11941252/",
       "license": "Pexels License"
+     },
+     "names": {
+      "it": "Barcellona",
+      "fr": "Barcelone"
      }
     }
-   ]
+   ],
+   "names": {
+    "de": "Spanien",
+    "es": "España",
+    "pt": "Espanha",
+    "it": "Spagna",
+    "fr": "Espagne"
+   }
   }
  ]
 }
